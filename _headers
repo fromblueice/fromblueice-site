@@ -23,3 +23,10 @@
 
 /amn/site/data/*
   Cache-Control: public, max-age=86400
+
+/amn/site/issues-data/*
+  Cache-Control: public, max-age=86400
+  X-Robots-Tag: noindex
+
+/sitemap.xml
+  Cache-Control: public, max-age=86400

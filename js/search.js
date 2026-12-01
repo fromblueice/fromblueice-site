@@ -7,6 +7,21 @@
   var out = document.getElementById('out');
   var docs = null, samples = null, loading = null;
 
+
+  function issueAnchor(id) {
+    var m = /^v0*(\d+)n0*(\d+)$/i.exec(String(id || ''));
+    return m ? (m[1] + '-' + m[2]) : String(id || '');
+  }
+
+  function issueArchiveHref(id, sub) {
+    var a = issueAnchor(id);
+    if (sub) a += '-' + String(sub).replace(/^#/, '');
+    // On the combined archive page, stay on this document; elsewhere go to it.
+    var here = /\/amn\/site\/index\.html$/i.test(location.pathname) ||
+      document.body && document.body.getAttribute('data-archive') === 'combined';
+    return (here ? '' : 'index.html') + '#' + a;
+  }
+
   function url(name) {
     var root = (qEl && qEl.getAttribute('data-root')) || 'data/';
     if (root.slice(-1) !== '/') root += '/';
@@ -44,7 +59,7 @@
       if (samples[k]) {
         h += '<h3>Table rows for ' + escapeHtml(k) + '</h3><ul>' +
           samples[k].map(function (x) {
-            return '<li><a href="issues/' + encodeURIComponent(x[0]) + '.html#s-' + encodeURIComponent(k) + '">' +
+            return '<li><a href="' + issueArchiveHref(x[0], 's-' + k) + '">' +
               escapeHtml(x[0]) + '</a> p.' + (x[1] != null ? x[1] : 'html') + ' – ' +
               escapeHtml(x[2]) + ', ' + escapeHtml(x[3]) + ' g</li>';
           }).join('') + '</ul>';
@@ -66,7 +81,7 @@
       d = hits[j];
       var xt = d.x;
       var idx = Math.max(0, (idre ? xt.search(idre) : xt.toLowerCase().indexOf(terms[0])) - 120);
-      h += '<p><a href="issues/' + encodeURIComponent(d.i) + '.html">' + escapeHtml(d.t) + '</a> – ' +
+      h += '<p><a href="' + issueArchiveHref(d.i) + '">' + escapeHtml(d.t) + '</a> – ' +
         escapeHtml(d.s) + ' ' + (d.p ? 'p.' + d.p : '') + ' ' +
         (d.o ? '<span class="ocr">OCR</span>' : '') +
         '<br><small>…' + escapeHtml(xt.slice(idx, idx + 300)) + '…</small></p>';

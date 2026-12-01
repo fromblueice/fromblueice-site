@@ -33,6 +33,7 @@ PUBLISH_FILES = [
     "antmet_clean.csv",
     "robots.txt",
     "_headers",
+    "sitemap.xml",
 ]
 PUBLISH_DIRS = [
     "css",

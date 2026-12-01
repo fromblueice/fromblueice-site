@@ -7,6 +7,7 @@ Allow: /
 Disallow: /data.json
 Disallow: /antmet_clean.csv
 Disallow: /amn/site/data/
+Disallow: /amn/site/issues-data/
 Crawl-delay: 10
 
 # Raw source dumps are not part of the public site.
@@ -17,3 +18,5 @@ Disallow: /years_raw.json
 Disallow: /amn/pdf/
 Disallow: /amn/extracted/
 Disallow: /amn/html/
+
+Sitemap: https://fromblueice.com/sitemap.xml

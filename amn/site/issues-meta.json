@@ -1,0 +1,1730 @@
+[
+  {
+    "year": 1978,
+    "vol": 1,
+    "no": 1,
+    "month": "June",
+    "id": "v01n1",
+    "anchor": "1-1",
+    "rows": 0,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_1_NUMBER_1.pdf"
+    },
+    "title": "AMN 1,1 – June 1978"
+  },
+  {
+    "year": 1978,
+    "vol": 1,
+    "no": 2,
+    "month": "August",
+    "id": "v01n2",
+    "anchor": "1-2",
+    "rows": 0,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_1_NUMBER_2.pdf"
+    },
+    "title": "AMN 1,2 – August 1978"
+  },
+  {
+    "year": 1978,
+    "vol": 1,
+    "no": 3,
+    "month": "November",
+    "id": "v01n3",
+    "anchor": "1-3",
+    "rows": 57,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_1_NUMBER_3.pdf"
+    },
+    "title": "AMN 1,3 – November 1978"
+  },
+  {
+    "year": 1979,
+    "vol": 2,
+    "no": 1,
+    "month": "June",
+    "id": "v02n1",
+    "anchor": "2-1",
+    "rows": 103,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_2_NUMBER_1.pdf"
+    },
+    "title": "AMN 2,1 – June 1979"
+  },
+  {
+    "year": 1979,
+    "vol": 2,
+    "no": 2,
+    "month": "August",
+    "id": "v02n2",
+    "anchor": "2-2",
+    "rows": 0,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_2_NUMBER_2.pdf"
+    },
+    "title": "AMN 2,2 – August 1979"
+  },
+  {
+    "year": 1979,
+    "vol": 2,
+    "no": 3,
+    "month": "November",
+    "id": "v02n3",
+    "anchor": "2-3",
+    "rows": 0,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_2_NUMBER_3.pdf"
+    },
+    "title": "AMN 2,3 – November 1979"
+  },
+  {
+    "year": 1980,
+    "vol": 3,
+    "no": 1,
+    "month": "March",
+    "id": "v03n1",
+    "anchor": "3-1",
+    "rows": 0,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_3_NUMBER_1.pdf"
+    },
+    "title": "AMN 3,1 – March 1980"
+  },
+  {
+    "year": 1980,
+    "vol": 3,
+    "no": 2,
+    "month": "July",
+    "id": "v03n2",
+    "anchor": "3-2",
+    "rows": 161,
+    "ocr": true,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_3_NUMBER_2.pdf"
+    },
+    "title": "AMN 3,2 – July 1980"
+  },
+  {
+    "year": 1980,
+    "vol": 3,
+    "no": 3,
+    "month": "August",
+    "id": "v03n3",
+    "anchor": "3-3",
+    "rows": 0,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_3_NUMBER_3.pdf"
+    },
+    "title": "AMN 3,3 – August 1980"
+  },
+  {
+    "year": 1981,
+    "vol": 4,
+    "no": 1,
+    "month": "February",
+    "id": "v04n1",
+    "anchor": "4-1",
+    "rows": 343,
+    "ocr": true,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_4_NUMBER_1.pdf"
+    },
+    "title": "AMN 4,1 – February 1981"
+  },
+  {
+    "year": 1981,
+    "vol": 4,
+    "no": 2,
+    "month": "November",
+    "id": "v04n2",
+    "anchor": "4-2",
+    "rows": 7,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_4_NUMBER_2.pdf"
+    },
+    "title": "AMN 4,2 – November 1981"
+  },
+  {
+    "year": 1982,
+    "vol": 5,
+    "no": 1,
+    "month": "February",
+    "id": "v05n1",
+    "anchor": "5-1",
+    "rows": 108,
+    "ocr": true,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_5_NUMBER_1.pdf"
+    },
+    "title": "AMN 5,1 – February 1982"
+  },
+  {
+    "year": 1982,
+    "vol": 5,
+    "no": 2,
+    "month": "August",
+    "id": "v05n2",
+    "anchor": "5-2",
+    "rows": 0,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_5_NUMBER_2.pdf"
+    },
+    "title": "AMN 5,2 – August 1982"
+  },
+  {
+    "year": 1982,
+    "vol": 5,
+    "no": 4,
+    "month": "November",
+    "id": "v05n4",
+    "anchor": "5-4",
+    "rows": 0,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_5_NUMBER_4.pdf"
+    },
+    "title": "AMN 5,4 – November 1982"
+  },
+  {
+    "year": 1983,
+    "vol": 6,
+    "no": 1,
+    "month": "February",
+    "id": "v06n1",
+    "anchor": "6-1",
+    "rows": 46,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_6_NUMBER_1.pdf"
+    },
+    "title": "AMN 6,1 – February 1983"
+  },
+  {
+    "year": 1983,
+    "vol": 6,
+    "no": 2,
+    "month": "August",
+    "id": "v06n2",
+    "anchor": "6-2",
+    "rows": 161,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_6_NUMBER_2.pdf"
+    },
+    "title": "AMN 6,2 – August 1983"
+  },
+  {
+    "year": 1984,
+    "vol": 7,
+    "no": 1,
+    "month": "February",
+    "id": "v07n1",
+    "anchor": "7-1",
+    "rows": 961,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_7_NUMBER_1.pdf"
+    },
+    "title": "AMN 7,1 – February 1984"
+  },
+  {
+    "year": 1984,
+    "vol": 7,
+    "no": 2,
+    "month": "July",
+    "id": "v07n2",
+    "anchor": "7-2",
+    "rows": 120,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_7_NUMBER_2.pdf"
+    },
+    "title": "AMN 7,2 – July 1984"
+  },
+  {
+    "year": 1985,
+    "vol": 8,
+    "no": 1,
+    "month": "February",
+    "id": "v08n1",
+    "anchor": "8-1",
+    "rows": 125,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_8_NUMBER_1.pdf"
+    },
+    "title": "AMN 8,1 – February 1985"
+  },
+  {
+    "year": 1985,
+    "vol": 8,
+    "no": 2,
+    "month": "August",
+    "id": "v08n2",
+    "anchor": "8-2",
+    "rows": 1178,
+    "ocr": true,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_8_NUMBER_2.pdf"
+    },
+    "title": "AMN 8,2 – August 1985"
+  },
+  {
+    "year": 1986,
+    "vol": 9,
+    "no": 1,
+    "month": "February",
+    "id": "v09n1",
+    "anchor": "9-1",
+    "rows": 85,
+    "ocr": true,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_9_NUMBER_1.pdf"
+    },
+    "title": "AMN 9,1 – February 1986"
+  },
+  {
+    "year": 1986,
+    "vol": 9,
+    "no": 2,
+    "month": "June",
+    "id": "v09n2",
+    "anchor": "9-2",
+    "rows": 113,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_9_NUMBER_2.pdf"
+    },
+    "title": "AMN 9,2 – June 1986"
+  },
+  {
+    "year": 1986,
+    "vol": 9,
+    "no": 3,
+    "month": "August",
+    "id": "v09n3",
+    "anchor": "9-3",
+    "rows": 141,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_9_NUMBER_3.pdf"
+    },
+    "title": "AMN 9,3 – August 1986"
+  },
+  {
+    "year": 1986,
+    "vol": 9,
+    "no": 4,
+    "month": "September",
+    "id": "v09n4",
+    "anchor": "9-4",
+    "rows": 1722,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_9_NUMBER_4.pdf"
+    },
+    "title": "AMN 9,4 – September 1986"
+  },
+  {
+    "year": 1987,
+    "vol": 10,
+    "no": 1,
+    "month": "February",
+    "id": "v10n1",
+    "anchor": "10-1",
+    "rows": 16,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_10_NUMBER_1.pdf"
+    },
+    "title": "AMN 10,1 – February 1987"
+  },
+  {
+    "year": 1987,
+    "vol": 10,
+    "no": 2,
+    "month": "August",
+    "id": "v10n2",
+    "anchor": "10-2",
+    "rows": 182,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_10_NUMBER_2.pdf"
+    },
+    "title": "AMN 10,2 – August 1987"
+  },
+  {
+    "year": 1988,
+    "vol": 11,
+    "no": 1,
+    "month": "February",
+    "id": "v11n1",
+    "anchor": "11-1",
+    "rows": 92,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_11_NUMBER_1.pdf"
+    },
+    "title": "AMN 11,1 – February 1988"
+  },
+  {
+    "year": 1988,
+    "vol": 11,
+    "no": 2,
+    "month": "August",
+    "id": "v11n2",
+    "anchor": "11-2",
+    "rows": 57,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_11_NUMBER_2.pdf"
+    },
+    "title": "AMN 11,2 – August 1988"
+  },
+  {
+    "year": 1989,
+    "vol": 12,
+    "no": 1,
+    "month": "March",
+    "id": "v12n1",
+    "anchor": "12-1",
+    "rows": 166,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_12_NUMBER_1.pdf"
+    },
+    "title": "AMN 12,1 – March 1989"
+  },
+  {
+    "year": 1989,
+    "vol": 12,
+    "no": 2,
+    "month": "July",
+    "id": "v12n2",
+    "anchor": "12-2",
+    "rows": 0,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_12_NUMBER_2.pdf"
+    },
+    "title": "AMN 12,2 – July 1989"
+  },
+  {
+    "year": 1989,
+    "vol": 12,
+    "no": 3,
+    "month": "September",
+    "id": "v12n3",
+    "anchor": "12-3",
+    "rows": 267,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_12_NUMBER_3.pdf"
+    },
+    "title": "AMN 12,3 – September 1989"
+  },
+  {
+    "year": 1990,
+    "vol": 13,
+    "no": 1,
+    "month": "February",
+    "id": "v13n1",
+    "anchor": "13-1",
+    "rows": 5189,
+    "ocr": true,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_13_NUMBER_1.pdf"
+    },
+    "title": "AMN 13,1 – February 1990"
+  },
+  {
+    "year": 1990,
+    "vol": 13,
+    "no": 2,
+    "month": "March",
+    "id": "v13n2",
+    "anchor": "13-2",
+    "rows": 149,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_13_NUMBER_2.pdf"
+    },
+    "title": "AMN 13,2 – March 1990"
+  },
+  {
+    "year": 1990,
+    "vol": 13,
+    "no": 3,
+    "month": "September",
+    "id": "v13n3",
+    "anchor": "13-3",
+    "rows": 283,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_13_NUMBER_3.pdf"
+    },
+    "title": "AMN 13,3 – September 1990"
+  },
+  {
+    "year": 1991,
+    "vol": 14,
+    "no": 1,
+    "month": "February",
+    "id": "v14n1",
+    "anchor": "14-1",
+    "rows": 292,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_14_NUMBER_1.pdf"
+    },
+    "title": "AMN 14,1 – February 1991"
+  },
+  {
+    "year": 1991,
+    "vol": 14,
+    "no": 2,
+    "month": "September",
+    "id": "v14n2",
+    "anchor": "14-2",
+    "rows": 281,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_14_NUMBER_2.pdf"
+    },
+    "title": "AMN 14,2 – September 1991"
+  },
+  {
+    "year": 1992,
+    "vol": 15,
+    "no": 1,
+    "month": "March",
+    "id": "v15n1",
+    "anchor": "15-1",
+    "rows": 291,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_15_NUMBER_1.pdf"
+    },
+    "title": "AMN 15,1 – March 1992"
+  },
+  {
+    "year": 1992,
+    "vol": 15,
+    "no": 2,
+    "month": "September",
+    "id": "v15n2",
+    "anchor": "15-2",
+    "rows": 747,
+    "ocr": true,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_15_NUMBER_2.pdf"
+    },
+    "title": "AMN 15,2 – September 1992"
+  },
+  {
+    "year": 1993,
+    "vol": 16,
+    "no": 1,
+    "month": "March",
+    "id": "v16n1",
+    "anchor": "16-1",
+    "rows": 377,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_16_NUMBER_1.pdf"
+    },
+    "title": "AMN 16,1 – March 1993"
+  },
+  {
+    "year": 1993,
+    "vol": 16,
+    "no": 2,
+    "month": "August",
+    "id": "v16n2",
+    "anchor": "16-2",
+    "rows": 394,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_16_NUMBER_2.pdf"
+    },
+    "title": "AMN 16,2 – August 1993"
+  },
+  {
+    "year": 1993,
+    "vol": 16,
+    "no": 3,
+    "month": "December",
+    "id": "v16n3",
+    "anchor": "16-3",
+    "rows": 0,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_16_NUMBER_3.pdf"
+    },
+    "title": "AMN 16,3 – December 1993"
+  },
+  {
+    "year": 1994,
+    "vol": 17,
+    "no": 1,
+    "month": "March",
+    "id": "v17n1",
+    "anchor": "17-1",
+    "rows": 162,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_17_NUMBER_1.pdf"
+    },
+    "title": "AMN 17,1 – March 1994"
+  },
+  {
+    "year": 1994,
+    "vol": 17,
+    "no": 2,
+    "month": "August",
+    "id": "v17n2",
+    "anchor": "17-2",
+    "rows": 0,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_17_NUMBER_2.pdf"
+    },
+    "title": "AMN 17,2 – August 1994"
+  },
+  {
+    "year": 1994,
+    "vol": 17,
+    "no": 3,
+    "month": "August",
+    "id": "v17n3",
+    "anchor": "17-3",
+    "rows": 390,
+    "ocr": false,
+    "original": {
+      "kind": "html",
+      "label": "HTML only",
+      "href": null
+    },
+    "title": "AMN 17,3 – August 1994"
+  },
+  {
+    "year": 1995,
+    "vol": 18,
+    "no": 1,
+    "month": "February",
+    "id": "v18n1",
+    "anchor": "18-1",
+    "rows": 404,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb95/ANTARCTIC_METEORITE_NEWSLETTER_VOL_18_NUMBER_1.pdf"
+    },
+    "title": "AMN 18,1 – February 1995"
+  },
+  {
+    "year": 1995,
+    "vol": 18,
+    "no": 2,
+    "month": "August",
+    "id": "v18n2",
+    "anchor": "18-2",
+    "rows": 450,
+    "ocr": true,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnaug95/ANTARCTIC_METEORITE_NEWSLETTER_VOL_18_NUMBER_2.pdf"
+    },
+    "title": "AMN 18,2 – August 1995"
+  },
+  {
+    "year": 1996,
+    "vol": 19,
+    "no": 1,
+    "month": "February",
+    "id": "v19n1",
+    "anchor": "19-1",
+    "rows": 421,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb96/ANTARCTIC_METEORITE_NEWSLETTER_VOL_19_NUMBER_1.pdf"
+    },
+    "title": "AMN 19,1 – February 1996"
+  },
+  {
+    "year": 1996,
+    "vol": 19,
+    "no": 2,
+    "month": "August",
+    "id": "v19n2",
+    "anchor": "19-2",
+    "rows": 187,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnaug96/ANTARCTIC_METEORITE_NEWSLETTER_VOL_19_NUMBER_2.pdf"
+    },
+    "title": "AMN 19,2 – August 1996"
+  },
+  {
+    "year": 1997,
+    "vol": 20,
+    "no": 1,
+    "month": "February",
+    "id": "v20n1",
+    "anchor": "20-1",
+    "rows": 21,
+    "ocr": true,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb97/ANTARCTIC_METEORITE_NEWSLETTER_VOL_20_NUMBER_1.pdf"
+    },
+    "title": "AMN 20,1 – February 1997"
+  },
+  {
+    "year": 1997,
+    "vol": 20,
+    "no": 2,
+    "month": "July",
+    "id": "v20n2",
+    "anchor": "20-2",
+    "rows": 72,
+    "ocr": true,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnjul97/ANTARCTIC_METEORITE_NEWSLETTER_VOL_20_NUMBER_2.pdf"
+    },
+    "title": "AMN 20,2 – July 1997"
+  },
+  {
+    "year": 1998,
+    "vol": 21,
+    "no": 1,
+    "month": "February",
+    "id": "v21n1",
+    "anchor": "21-1",
+    "rows": 172,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb98/ANTARCTIC_METEORITE_NEWSLETTER_VOL_21_NUMBER_1.pdf"
+    },
+    "title": "AMN 21,1 – February 1998"
+  },
+  {
+    "year": 1998,
+    "vol": 21,
+    "no": 2,
+    "month": "August",
+    "id": "v21n2",
+    "anchor": "21-2",
+    "rows": 355,
+    "ocr": true,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnaug98/ANTARCTIC_METEORITE_NEWSLETTER_VOL_21_NUMBER_2.pdf"
+    },
+    "title": "AMN 21,2 – August 1998"
+  },
+  {
+    "year": 1999,
+    "vol": 22,
+    "no": 1,
+    "month": "February",
+    "id": "v22n1",
+    "anchor": "22-1",
+    "rows": 146,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb99/AntMetfeb99.pdf"
+    },
+    "title": "AMN 22,1 – February 1999"
+  },
+  {
+    "year": 1999,
+    "vol": 22,
+    "no": 2,
+    "month": "August",
+    "id": "v22n2",
+    "anchor": "22-2",
+    "rows": 281,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnaug99/AntMetaug99.pdf"
+    },
+    "title": "AMN 22,2 – August 1999"
+  },
+  {
+    "year": 2000,
+    "vol": 23,
+    "no": 1,
+    "month": "February",
+    "id": "v23n1",
+    "anchor": "23-1",
+    "rows": 453,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb00/AntMetfeb00.pdf"
+    },
+    "title": "AMN 23,1 – February 2000"
+  },
+  {
+    "year": 2000,
+    "vol": 23,
+    "no": 2,
+    "month": "September",
+    "id": "v23n2",
+    "anchor": "23-2",
+    "rows": 477,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnsep00/AntMetsept00.pdf"
+    },
+    "title": "AMN 23,2 – September 2000"
+  },
+  {
+    "year": 2001,
+    "vol": 24,
+    "no": 1,
+    "month": "February",
+    "id": "v24n1",
+    "anchor": "24-1",
+    "rows": 207,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb01/AntMetfeb01.pdf"
+    },
+    "title": "AMN 24,1 – February 2001"
+  },
+  {
+    "year": 2001,
+    "vol": 24,
+    "no": 2,
+    "month": "September",
+    "id": "v24n2",
+    "anchor": "24-2",
+    "rows": 360,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnsep01/AntMetsep01.pdf"
+    },
+    "title": "AMN 24,2 – September 2001"
+  },
+  {
+    "year": 2002,
+    "vol": 25,
+    "no": 1,
+    "month": "February",
+    "id": "v25n1",
+    "anchor": "25-1",
+    "rows": 482,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb03/AntMetfeb03.pdf"
+    },
+    "title": "AMN 25,1 – February 2002"
+  },
+  {
+    "year": 2002,
+    "vol": 25,
+    "no": 2,
+    "month": "August",
+    "id": "v25n2",
+    "anchor": "25-2",
+    "rows": 307,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnaug02/AntMetaug02.pdf"
+    },
+    "title": "AMN 25,2 – August 2002"
+  },
+  {
+    "year": 2003,
+    "vol": 26,
+    "no": 1,
+    "month": "February",
+    "id": "v26n1",
+    "anchor": "26-1",
+    "rows": 482,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb03/AntMetfeb03.pdf"
+    },
+    "title": "AMN 26,1 – February 2003"
+  },
+  {
+    "year": 2003,
+    "vol": 26,
+    "no": 2,
+    "month": "August",
+    "id": "v26n2",
+    "anchor": "26-2",
+    "rows": 468,
+    "ocr": true,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnaug03/AntMetaug03.pdf"
+    },
+    "title": "AMN 26,2 – August 2003"
+  },
+  {
+    "year": 2004,
+    "vol": 27,
+    "no": 1,
+    "month": "February",
+    "id": "v27n1",
+    "anchor": "27-1",
+    "rows": 314,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb04/AntMetfeb04.pdf"
+    },
+    "title": "AMN 27,1 – February 2004"
+  },
+  {
+    "year": 2004,
+    "vol": 27,
+    "no": 2,
+    "month": "July",
+    "id": "v27n2",
+    "anchor": "27-2",
+    "rows": 0,
+    "ocr": true,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnjul04/AMNjuly2004.pdf"
+    },
+    "title": "AMN 27,2 – July 2004"
+  },
+  {
+    "year": 2004,
+    "vol": 27,
+    "no": 3,
+    "month": "August",
+    "id": "v27n3",
+    "anchor": "27-3",
+    "rows": 434,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnaug04/AMNaug04.pdf"
+    },
+    "title": "AMN 27,3 – August 2004"
+  },
+  {
+    "year": 2005,
+    "vol": 28,
+    "no": 1,
+    "month": "February",
+    "id": "v28n1",
+    "anchor": "28-1",
+    "rows": 477,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb05/AMNfeb05.pdf"
+    },
+    "title": "AMN 28,1 – February 2005"
+  },
+  {
+    "year": 2005,
+    "vol": 28,
+    "no": 2,
+    "month": "August",
+    "id": "v28n2",
+    "anchor": "28-2",
+    "rows": 307,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnaug05/AMNaug05.pdf"
+    },
+    "title": "AMN 28,2 – August 2005"
+  },
+  {
+    "year": 2006,
+    "vol": 29,
+    "no": 1,
+    "month": "February",
+    "id": "v29n1",
+    "anchor": "29-1",
+    "rows": 614,
+    "ocr": true,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb06/AMNfeb06.pdf"
+    },
+    "title": "AMN 29,1 – February 2006"
+  },
+  {
+    "year": 2006,
+    "vol": 29,
+    "no": 2,
+    "month": "September",
+    "id": "v29n2",
+    "anchor": "29-2",
+    "rows": 888,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnsep06/AMNsep06.pdf"
+    },
+    "title": "AMN 29,2 – September 2006"
+  },
+  {
+    "year": 2007,
+    "vol": 30,
+    "no": 1,
+    "month": "February",
+    "id": "v30n1",
+    "anchor": "30-1",
+    "rows": 375,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb07/AMNfeb2007.pdf"
+    },
+    "title": "AMN 30,1 – February 2007"
+  },
+  {
+    "year": 2007,
+    "vol": 30,
+    "no": 2,
+    "month": "August",
+    "id": "v30n2",
+    "anchor": "30-2",
+    "rows": 435,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnaug07/AMNaug2007.pdf"
+    },
+    "title": "AMN 30,2 – August 2007"
+  },
+  {
+    "year": 2008,
+    "vol": 31,
+    "no": 1,
+    "month": "February",
+    "id": "v31n1",
+    "anchor": "31-1",
+    "rows": 442,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb08/AMNfeb2008.pdf"
+    },
+    "title": "AMN 31,1 – February 2008"
+  },
+  {
+    "year": 2008,
+    "vol": 31,
+    "no": 2,
+    "month": "September",
+    "id": "v31n2",
+    "anchor": "31-2",
+    "rows": 344,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnsep08/AMNsept08.pdf"
+    },
+    "title": "AMN 31,2 – September 2008"
+  },
+  {
+    "year": 2009,
+    "vol": 32,
+    "no": 1,
+    "month": "February",
+    "id": "v32n1",
+    "anchor": "32-1",
+    "rows": 226,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb09/AMNMarch09.pdf"
+    },
+    "title": "AMN 32,1 – February 2009"
+  },
+  {
+    "year": 2009,
+    "vol": 32,
+    "no": 2,
+    "month": "September",
+    "id": "v32n2",
+    "anchor": "32-2",
+    "rows": 225,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnsep09/AMNFall09.pdf"
+    },
+    "title": "AMN 32,2 – September 2009"
+  },
+  {
+    "year": 2010,
+    "vol": 33,
+    "no": 1,
+    "month": "February",
+    "id": "v33n1",
+    "anchor": "33-1",
+    "rows": 388,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb10/AMNSpring10.pdf"
+    },
+    "title": "AMN 33,1 – February 2010"
+  },
+  {
+    "year": 2010,
+    "vol": 33,
+    "no": 2,
+    "month": "September",
+    "id": "v33n2",
+    "anchor": "33-2",
+    "rows": 306,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnsep10/AMNFall10.pdf"
+    },
+    "title": "AMN 33,2 – September 2010"
+  },
+  {
+    "year": 2011,
+    "vol": 34,
+    "no": 1,
+    "month": "February",
+    "id": "v34n1",
+    "anchor": "34-1",
+    "rows": 641,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb11/AMNSpring11.pdf"
+    },
+    "title": "AMN 34,1 – February 2011"
+  },
+  {
+    "year": 2011,
+    "vol": 34,
+    "no": 2,
+    "month": "September",
+    "id": "v34n2",
+    "anchor": "34-2",
+    "rows": 678,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnsep11/AMNFall2011.pdf"
+    },
+    "title": "AMN 34,2 – September 2011"
+  },
+  {
+    "year": 2012,
+    "vol": 35,
+    "no": 1,
+    "month": "February",
+    "id": "v35n1",
+    "anchor": "35-1",
+    "rows": 369,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb12/AMNSpring2012.pdf"
+    },
+    "title": "AMN 35,1 – February 2012"
+  },
+  {
+    "year": 2012,
+    "vol": 35,
+    "no": 2,
+    "month": "August",
+    "id": "v35n2",
+    "anchor": "35-2",
+    "rows": 457,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnaug12/AMNFall2012.pdf"
+    },
+    "title": "AMN 35,2 – August 2012"
+  },
+  {
+    "year": 2013,
+    "vol": 36,
+    "no": 1,
+    "month": "February",
+    "id": "v36n1",
+    "anchor": "36-1",
+    "rows": 397,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb13/AMNSpring2013.pdf"
+    },
+    "title": "AMN 36,1 – February 2013"
+  },
+  {
+    "year": 2013,
+    "vol": 36,
+    "no": 2,
+    "month": "August",
+    "id": "v36n2",
+    "anchor": "36-2",
+    "rows": 294,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnaug13/AMNFall2013.pdf"
+    },
+    "title": "AMN 36,2 – August 2013"
+  },
+  {
+    "year": 2014,
+    "vol": 37,
+    "no": 1,
+    "month": "February",
+    "id": "v37n1",
+    "anchor": "37-1",
+    "rows": 569,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb14/AMNSpring2014.pdf"
+    },
+    "title": "AMN 37,1 – February 2014"
+  },
+  {
+    "year": 2014,
+    "vol": 37,
+    "no": 2,
+    "month": "September",
+    "id": "v37n2",
+    "anchor": "37-2",
+    "rows": 357,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnsep14/AMNFall2014.pdf"
+    },
+    "title": "AMN 37,2 – September 2014"
+  },
+  {
+    "year": 2015,
+    "vol": 38,
+    "no": 1,
+    "month": "February",
+    "id": "v38n1",
+    "anchor": "38-1",
+    "rows": 159,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb15/AMNSpring2015.pdf"
+    },
+    "title": "AMN 38,1 – February 2015"
+  },
+  {
+    "year": 2015,
+    "vol": 38,
+    "no": 2,
+    "month": "August",
+    "id": "v38n2",
+    "anchor": "38-2",
+    "rows": 86,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnaug15/AMNFall2015.pdf"
+    },
+    "title": "AMN 38,2 – August 2015"
+  },
+  {
+    "year": 2016,
+    "vol": 39,
+    "no": 1,
+    "month": "February",
+    "id": "v39n1",
+    "anchor": "39-1",
+    "rows": 251,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb16/AMNSpring2016.pdf"
+    },
+    "title": "AMN 39,1 – February 2016"
+  },
+  {
+    "year": 2016,
+    "vol": 39,
+    "no": 2,
+    "month": "September",
+    "id": "v39n2",
+    "anchor": "39-2",
+    "rows": 260,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnsep16/AMNFall2016.pdf"
+    },
+    "title": "AMN 39,2 – September 2016"
+  },
+  {
+    "year": 2017,
+    "vol": 40,
+    "no": 1,
+    "month": "February",
+    "id": "v40n1",
+    "anchor": "40-1",
+    "rows": 251,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb17/AMNSpring2017.pdf"
+    },
+    "title": "AMN 40,1 – February 2017"
+  },
+  {
+    "year": 2017,
+    "vol": 40,
+    "no": 2,
+    "month": "September",
+    "id": "v40n2",
+    "anchor": "40-2",
+    "rows": 282,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnsep17/AMNFall2017.pdf"
+    },
+    "title": "AMN 40,2 – September 2017"
+  },
+  {
+    "year": 2018,
+    "vol": 41,
+    "no": 1,
+    "month": "February",
+    "id": "v41n1",
+    "anchor": "41-1",
+    "rows": 258,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb18/AMNSpring2018.pdf"
+    },
+    "title": "AMN 41,1 – February 2018"
+  },
+  {
+    "year": 2018,
+    "vol": 41,
+    "no": 2,
+    "month": "September",
+    "id": "v41n2",
+    "anchor": "41-2",
+    "rows": 757,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnsep18/AMNFall2018.pdf"
+    },
+    "title": "AMN 41,2 – September 2018"
+  },
+  {
+    "year": 2019,
+    "vol": 42,
+    "no": 1,
+    "month": "February",
+    "id": "v42n1",
+    "anchor": "42-1",
+    "rows": 280,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb19/AMN-Spring2019.pdf"
+    },
+    "title": "AMN 42,1 – February 2019"
+  },
+  {
+    "year": 2019,
+    "vol": 42,
+    "no": 2,
+    "month": "August",
+    "id": "v42n2",
+    "anchor": "42-2",
+    "rows": 334,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnaug19/AMN-Fall2019.pdf"
+    },
+    "title": "AMN 42,2 – August 2019"
+  },
+  {
+    "year": 2020,
+    "vol": 43,
+    "no": 1,
+    "month": "February",
+    "id": "v43n1",
+    "anchor": "43-1",
+    "rows": 392,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb20/AMN-Spring2020.pdf"
+    },
+    "title": "AMN 43,1 – February 2020"
+  },
+  {
+    "year": 2020,
+    "vol": 43,
+    "no": 2,
+    "month": "September",
+    "id": "v43n2",
+    "anchor": "43-2",
+    "rows": 0,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnsep20/AMN432.pdf"
+    },
+    "title": "AMN 43,2 – September 2020"
+  },
+  {
+    "year": 2021,
+    "vol": 44,
+    "no": 1,
+    "month": "March",
+    "id": "v44n1",
+    "anchor": "44-1",
+    "rows": 41,
+    "ocr": true,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnmar21/AMNSpring2021.pdf"
+    },
+    "title": "AMN 44,1 – March 2021"
+  },
+  {
+    "year": 2021,
+    "vol": 44,
+    "no": 2,
+    "month": "September",
+    "id": "v44n2",
+    "anchor": "44-2",
+    "rows": 120,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnsep21/AMNFall2021.pdf"
+    },
+    "title": "AMN 44,2 – September 2021"
+  },
+  {
+    "year": 2022,
+    "vol": 45,
+    "no": 1,
+    "month": "March",
+    "id": "v45n1",
+    "anchor": "45-1",
+    "rows": 0,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnmar22/AMNSpring2022.pdf"
+    },
+    "title": "AMN 45,1 – March 2022"
+  },
+  {
+    "year": 2022,
+    "vol": 45,
+    "no": 2,
+    "month": "September",
+    "id": "v45n2",
+    "anchor": "45-2",
+    "rows": 154,
+    "ocr": false,
+    "original": {
+      "kind": "pdf",
+      "label": "PDF",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnsep22/AMNFall2022.pdf"
+    },
+    "title": "AMN 45,2 – September 2022"
+  },
+  {
+    "year": 2023,
+    "vol": 46,
+    "no": 1,
+    "month": "March",
+    "id": "v46n1",
+    "anchor": "46-1",
+    "rows": 261,
+    "ocr": false,
+    "original": {
+      "kind": "html",
+      "label": "HTML only",
+      "href": null
+    },
+    "title": "AMN 46,1 – March 2023"
+  },
+  {
+    "year": 2023,
+    "vol": 46,
+    "no": 2,
+    "month": "September",
+    "id": "v46n2",
+    "anchor": "46-2",
+    "rows": 214,
+    "ocr": false,
+    "original": {
+      "kind": "html",
+      "label": "HTML only",
+      "href": null
+    },
+    "title": "AMN 46,2 – September 2023"
+  },
+  {
+    "year": 2024,
+    "vol": 47,
+    "no": 1,
+    "month": "March",
+    "id": "v47n1",
+    "anchor": "47-1",
+    "rows": 233,
+    "ocr": false,
+    "original": {
+      "kind": "html",
+      "label": "HTML only",
+      "href": null
+    },
+    "title": "AMN 47,1 – March 2024"
+  },
+  {
+    "year": 2024,
+    "vol": 47,
+    "no": 2,
+    "month": "October",
+    "id": "v47n2",
+    "anchor": "47-2",
+    "rows": 228,
+    "ocr": false,
+    "original": {
+      "kind": "html",
+      "label": "HTML only",
+      "href": null
+    },
+    "title": "AMN 47,2 – October 2024"
+  },
+  {
+    "year": 2025,
+    "vol": 48,
+    "no": 1,
+    "month": "April",
+    "id": "v48n1",
+    "anchor": "48-1",
+    "rows": 69,
+    "ocr": false,
+    "original": {
+      "kind": "html",
+      "label": "HTML only",
+      "href": null
+    },
+    "title": "AMN 48,1 – April 2025"
+  },
+  {
+    "year": 2025,
+    "vol": 48,
+    "no": 2,
+    "month": "November",
+    "id": "v48n2",
+    "anchor": "48-2",
+    "rows": 74,
+    "ocr": false,
+    "original": {
+      "kind": "html",
+      "label": "HTML only",
+      "href": null
+    },
+    "title": "AMN 48,2 – November 2025"
+  },
+  {
+    "year": 2026,
+    "vol": 49,
+    "no": 1,
+    "month": "May",
+    "id": "v49n1",
+    "anchor": "49-1",
+    "rows": 144,
+    "ocr": false,
+    "original": {
+      "kind": "html",
+      "label": "HTML only",
+      "href": null
+    },
+    "title": "AMN 49,1 – May 2026"
+  }
+]

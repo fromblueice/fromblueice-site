@@ -14,7 +14,8 @@ The public site root is this folder (`antmet/`). Host only the paths below. Do *
 - `vendor/` — d3, topojson-client, world-atlas, and their ISC license texts
 - `robots.txt`
 - `_headers` — security headers for Netlify or Cloudflare Pages
-- `amn/site/` — AMN archive (`index.html`, `search.html`, `issues/`, `data/`)
+- `amn/site/` — AMN archive (`index.html` combined issue list, `search.html` redirect, `issues/` redirect stubs, `issues-data/` lazy fragments, `data/`, `issues-meta.json`)
+- `sitemap.xml`
 
 `nginx-security-headers.conf` is a sample for an nginx host; copy or include it in the server config, do not depend on it as a public page.
 

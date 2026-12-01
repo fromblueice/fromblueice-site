@@ -1,4 +1,10 @@
-"""Build static AMN site: site/index.html, site/issues/*.html, site/search/*.json, survey.csv"""
+"""Build static AMN site from extracted issue text (OCR/PDF pipeline).
+
+After this script writes per-issue HTML, run build_combined.py to merge
+issues into amn/site/index.html, write issues-data/ fragments, and replace
+issues/*.html with redirect stubs. Do not run this full build just to
+refresh chrome or dates.
+"""
 import csv,json,os,re,html,collections,sys
 HERE=os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)

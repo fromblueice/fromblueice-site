@@ -19,3 +19,11 @@ python3 make_publish.py
 That copies only the public paths into `/workspace/antmet-publish-site` and writes `/workspace/antmet-publish-site.zip`. See `DEPLOY.md` for the allowlist (do not upload `amn/pdf/` or other working files).
 
 To refresh generated HTML after editing sources or catalog data, run `python3 build.py` in this directory. Do not rerun a full AMN PDF/OCR build unless you intend to; the public archive already lives under `amn/site/`.
+
+The AMN archive is one page (`amn/site/index.html`) plus per-issue fragments in `amn/site/issues-data/`. After changing issue HTML, regenerate it with:
+
+```bash
+python3 amn/build_combined.py
+```
+
+Do not rerun a full AMN PDF/OCR build unless you intend to. Previous issue URLs under `amn/site/issues/` are small redirect pages.
