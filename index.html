@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>US Antarctic Meteorites — ANSMET collection map</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Interactive map of 23,894 meteorites from the US Antarctic Search for Meteorites (ANSMET) collection, with filters, charts, CSV download, and an archive of the Antarctic Meteorite Newsletter.">
+<link rel="stylesheet" href="css/style.css">
+<script src="vendor/d3.min.js" defer></script>
+<script src="vendor/topojson-client.min.js" defer></script>
+<script src="js/common.js" defer></script>
+<script src="js/map.js" defer></script>
+</head>
+<body class="map">
+<header>
+  <h1>US Antarctic Meteorites (ANSMET) — where they were found</h1>
+  <p>Recovery sites of the US Antarctic Search for Meteorites program, aggregated by icefield · <a href="amn/site/index.html">Antarctic Meteorite Newsletter archive (pilot)</a> · <a href="about.html">About &amp; sources</a></p>
+</header>
+<main>
+  <div id="mapbox"><svg id="map"></svg><div id="tip"></div></div>
+  <aside>
+    <div class="card">
+      <h3>Filters</h3>
+      <label>Class group <select id="fcls"><option value="">All</option></select></label>
+      <label>Years <input id="y0" class="year-input" type="number"> – <input id="y1" class="year-input" type="number"></label>
+      <label>Circle size by <select id="fsize"><option value="n">count</option><option value="m">total mass</option></select></label>
+      <div class="row"><a href="antmet_clean.csv" download>Full CSV</a><a href="#" id="dl">Download filtered CSV</a></div>
+    </div>
+    <div class="card">
+      <h3>Selection</h3>
+      <div class="row">
+        <div><div class="big" id="sn">0</div>meteorites</div>
+        <div><div class="big" id="sm">0</div>kg total</div>
+        <div><div class="big" id="ss">0</div>sites</div>
+      </div>
+    </div>
+    <div class="card"><h3>By collection year</h3><svg id="hy" width="330" height="140"></svg></div>
+    <div class="card"><h3>By class group</h3><svg id="hc" width="330" height="190"></svg></div>
+  </aside>
+</main>
+<footer class="site-footer"><p class="update-dates">Data last updated: 30 November 2026 · Site updated: 30 November 2026</p><p class="legal-footer">Independent volunteer project, not affiliated with or endorsed by NASA, NSF, the Smithsonian Institution or ANSMET. Data: NASA JSC Antarctic Meteorite Collection; Antarctic Meteorite Newsletter (NASA JSC). Coordinates are approximate. Sample requests go through NASA JSC only. Base map: Made with Natural Earth. Published as From Blue Ice. <a href="about.html">About &amp; sources</a></p></footer>
+</body>
+</html>

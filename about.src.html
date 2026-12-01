@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>About &amp; sources — fromblueice</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="About fromblueice: sources, methods, citation, and credits for this independent map and archive of US Antarctic meteorites.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="about">
+<header>
+  <p class="kicker"><a href="index.html">Collection map</a> · <a href="amn/site/index.html">AMN archive</a> · <a href="changelog.html">Changelog</a></p>
+  <h1>About fromblueice</h1>
+</header>
+<main class="about-main">
+  <p class="lead">fromblueice is an independent, non-commercial project. It is not affiliated with or endorsed by NASA, NSF, the Smithsonian or ANSMET.</p>
+
+  <p>This is a volunteer project. NASA, NSF, the Smithsonian Institution and ANSMET have not reviewed or endorsed this site.</p>
+
+  <h2>Sources</h2>
+
+  <div class="source">
+    <h3>Antarctic Meteorite Collection</h3>
+    <p>NASA Johnson Space Center, Astromaterials Acquisition &amp; Curation Office. Public Antarctic Meteorite API: <a href="https://curator.jsc.nasa.gov/antmet/">https://curator.jsc.nasa.gov/antmet/</a></p>
+    <p class="meta">Retrieved: __DATA_UPDATED__ · Coverage: 23,894 specimens, as returned by that API at the time of retrieval. Class groups, classifications, years, masses and site codes are taken from the API fields.</p>
+  </div>
+
+  <div class="source">
+    <h3>Antarctic Meteorite Newsletter (AMN)</h3>
+    <p>NASA Johnson Space Center, with contributions from the Smithsonian Institution and ANSMET, 1978–2026. Original index: <a href="https://curator.jsc.nasa.gov/antmet/amn/amn.cfm">https://curator.jsc.nasa.gov/antmet/amn/amn.cfm</a></p>
+    <p class="meta">Retrieved: __DATA_UPDATED__ · Coverage: 108 issues, 1978–2026 (volumes 1–49). 99 issues were read from PDF files and 9 from HTML pages (no PDF was available). Every issue page on this site links to its original PDF, or to the original web pages where there is no PDF. Always verify extracted text against that original.</p>
+  </div>
+
+  <div class="source">
+    <h3>Icefield coordinates</h3>
+    <p>Points used on the map are stored in this project’s <code>sites_coords.csv</code> file (one latitude and longitude per site code). They were checked against the Meteoritical Bulletin and the SCAR gazetteer, as noted in the project record.</p>
+  </div>
+
+  <div class="source">
+    <h3>Base map</h3>
+    <p>Made with Natural Earth (public domain): <a href="https://www.naturalearthdata.com/">https://www.naturalearthdata.com/</a>, via the world-atlas cartographic package.</p>
+  </div>
+
+  <div class="source">
+    <h3>Libraries</h3>
+    <p>d3 and topojson-client (ISC License, Copyright Mike Bostock / Michael Bostock). world-atlas is also under the ISC License (Copyright Michael Bostock). License texts are in <a href="vendor/LICENSE-d3.txt">vendor/LICENSE-d3.txt</a>, <a href="vendor/LICENSE-topojson-client.txt">vendor/LICENSE-topojson-client.txt</a> and <a href="vendor/LICENSE-world-atlas.txt">vendor/LICENSE-world-atlas.txt</a>.</p>
+  </div>
+
+  <p class="meta">Data last updated: __DATA_UPDATED__ · Site updated: __SITE_UPDATED__</p>
+
+  <h2>Sample requests</h2>
+  <p>Sample requests must be made through NASA JSC, not through this site: <a href="https://curator.jsc.nasa.gov/antmet/requests.cfm?section=general">https://curator.jsc.nasa.gov/antmet/requests.cfm?section=general</a>.</p>
+  <p>Antarctic meteorites in the U.S. collection are not for sale and are not distributed to private individuals; research samples are available only through NASA JSC’s request process.</p>
+
+  <h2>Methodology</h2>
+  <p>The catalog was downloaded from the public Antarctic Meteorite API, once by collection site and once by collection year, then de-duplicated by sample ID. The map plots 23,894 specimens. Circle size can be set to count or total mass; filters use the API class group (<code>CLASS1NAME</code>: for example Ordinary Chondrites, Carbonaceous Chondrites, Achondrites) and the collection year. Finer names (<code>CLASSIFICATION</code>) appear in tooltips and in the CSV download.</p>
+  <p>Coordinates on the map are approximate: one point per icefield, not individual find locations. Those points come from <code>sites_coords.csv</code> (53 site codes in the current catalog). Project notes record that 14 sites were checked against the Meteoritical Bulletin and the SCAR gazetteer, and that sources disagree for Tentacle Ridge.</p>
+  <p>Newsletter text was extracted from each issue and split into sections with issue-specific handling for about seven layouts. Some older scans were read with OCR. Parsed sample tables were compared with the NASA JSC API: about 95% of the API catalog is represented in the extracted tables; about 99% of the extracted sample numbers appear in the API; mass agrees in about 94% of those comparisons. Some issues include third-party material; that text is not reproduced here and is linked to the original issue instead.</p>
+  <p class="ocr-note">Text was extracted by OCR and may contain errors; the original PDF is authoritative.</p>
+
+  <h2>How to cite</h2>
+  <p class="cite">From Blue Ice (2026). fromblueice. <a href="https://fromblueice.com/">fromblueice.com</a>.</p>
+  <p>For research, please also cite the primary sources: the NASA JSC Antarctic Meteorite Collection, the Antarctic Meteorite Newsletter issue you used, and, where you rely on fall or find information, the Meteoritical Bulletin.</p>
+
+  <h2>Our content</h2>
+  <p>Original work on this site by From Blue Ice — the code, the compiled datasets <code>samples.json</code> and <code>sample_rows.csv</code>, the map and other visualizations, and the About and methodology texts — is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Source data from the NASA JSC Antarctic Meteorite Collection and the Antarctic Meteorite Newsletter are U.S. government works and are not covered by that license. Third-party material is not reproduced here and remains with its rightsholders. Library licenses are listed above.</p>
+
+  <h2>Corrections</h2>
+  <p>Changes to the site are listed in the <a href="changelog.html">changelog</a>.</p>
+
+  <h2>About the author</h2>
+  <p>This site is published under the name From Blue Ice.</p>
+
+  <h2>Privacy</h2>
+  <p>This site has no analytics, no cookies and no forms. Search on the archive pages runs in your browser and does not send queries to a server.</p>
+</main>
+__FOOTER__
+</body>
+</html>

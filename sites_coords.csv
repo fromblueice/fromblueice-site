@@ -1,0 +1,54 @@
+sitecode,sitename,lat,lon,confidence
+ALH,Allan Hills,-76.73,159.67,high
+AMU,Amundsen Glacier,-85.583333,-159.0,verified
+BEC,Beckett Nunatak,-76.03,161.18,medium
+BOW,Bowden Neve,-83.50,165.00,medium
+BTN,Bates Nunataks,-80.25,153.50,medium
+BUC,Buckley Island,-84.98,164.80,medium
+CMS,Cumulus Hills,-85.20,-175.00,medium
+CRA,Mt. Cranfield,-83.633333,160.9,verified
+CRE,Mt. Crean,-77.87,159.50,medium
+DAV,David Glacier,-75.316667,162.0,verified
+DEV,Devil's Glacier,-86.262778,-165.056111,verified
+DEW,Mt. DeWitt,-77.20,159.83,high
+DNG,D'Angelo Bluff,-87.3,-154.0,verified
+DOM,Dominion Range,-85.70,166.00,high
+DRP,Derrick Peak,-80.07,156.38,high
+EET,Elephant Moraine,-76.18,157.17,high
+FIN,Finger Ridge,-79.183333,157.0,verified
+GDR,Gardner Ridge,-86.933333,-148.55,verified
+GEO,Geologists Range,-82.50,155.50,medium
+GRA,Graves Nunataks,-86.72,-141.50,high
+GRO,Grosvenor Mountains,-85.67,-175.00,high
+HOW,Mt. Howe,-87.37,-149.50,high
+ILD,Inland Forts,-77.60,161.00,medium
+KLE,Klein Ice Field,-86.933333,-144.3,verified
+LAP,LaPaz Ice Field,-86.37,-70.00,high
+LAR,Larkman Nunatak,-85.77,179.38,high
+LEW,Lewis Cliff,-84.28,161.08,high
+LON,Lonewolf Nunataks,-81.33,152.83,high
+MAC,MacAlpine Hills,-84.22,160.50,high
+MBR,Mount Baldr,-77.60,160.60,medium
+MCY,MacKay Glacier,-76.97,160.80,medium
+MET,Meteorite Hills,-79.68,155.75,high
+MIL,Miller Range,-83.25,157.50,high
+NOD,Nødtvedt Nunataks,-86.469167,-162.551111,verified
+ODE,Odell Glacier,-76.68,159.95,medium
+OTT,Outpost Nunatak,-75.83,161.00,medium
+PAT,Patuxent Range,-84.72,-63.50,high
+PCA,Pecora Escarpment,-85.63,-68.70,high
+PGP,Purgatory Peak,-77.33,162.30,medium
+PRA,Mt. Pratt,-85.4,176.683333,verified
+PRE,Mt. Prestrud,-86.566667,-165.116667,verified
+QUE,Queen Alexandra Range,-84.60,168.00,high
+RBT,Roberts Massif,-85.53,-177.00,high
+RKP,Reckling Peak,-76.27,159.25,high
+SAN,Sandford Cliffs,-83.9,159.283333,verified
+SCO,Scott Glacier,-86.00,-153.00,medium
+STE,Stewart Hills,-84.20,-86.00,medium
+SZA,Szabo Bluff,-86.483333,-144.8,verified
+TEN,Tentacle Ridge,-80.25,153.5,verified
+TIL,Thiel Mountains,-85.25,-91.00,high
+TYR,Taylor Glacier,-77.73,162.10,medium
+WIS,Wisconsin Range,-86.00,-125.00,medium
+WSG,Mt. Wisting,-86.43,-165.50,medium

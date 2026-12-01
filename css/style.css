@@ -1,0 +1,90 @@
+/* fromblueice — shared stylesheet
+   Map page:  body.map
+   AMN archive: body.amn
+*/
+
+/* ===== Map (index.html) ===== */
+body.map{
+  --bg:#0d1b2a;
+  --panel:#14263a;
+  --ink:#e8eef5;
+  --mut:#8aa1b8;
+  --acc:#ff9f43;
+}
+body.map *{box-sizing:border-box}
+body.map{margin:0;font:14px/1.4 system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+body.map header{padding:14px 22px;border-bottom:1px solid #22384f}
+body.map h1{margin:0;font-size:20px}
+body.map header p{margin:2px 0 0;color:var(--mut)}
+body.map main{display:grid;grid-template-columns:1fr 360px;gap:14px;padding:14px 22px}
+body.map #mapbox{background:radial-gradient(circle at 50% 50%,#1b3550,#0d1b2a 75%);border-radius:12px;position:relative;min-height:640px}
+body.map svg#map{width:100%;height:640px;display:block}
+body.map .land{fill:#eef4fa;stroke:#9fb6cc;stroke-width:.6}
+body.map .grat{fill:none;stroke:#2f4d6b;stroke-width:.5}
+body.map .site{fill:var(--acc);fill-opacity:.6;stroke:#fff;stroke-width:.8;cursor:pointer}
+body.map .site:hover{fill-opacity:.95}
+body.map .lbl{font-size:10px;fill:#1d3248;pointer-events:none;font-weight:600}
+body.map aside{display:flex;flex-direction:column;gap:12px}
+body.map .card{background:var(--panel);border-radius:12px;padding:12px 14px}
+body.map .card h3{margin:0 0 8px;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
+body.map select,body.map input{background:#0d1b2a;color:var(--ink);border:1px solid #2f4d6b;border-radius:6px;padding:4px 6px}
+body.map .year-input{width:70px}
+body.map label{display:block;margin:6px 0}
+body.map .big{font-size:26px;font-weight:700;color:var(--acc)}
+body.map #tip{position:absolute;pointer-events:none;background:#fff;color:#123;padding:10px 12px;border-radius:8px;font-size:12.5px;box-shadow:0 4px 14px #0008;display:none;max-width:280px}
+body.map #tip b{font-size:14px}
+body.map .tip-mut{color:#789}
+body.map .bar{fill:var(--acc)}
+body.map .axis text{fill:var(--mut);font-size:10px}
+body.map .axis path,body.map .axis line{stroke:#2f4d6b}
+body.map a{color:var(--acc)}
+body.map footer{padding:10px 22px 20px;color:var(--mut);font-size:12px}
+body.map .row{display:flex;justify-content:space-between;gap:8px}
+body.map .cb{font-size:12px}
+
+/* ===== AMN archive (amn/site/) ===== */
+body.amn{font-family:system-ui,sans-serif;max-width:1100px;margin:auto;padding:1em;line-height:1.4}
+body.amn pre{white-space:pre-wrap;background:#f6f6f6;padding:.6em;font-size:13px;border-left:3px solid #ccc}
+body.amn .ocr{background:#fff3cd;color:#7a5b00;border-radius:3px;padding:0 4px;font-size:12px}
+body.amn .cat{font-size:12px;background:#e3ecff;border-radius:3px;padding:0 4px}
+body.amn table{border-collapse:collapse;font-size:13px}
+body.amn td,body.amn th{border:1px solid #ddd;padding:2px 6px}
+body.amn nav a{margin-right:.6em}
+body.amn details{margin:.4em 0}
+body.amn summary{cursor:pointer;font-weight:600}
+body.amn .pg{font-size:12px;color:#666}
+
+
+/* ===== Site-wide footer and dates ===== */
+.site-footer{margin-top:1.5em;padding:14px 0 8px;font-size:11px;line-height:1.45}
+body.map .site-footer,body.about .site-footer,body.changelog .site-footer{padding:14px 22px 22px;border-top:1px solid #22384f;color:var(--mut)}
+body.amn .site-footer{border-top:1px solid #ddd;color:#667}
+.site-footer .legal-footer,.site-footer .update-dates{margin:0 0 .5em}
+.site-footer a{text-decoration:underline}
+body.amn .site-footer a{color:#456}
+.ocr-note{font-size:13px;color:#555;margin:.6em 0 1em}
+body.amn .third-party{background:#f7f4ee;border-left:3px solid #c4b392;padding:.7em .9em;margin:.8em 0;max-width:50em}
+.third-party a{font-weight:600}
+
+/* ===== About / changelog (dark polar, readable type) ===== */
+body.about,body.changelog{
+  --bg:#0d1b2a;--panel:#14263a;--ink:#e8eef5;--mut:#8aa1b8;--acc:#ff9f43;
+  margin:0;background:var(--bg);color:var(--ink);
+  font:18px/1.55 system-ui,Segoe UI,Roboto,sans-serif;
+}
+body.about *,body.changelog *{box-sizing:border-box}
+body.about a,body.changelog a{color:var(--acc)}
+body.about header,body.changelog header{padding:22px 22px 10px;border-bottom:1px solid #22384f}
+body.about .kicker,body.changelog .kicker{margin:0 0 8px;color:var(--mut);font-size:14px}
+body.about h1,body.changelog h1{margin:0;font-size:2rem;line-height:1.25;font-weight:700}
+body.about .about-main,body.changelog .about-main{max-width:42rem;margin:0 auto;padding:22px 22px 2rem}
+body.about .lead{font-size:1.15rem;line-height:1.5;margin:0 0 1.4em}
+body.about h2,body.changelog h2{margin:1.6em 0 .5em;font-size:1.2rem;color:var(--ink);letter-spacing:0}
+body.about p,body.changelog p{margin:.6em 0}
+body.about ul,body.changelog ul{margin:.4em 0 1em;padding-left:1.2em}
+body.about li,body.changelog li{margin:.25em 0}
+body.about .source{background:var(--panel);border-radius:10px;padding:12px 16px;margin:0 0 12px}
+body.about .source h3{margin:0 0 6px;font-size:1.02rem}
+body.about .source p{margin:.25em 0;font-size:16px}
+body.about .meta{color:var(--mut);font-size:15px}
+body.about .cite{background:var(--panel);border-radius:10px;padding:12px 16px;font-size:16px}

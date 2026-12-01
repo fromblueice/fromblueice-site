@@ -1,0 +1,21 @@
+# From Blue Ice
+
+A volunteer static site for the U.S. Antarctic meteorite collection: an interactive map of the NASA JSC catalog and an archive of the Antarctic Meteorite Newsletter (AMN). Live site: [fromblueice.com](https://fromblueice.com/).
+
+This is an independent project, not affiliated with or endorsed by NASA, NSF, the Smithsonian Institution, or ANSMET.
+
+## License
+
+Original work on this site — the code, the compiled datasets, the map and other visualizations, and the About and methodology texts — is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source data from the NASA JSC Antarctic Meteorite Collection and the Antarctic Meteorite Newsletter are U.S. government works and are not covered by that license. Third-party material is not reproduced here.
+
+## Rebuild the publish package
+
+From this directory:
+
+```bash
+python3 make_publish.py
+```
+
+That copies only the public paths into `/workspace/antmet-publish-site` and writes `/workspace/antmet-publish-site.zip`. See `DEPLOY.md` for the allowlist (do not upload `amn/pdf/` or other working files).
+
+To refresh generated HTML after editing sources or catalog data, run `python3 build.py` in this directory. Do not rerun a full AMN PDF/OCR build unless you intend to; the public archive already lives under `amn/site/`.

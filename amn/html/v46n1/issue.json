@@ -1,0 +1,2719 @@
+{
+ "volume": "46",
+ "number": "1",
+ "month": "March",
+ "year": "2023",
+ "sections": [
+  {
+   "title": "Program News",
+   "url": "https://curator.jsc.nasa.gov/antmet/amn/amnmar23/ProgramNews.cfm",
+   "text": "Volume 46 No. 1 \u2013 March 2023\r\n\n  Program News\n\n  Curator Comments\n\n  Kevin Righter, NASA-JSC\n\n\tThis newsletter announces the availability of 140 new meteorites collected from the 2018-19 and 2019-2020 ANSMET seasons in the Dominion Range (DOM).    Samples include a CBb chondrite, a CM2 chondrite, and an ungrouped iron.  In addition to these new samples, we announce the reclassification of many samples including all our CV chondrites, several other carbonaceous chondrites (CMs that were classified as COs), and a few more CO3 from the Dominion Range pairing group.\r\n\n    Re-classifications and/or pairing assessments\n\n\tUpdates to all CV chondrites in the US Antarctic meteorite collection\n\n\tReclassification and pairing based on Raman spectroscopy (petrologic types), and on EMPA determined Ni content of metal and sulfide, and magnetic susceptibility (Reduced, Oxidized A, and Oxidized B).  Pairing based on find location, mineralogy, mineral composition, and petrologic type.  Details are reported in Righter et al. (2022); doi: 10.1111/maps.13932.\r\n\nSample\t\r\nOriginal Mass\t\r\nAMN\t\r\nClassification\t\r\nPairing\t\r\nUpdated Classification\t\r\nUpdated pairing\t\r\n\nALH 81003\t\r\n10.07\t\r\n6,1\t\r\nCV3 Chondrite\t\r\nALH 81003\t\r\nCV oxidized A 3.7\t\r\nALH 81003\t\r\n\nALH 81258\t\r\n1.083\t\r\n8,1\t\r\nCV3 Chondrite\t\r\nALH 81003\t\r\nCV oxidized A 3.7\t\r\nALH 81003\t\r\n\nALH 84028\t\r\n735.9\t\r\n9,4\t\r\nCV3 Chondrite\t\r\nALH 84028\t\r\nCV oxidized A 3.7\t\r\nALH 81003\t\r\n\nALH 84037\t\r\n3.04\t\r\n9,2\t\r\nCV3 Chondrite\t\r\nALH 84028\t\r\nCV reduced 3.5\t\r\n-\t\r\n\nALH 85006\t\r\n48.96\t\r\n9,3\t\r\nCV3 Chondrite\t\r\n\nCV oxidized B 3.5\t\r\n-\t\r\n\nDOM 08476\t\r\n25.079\t\r\n34,1\t\r\nCV3 Chondrite\t\r\n\nCV oxidized A 3.7\t\r\n-\t\r\n\nDOM 10102\t\r\n61.072\t\r\n34,2\t\r\nCV3 Chondrite\t\r\n\nCV reduced 3.6\t\r\nDOM 10102\t\r\n\nDOM 10257\t\r\n11.72\t\r\n37,1\t\r\nCV3 Chondrite\t\r\n\nCV reduced 3.6\t\r\nDOM 10102\t\r\n\nDOM 10351\t\r\n38.374\t\r\n34,2\t\r\nCV3 Chondrite\t\r\n\nCV reduced 3.6\t\r\nDOM 10102\t\r\n\nEET 92128\t\r\n1.241\t\r\n17,3\t\r\nCV3 Chondrite\t\r\n\nCV oxidized B 3.1\t\r\n-\t\r\n\nEET 96026\t\r\n225.997\t\r\n21,1\t\r\nCV3 Chondrite (Reduced)\t\r\n\nCV oxidized A 3.5\t\r\n-\t\r\n\nGRA 06101\t\r\n3555\t\r\n30,2\t\r\nCV3 Chondrite\t\r\n\nCV oxidized A 3.7\t\r\nGRA 06101\t\r\n\nGRA 06130\t\r\n13.639\t\r\n30,2\t\r\nCV3 Chondrite\t\r\n\nCV oxidized A 3.7\t\r\nGRA 06101\t\r\n\nGRO 95652\t\r\n93.326\t\r\n21,1\t\r\nCV3 Chondrite\t\r\n\nCV reduced 3.6\t\r\n-\t\r\n\nLAP 02206\t\r\n1284.6\t\r\n26,2\t\r\nCV3 Chondrite\t\r\nLAP 02206\t\r\nCV oxidized A 3.7\t\r\nLAP 02206\t\r\n\nLAP 02228\t\r\n335.8\t\r\n26,2\t\r\nCV3 Chondrite\t\r\nLAP 02206\t\r\nCV oxidized A 3.7\t\r\nLAP 02206\t\r\n\nLAP 04843\t\r\n108.639\t\r\n29,1\t\r\nCV3 Chondrite\t\r\n\nCV oxidized A 3.7\t\r\nLAP 02206\t\r\n\nLAR 04364\t\r\n5.823\t\r\n30,2\t\r\nCV3 Chondrite\t\r\n\nCV oxidized A 3.7\t\r\nLAR 04364\t\r\n\nLAR 06317\t\r\n167.168\t\r\n31,1\t\r\nCV3 Chondrite\t\r\n\nCV oxidized B 3.6\t\r\nLAR 06317\t\r\n\nLAR 06628\t\r\n27.04\t\r\n31,2\t\r\nCV3 Chondrite\t\r\n\nCV oxidized B 3.6\t\r\nLAR 06317\t\r\n\nLAR 06867\t\r\n6.545\t\r\n31,1\t\r\nCV3 Chondrite\t\r\n\nCV oxidized B 3.6\t\r\nLAR 06317\t\r\n\nLAR 12002\t\r\n4855\t\r\n36,2\t\r\nCV3 Chondrite\t\r\n\nCV oxidized B 3.6\t\r\nLAR 06317\t\r\n\nLAR 12049\t\r\n23.134\t\r\n36,2\t\r\nCV3 Chondrite\t\r\n\nCV oxidized B 3.6\t\r\nLAR 06317\t\r\n\nLAR 12100\t\r\n24.572\t\r\n36,2\t\r\nCV3 Chondrite\t\r\n\nCV oxidized A 3.7\t\r\nLAR 04364\t\r\n\nLAR 12154\t\r\n47.2\t\r\n39,2\t\r\nCV3 Chondrite\t\r\n\nCV reduced 3.7\t\r\n-\t\r\n\nLEW 86006\t\r\n0.834\t\r\n10,2\t\r\nCV3 Chondrite\t\r\n\nCV oxidized A 3.7\t\r\n-\t\r\n\nMAC 02528\t\r\n5.607\t\r\n27,3\t\r\nCV3 Chondrite\t\r\n\nCV oxidized B 3.1\t\r\n-\t\r\n\nMCY 05219\t\r\n144.994\t\r\n29,2\t\r\nCV3 Chondrite\t\r\n\nCV oxidized B 3.6\t\r\n-\t\r\n\nMET 00429\t\r\n30.485\t\r\n25,2\t\r\nCV3 Chondrite\t\r\nMET 00429\t\r\nCV oxidized B 3.6\t\r\nMET 00429\t\r\n\nMET 00430\t\r\n151.7\t\r\n25,2\t\r\nCV3 Chondrite\t\r\nMET 00429\t\r\nCV oxidized B 3.6\t\r\nMET 00429\t\r\n\nMET 00634\t\r\n3.064\t\r\n26,1\t\r\nCV3 Chondrite\t\r\nMET 00634\t\r\nCV oxidized B 3.6\t\r\nMET 00429\t\r\n\nMET 00742\t\r\n1.189\t\r\n26,1\t\r\nCV3 Chondrite\t\r\nMET 00634\t\r\nCV oxidized B 3.6\t\r\nMET 00429\t\r\n\nMET 00747\t\r\n5.036\t\r\n26,1\t\r\nCV3 Chondrite\t\r\nMET 00634\t\r\nCV oxidized B 3.6\t\r\nMET 00429\t\r\n\nMET 00761\t\r\n5.984\t\r\n26,1\t\r\nCV3 Chondrite\t\r\nMET 00634\t\r\nCV oxidized B 3.6\t\r\nMET 00429\t\r\n\nMET 01017\t\r\n238\t\r\n26,2\t\r\nCV3 Chondrite (Anomalous)\t\r\n\nCV reduced 3.7\t\r\n-\t\r\n\nMET 01074\t\r\n46.198\t\r\n25,2\t\r\nCV3 Chondrite\t\r\nMET 01074\t\r\nCV oxidized B 3.6\t\r\nMET 00429\t\r\n\nMET 01080\t\r\n3.449\t\r\n25,2\t\r\nCV3 Chondrite\t\r\nMET 01074\t\r\nCV oxidized B 3.6\t\r\nMET 00429\t\r\n\nMIL 07002\t\r\n758.387\t\r\n31,2\t\r\nCV3 Chondrite\t\r\n\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 07277\t\r\n34.096\t\r\n33,1\t\r\nCV3 Chondrite\t\r\n\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 07385\t\r\n3.847\t\r\n34,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 07403\t\r\n0.53\t\r\n33,2\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 07590\t\r\n1.75\t\r\n33,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 07597\t\r\n0.98\t\r\n33,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV reduced 3.6\t\r\nMIL 07597\t\r\n\nMIL 07669\t\r\n15.75\t\r\n33,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 07671\t\r\n19.42\t\r\n32,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 07678\t\r\n7.66\t\r\n33,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 07681\t\r\n20.69\t\r\n33,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 07683\t\r\n3.08\t\r\n33,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 07684\t\r\n1.31\t\r\n33,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 07685\t\r\n9.66\t\r\n33,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 07686\t\r\n13.38\t\r\n32,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 07690\t\r\n4.933\t\r\n33,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 07691\t\r\n3.998\t\r\n33,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 07694\t\r\n12.738\t\r\n33,2\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 07696\t\r\n16.447\t\r\n33,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 07697\t\r\n15.47\t\r\n32,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV reduced 3.6\t\r\nMIL 07597\t\r\n\nMIL 07698\t\r\n25.1\t\r\n32,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 07699\t\r\n1.958\t\r\n33,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 090072\t\r\n281.5\t\r\n33,2\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 090170\t\r\n2.5\t\r\n34,2\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 090171\t\r\n10.4\t\r\n34,2\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 090172\t\r\n0.56\t\r\n34,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 090173\t\r\n2.05\t\r\n34,2\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 090174\t\r\n0.78\t\r\n34,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 090175\t\r\n2.43\t\r\n34,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 090176\t\r\n3.6\t\r\n34,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 090177\t\r\n1.09\t\r\n34,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 090178\t\r\n0.74\t\r\n34,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 090179\t\r\n1.2\t\r\n34,2\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 090184\t\r\n0.65\t\r\n34,1\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 090354\t\r\n0.781\t\r\n34,2\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV reduced 3.7\t\r\nMIL 07597\t\r\n\nMIL 090444\t\r\n1.06\t\r\n34,2\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV reduced 3.7\t\r\nMIL 07597\t\r\n\nMIL 090646\t\r\n11.395\t\r\n35,2\t\r\nCV3 Chondrite\t\r\n\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 090677\t\r\n3.94\t\r\n35,1\t\r\nCV3 Chondrite\t\r\n\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 090981\t\r\n38.49\t\r\n35,1\t\r\nCV3 Chondrite\t\r\n\nCV reduced 3.1-3.6\t\r\n-\t\r\n\nMIL 091010\t\r\n51.66\t\r\n33,2\t\r\nCV3 Chondrite\t\r\nMIL 07590\t\r\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 11097\t\r\n69.63\t\r\n36,1\t\r\nCV3 Chondrite\t\r\n\nCV oxidized B 3.6\t\r\n-\t\r\n\nMIL 11206\t\r\n40.03\t\r\n35,2\t\r\nCV3 Chondrite\t\r\n\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 13032\t\r\n0.595\t\r\n40,1\t\r\nCV3 Chondrite\t\r\n\nCV oxidized A 3.7\t\r\nMIL 13328\t\r\n\nMIL 13067\t\r\n2.462\t\r\n39,2\t\r\nCV3 Chondrite\t\r\n\nCV oxidized A 3.7\t\r\nMIL 13328\t\r\n\nMIL 13117\t\r\n0.78\t\r\n39,2\t\r\nCV3 Chondrite\t\r\n\nCV oxidized A 3.7\t\r\nMIL 13328\t\r\n\nMIL 13118\t\r\n0.709\t\r\n39,2\t\r\nCV3 Chondrite\t\r\n\nCV oxidized A 3.7\t\r\nMIL 13328\t\r\n\nMIL 13241\t\r\n0.642\t\r\n40,1\t\r\nCV3 Chondrite\t\r\n\nCV oxidized A 3.7\t\r\nMIL 13328\t\r\n\nMIL 13328\t\r\n69.008\t\r\n38,2\t\r\nCV3 Chondrite\t\r\n\nCV oxidized A 3.7\t\r\nMIL 13328\t\r\n\nMIL 15123\t\r\n55.684\t\r\n42,1\t\r\nCV3 Chondrite\t\r\nMIL 15123\t\r\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 15148\t\r\n3.92\t\r\n42,1\t\r\nCV3 Chondrite\t\r\nMIL 15123\t\r\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 15192\t\r\n12.391\t\r\n42,1\t\r\nCV3 Chondrite\t\r\nMIL 15123\t\r\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 15227\t\r\n2.511\t\r\n42,1\t\r\nCV3 Chondrite\t\r\nMIL 15123\t\r\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 15229\t\r\n2.888\t\r\n42,1\t\r\nCV3 Chondrite\t\r\nMIL 15123\t\r\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 15230\t\r\n30.116\t\r\n39,2\t\r\nCV3 Chondrite\t\r\n\nCV oxidized A 3.7\t\r\nMIL 13328\t\r\n\nMIL 15240\t\r\n5.41\t\r\n42,1\t\r\nCV3 Chondrite\t\r\nMIL 15123\t\r\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 15247\t\r\n7.41\t\r\n42,1\t\r\nCV3 Chondrite\t\r\nMIL 15123\t\r\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 15254\t\r\n21.468\t\r\n41,2\t\r\nCV3 Chondrite\t\r\nMIL 15254\t\r\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 15255\t\r\n7.492\t\r\n41,2\t\r\nCV3 Chondrite\t\r\nMIL 15254\t\r\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 15257\t\r\n11.258\t\r\n41,2\t\r\nCV3 Chondrite\t\r\nMIL 15254\t\r\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 15264\t\r\n4.542\t\r\n42,1\t\r\nCV3 Chondrite\t\r\nMIL 15123\t\r\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 15265\t\r\n5.6\t\r\n42,1\t\r\nCV3 Chondrite\t\r\nMIL 15123\t\r\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 15268\t\r\n4.018\t\r\n42,1\t\r\nCV3 Chondrite\t\r\nMIL 15123\t\r\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 15306\t\r\n9.012\t\r\n42,2\t\r\nCV3 Chondrite\t\r\n\nCV oxidized A 3.7\t\r\nMIL 07590\t\r\n\nMIL 15363\t\r\n21.517\t\r\n42,1\t\r\nCV3 Chondrite\t\r\nMIL 15123\t\r\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 15381\t\r\n181.02\t\r\n39,2\t\r\nCV3 Chondrite\t\r\n\nCV reduced 3.6\t\r\n-\t\r\n\nMIL 15472\t\r\n2.32\t\r\n42,2\t\r\nCV3 Chondrite\t\r\n\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 15480\t\r\n10.816\t\r\n42,2\t\r\nCV3 Chondrite\t\r\nMIL 15480\t\r\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 15511\t\r\n10.3\t\r\n42,1\t\r\nCV3 Chondrite\t\r\nMIL 15123\t\r\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 15516\t\r\n3.29\t\r\n42,1\t\r\nCV3 Chondrite\t\r\nMIL 15123\t\r\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 15524\t\r\n1.39\t\r\n40,2\t\r\nCV3 Chondrite\t\r\nMIL 15524\t\r\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 15555\t\r\n4.483\t\r\n42,2\t\r\nCV3 Chondrite\t\r\nMIL 15480\t\r\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nMIL 15565\t\r\n0.85\t\r\n40,2\t\r\nCV3 Chondrite\t\r\nMIL 15524\t\r\nCV reduced 3.6\t\r\nMIL 07277\t\r\n\nQUE 93429\t\r\n7.76\t\r\n18,1\t\r\nCV3 Chondrite\t\r\nQUE 93429\t\r\nCV reduced 3.6\t\r\nQUE 93429\t\r\n\nQUE 93639\t\r\n1.612\t\r\n18,2\t\r\nCV3 Chondrite\t\r\nQUE 93429\t\r\nCV oxidized A 3.7\t\r\nQUE 93639\t\r\n\nQUE 93744\t\r\n7.66\t\r\n18,2\t\r\nCV3 Chondrite\t\r\nQUE 93429\t\r\nCV reduced 3.6\t\r\nQUE 93429\t\r\n\nQUE 94366\t\r\n0.803\t\r\n19,1\t\r\nCV3 Chondrite\t\r\nQUE 94366\t\r\nCV reduced 3.6\t\r\nQUE 93429\t\r\n\nQUE 94546\t\r\n1.795\t\r\n19,1\t\r\nCV3 Chondrite\t\r\nQUE 94366\t\r\nCV reduced 3.6\t\r\nQUE 93429\t\r\n\nQUE 94688\t\r\n10.55\t\r\n19,2\t\r\nCV3 Chondrite\t\r\nQUE 93429\t\r\nCV oxidized A 3.7\t\r\nQUE 93639\t\r\n\nQUE 97186\t\r\n72.712\t\r\n22,2\t\r\nCV3 Chondrite\t\r\n\nCV reduced 3.6\t\r\nQUE 93429\t\r\n\nRBT 04133\t\r\n459.4\t\r\n31,1\t\r\nCV3 Chondrite (Reduced)\t\r\n\nCV reduced 3.6\t\r\nRBT 04133\t\r\n\nRBT 04143\t\r\n89.562\t\r\n30,2\t\r\nCV3 Chondrite\t\r\n\nCV reduced 3.6\t\r\nRBT 04133\t\r\n\nRBT 04302\t\r\n11.608\t\r\n29,2\t\r\nCV3 Chondrite\t\r\n\nCV reduced 3.6\t\r\nRBT 04133\t\r\n\nRKP 80241\t\r\n0.62\t\r\n5,1\t\r\nCV3 Chondrite\t\r\n\nCV reduced 3.05\t\r\n-\t\r\n\n  MIL 090073\n\nOriginally classified as a CO3, the sample has H, C, and N bulk and isotopic composition, as well as O isotopic composition and degree of aqueous alteration, that are consistent with CM2. Details are reported in Alexander et al. (2018) GCA 221, 406-430.\r\n\n  BUC 10943\n\nOriginally classified as a CO3, the sample has H, C, and N bulk and isotopic composition, as well as O isotopic composition and degree of aqueous alteration, that are consistent with CM2. Details are reported in Alexander et al. (2018) GCA 221, 406-430.\r\n\n DOM 10900\n\nOriginally classified as a CO3 and part of the DOM 08004 pairing group, the sample has H, C, and N bulk and isotopic, cosmic ray exposure age, magnetic susceptibility, and thermoluminescence properties that are distinct from the DOM 08004 and other DOM CO3 pairing groups.  It is therefore unpaired from DOM 08004.  Details are reported in Righter et al. (2023) LPSC, #2139.\r\n\n DOM 18070\n\nOriginally classified as a CO3 and part of the DOM 08004 pairing group, the sample has H, C, and N bulk and isotopic, cosmic ray exposure age, magnetic susceptibility, and thermoluminescence properties that are distinct from the DOM 08004 and other DOM CO3 pairing groups.  It is therefore unpaired from DOM 08004.  It has a lower CRE age (~ 7 Ma) similar to DOM 14359 (~5 Ma), but still different and outside of error on the age.  Details are reported in Righter et al. (2023) LPSC, #2139.\r\n\n DOM 18286\n\nOriginally classified as a CO3 and part of the DOM 08004 pairing group, the sample has H, C, and N bulk and isotopic, cosmic ray exposure age (~82 Ma), magnetic susceptibility, and thermoluminescence properties that are distinct from the DOM 08004 and other DOM CO3 pairing groups.  It is therefore unpaired from DOM 08004. Details are reported in Righter et al. (2023) LPSC, #2139.\r\n\n DOM 19034\n\nOriginally classified as a CO3 and part of the DOM 08004 pairing group, the sample has H, C, and N bulk and isotopic, cosmic ray exposure age (~3 Ma), magnetic susceptibility, and thermoluminescence properties that are distinct from the DOM 08004 and other DOM CO3 pairing groups.  It is therefore unpaired from DOM 08004.  Details are reported in Righter et al. (2023) LPSC, #2139.\r\n\n   CB chondrites\n\nMAC 02675 has small chondrules (mm size and smaller) and is clearly a CBb chondrite; see the detailed discussion in Krot et al. (2009) Geochimica et Cosmochimica Acta 73, 4963-4997.\r\n\nMIL 05082 and its pairs (MIL 07404, MIL 07411, MIL 07558, MIL 07588, MIL 07598, MIL 090985) have cm-sized chondrules, and are clearly part of the CBa subgroup of CB chondrites; see more detailed discussion in Weisberg, M.K. and Righter, K. (2014). Primitive Asteroids. In 35 Seasons of U.S. Antarctic Meteorites (1976\u20132010) (eds K. Righter, C.M. Corrigan, T.J. McCoy and R.P. Harvey).\r\n\nPI Responsibilities\n\n   We would like to remind PIs of several of their responsibilities regarding meteorite sample loans:\r\n\n   \tPlease return any samples that have not been used for > 5 years.\n\n   \tPlease return thin or thick sections at any time when you realize your research on that section is finished.\n\n   \tIf you know you will retire soon or are no longer active in research, please prepare samples for return.\n\n   \tIf you have recently moved or changed addresses, please send us your new contact information, including a new email address.\n\n   \tPlease sign and return the sample assignment forms when you receive samples, that is the only way we know that samples have been received.\n\n   Sample Return Information\n\n  Loan Agreement Renewals\n\nLoan agreements are renewed every 5 years, if your loan is expired or if you have changed institutions, we will be sending you a new loan that needs to be updated.  Please take action as soon as possible, contact us if there are any issues. If you hold any Antarctic meteorite samples, you need a current loan agreement or samples need to be returned or will be recalled. There are several options when filling out the loan agreement list below, any of these options will work:\r\n\n\t\twe will send a PDF that can be filled and printed out for scanning\n\n\t\tyou can print it to a PDF file and then fill in the areas using \"fill and sign\" option in Adobe Reader\n\n\t\tyou can print, sign, and scan the signature pages and email them to us\n\n\tReminder \u2013 Sign Return Your Annual Inventory\n\nTo avoid getting weekly e-mails from us, please sign and return your inventory when you receive it.  This is a good time to verify samples and return those that are no longer needed.\r\n\n\tAcknowledgement In Publications\n\n\tWhen publishing results of your research, please include the split numbers used in the research.   We would like to take this opportunity to remind you to acknowledge the various programs and agencies that have enabled collection, characterization, and distribution of Antarctic meteorites for research. We recommend the following acknowledgement statement be used in all publications resulting from research carried out on samples from our collection:\r\n\n\"US Antarctic meteorite samples are recovered by the Antarctic Search for Meteorites (ANSMET) program which has been funded by NSF and NASA and characterized and \tcurated by the Department of Mineral Sciences of the Smithsonian Institution and Astromaterials Curation Office at NASA Johnson Space Center.\"\n\n  Astromaterials Data Repository\n\nInvestigators who produce geochemical data from meteorites or other astromaterials samples are encouraged to utilize the Astromaterials Data Repository (AstroRepo) to openly share their data in compliance with Open Data policies of funding agencies and publishers. AstroRepo is a trusted repository service for researchers to publish and archive astromaterials sample data. Dataset files can be easily submitted via a web interface and can be kept under moratorium for up to two years. AstroRepo links the datasets to related publications and NASA award numbers.\r\n\nAstroRepo is part of the Astromaterials Data System (http://www.astromat.org), a data infrastructure that stores, curates, and provides access to laboratory data acquired on samples curated in the Astromaterials Collection of the Johnson Space Center. Please feel free to contact us at info@astromat.org with any questions. Astromat data curators are available to help you with publishing your data and provide advise on how you can 'rescue' personal or institutional legacy data sets that are in danger of being lost and ensure their long-term impact on scientific advances, making them accessible in a sustainable manner.\r\n\n  Report from the Smithsonian\n\n  Cari Corrigan, Research Geologist (Dept. of Mineral Sciences)\n\nThis newsletter announces the classification of 140 new meteorites. The Department of Mineral Sciences recently acquired a new dual EDS Thermo Quattro-S FEG-SEM on which all of the equilibrated ordinary chondrites (EOCs) were analyzed for classification for this newsletter.  Non-EOCs were analyzed using both electron microprobe and optical microscopy.  We continue to be able to work together in person to perform analyses, review data and describe meteorites, which is a great relief.\r\n\nOn a personnel note, Cari Corrigan has been converted from a Trust employee to a permanent federal civil servant position as the Curator of Antarctic Meteorites at the Smithsonian, which strengthens the long term stability of, and commitment to, the institution\u00e2\u20ac\u2122s involvement in the U.S. Antarctic Meteorite Program. We also welcomed Dr. John Christoph as a Peter J. Buck Postdoctoral Fellow in the Department of Mineral Sciences.  John recently completed his Ph.D. at Arizona State University and will be studying space weathering of iron meteorites. We look forward to working with him!\r\n\n  Figure 1: Dr. John Christoph as a Peter J. Buck Postdoctoral Fellow in the Department of Mineral Sciences.  \r\n\n  ANSMET Report\n\n  Jim Karner, University of Utah\n\nHappy New Year from ANSMET! We are glad to report that ANSMET was recently chosen for funding for another five austral summer field seasons, starting later this year (2023-24) and running through 2027-28. That will officially bring the project through our 50th anniversary! Currently we're in an extension that bridges the gap between the new grant and our previous awards. Like previous proposals our latest was competitively reviewed, this time with support coming from the cleverly-named YORPD (Yearly Opportunities for Research in Planetary Defense) program. Like previous iterations, the new grant funds ANSMET leadership personnel (Jim Karner, Ralph Harvey, John Schutt and Brian Rougeux), travel, field supplies that aren't provided by the US Antarctic program, and provides financial support at a level that will allow for yearly  expeditions and a rate of Antarctic meteorite recoveries similar to what you've seen in the past. There are some changes, however, among the biggest of which is that Ralph is stepping down to Co-I, and I'm (Jim) stepping up to PI. The new grant will be run out of the University of Utah (Go Utes!).\n\nAs you may know, ANSMET was cancelled for the 2022-23 season...but that didn't stop us from recovering meteorites from Antarctica this year! Well, not us exactly. Last summer we heard that a couple of science projects were deploying to known blue ice areas, so we contacted their PIs and sent them each a meteorite collection kit \u2013 basically just a duffle with tongs, Teflon bags, tags and tape, plus a short guide explaining how to identify and collect a meteorite. We routinely reach out to other Antarctic field parties and educate them on the value of bringing potential meteorite samples to our program, and in this case it paid off, see the pic below. So, even though we didn't deploy, two new meteorites are on their way to JSC right now!\r\n\nFinally, ANSMET is thrilled to announce that we're in the process of planning the upcoming field season with NSF, right now. This early planning is pretty much standard operating procedure, thus it's not a guarantee that we will get into the field. In fact, several field projects were cancelled very late last year. We're excitedly proceeding with the planning and we remain cautiously optimistic about a triumphant return to the field in 2023-24!\n\n  Figure 2. Jacob Morgan of science project I-165 gets ready to collect meteorite from the Allan Hills area of Antarctica.\r\n\n\t\tFooter\n\n\t\tSkip to Website Contact Info\n\n\t\t\tFreedom of Information Act\n\n\t\t\tNASA Privacy Policy, Accessibility  and Important Notices\n\n\t\t\tInformation-Dissemination Priorities and Inventories\n\n\t\t\tEqual Employment Opportunity Data Posted Pursuant to the No Fear Act\n\n\t\t\tBudgets, Strategic Plans and Accountability Reports\n\n\t\t\tUSA.gov\n\n\t\t\tDownload Adobe Reader\n\n\t\tNational Aeronautics and Space Administration Information \r\n\n\t\t\tResponsible NASA Official: Laura M. Lucier\n\n\t\t\tWebsite Curator: ARES Developers\n\n\t\t\tLast Updated: Mar 9, 2023\n\n\t\t\tSite Map\n\n\t\t\tA compliant PDF will be provided upon request.\nContact site curator.\n\n            Bottom Navigation\n\n                Home\r\n                |\r\n\n                Lunar\r\n                |\r\n\n             Meteorites\r\n             |\r\n\n                Stardust\r\n                |\r\n\n                Genesis\r\n                |\r\n\n                Cosmic Dust\r\n                |\r\n\n                Microparticle Impacts\r\n                |\r\n\n                Hayabusa\r\n                |\r\n\n                Hayabusa2\r\n                |\r\n\n                OSIRIS-REx\r\n                |\r\n\n                About Us",
+   "tables": [
+    [
+     [
+      "Sample",
+      "Original Mass",
+      "AMN",
+      "Classification",
+      "Pairing",
+      "Updated Classification",
+      "Updated pairing"
+     ],
+     [
+      "ALH 81003",
+      "10.07",
+      "6,1",
+      "CV3 Chondrite",
+      "ALH 81003",
+      "CV oxidized A 3.7",
+      "ALH 81003"
+     ],
+     [
+      "ALH 81258",
+      "1.083",
+      "8,1",
+      "CV3 Chondrite",
+      "ALH 81003",
+      "CV oxidized A 3.7",
+      "ALH 81003"
+     ],
+     [
+      "ALH 84028",
+      "735.9",
+      "9,4",
+      "CV3 Chondrite",
+      "ALH 84028",
+      "CV oxidized A 3.7",
+      "ALH 81003"
+     ],
+     [
+      "ALH 84037",
+      "3.04",
+      "9,2",
+      "CV3 Chondrite",
+      "ALH 84028",
+      "CV reduced 3.5",
+      "-"
+     ],
+     [
+      "ALH 85006",
+      "48.96",
+      "9,3",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized B 3.5",
+      "-"
+     ],
+     [
+      "DOM 08476",
+      "25.079",
+      "34,1",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized A 3.7",
+      "-"
+     ],
+     [
+      "DOM 10102",
+      "61.072",
+      "34,2",
+      "CV3 Chondrite",
+      "",
+      "CV reduced 3.6",
+      "DOM 10102"
+     ],
+     [
+      "DOM 10257",
+      "11.72",
+      "37,1",
+      "CV3 Chondrite",
+      "",
+      "CV reduced 3.6",
+      "DOM 10102"
+     ],
+     [
+      "DOM 10351",
+      "38.374",
+      "34,2",
+      "CV3 Chondrite",
+      "",
+      "CV reduced 3.6",
+      "DOM 10102"
+     ],
+     [
+      "EET 92128",
+      "1.241",
+      "17,3",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized B 3.1",
+      "-"
+     ],
+     [
+      "EET 96026",
+      "225.997",
+      "21,1",
+      "CV3 Chondrite (Reduced)",
+      "",
+      "CV oxidized A 3.5",
+      "-"
+     ],
+     [
+      "GRA 06101",
+      "3555",
+      "30,2",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized A 3.7",
+      "GRA 06101"
+     ],
+     [
+      "GRA 06130",
+      "13.639",
+      "30,2",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized A 3.7",
+      "GRA 06101"
+     ],
+     [
+      "GRO 95652",
+      "93.326",
+      "21,1",
+      "CV3 Chondrite",
+      "",
+      "CV reduced 3.6",
+      "-"
+     ],
+     [
+      "LAP 02206",
+      "1284.6",
+      "26,2",
+      "CV3 Chondrite",
+      "LAP 02206",
+      "CV oxidized A 3.7",
+      "LAP 02206"
+     ],
+     [
+      "LAP 02228",
+      "335.8",
+      "26,2",
+      "CV3 Chondrite",
+      "LAP 02206",
+      "CV oxidized A 3.7",
+      "LAP 02206"
+     ],
+     [
+      "LAP 04843",
+      "108.639",
+      "29,1",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized A 3.7",
+      "LAP 02206"
+     ],
+     [
+      "LAR 04364",
+      "5.823",
+      "30,2",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized A 3.7",
+      "LAR 04364"
+     ],
+     [
+      "LAR 06317",
+      "167.168",
+      "31,1",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized B 3.6",
+      "LAR 06317"
+     ],
+     [
+      "LAR 06628",
+      "27.04",
+      "31,2",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized B 3.6",
+      "LAR 06317"
+     ],
+     [
+      "LAR 06867",
+      "6.545",
+      "31,1",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized B 3.6",
+      "LAR 06317"
+     ],
+     [
+      "LAR 12002",
+      "4855",
+      "36,2",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized B 3.6",
+      "LAR 06317"
+     ],
+     [
+      "LAR 12049",
+      "23.134",
+      "36,2",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized B 3.6",
+      "LAR 06317"
+     ],
+     [
+      "LAR 12100",
+      "24.572",
+      "36,2",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized A 3.7",
+      "LAR 04364"
+     ],
+     [
+      "LAR 12154",
+      "47.2",
+      "39,2",
+      "CV3 Chondrite",
+      "",
+      "CV reduced 3.7",
+      "-"
+     ],
+     [
+      "LEW 86006",
+      "0.834",
+      "10,2",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized A 3.7",
+      "-"
+     ],
+     [
+      "MAC 02528",
+      "5.607",
+      "27,3",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized B 3.1",
+      "-"
+     ],
+     [
+      "MCY 05219",
+      "144.994",
+      "29,2",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized B 3.6",
+      "-"
+     ],
+     [
+      "MET 00429",
+      "30.485",
+      "25,2",
+      "CV3 Chondrite",
+      "MET 00429",
+      "CV oxidized B 3.6",
+      "MET 00429"
+     ],
+     [
+      "MET 00430",
+      "151.7",
+      "25,2",
+      "CV3 Chondrite",
+      "MET 00429",
+      "CV oxidized B 3.6",
+      "MET 00429"
+     ],
+     [
+      "MET 00634",
+      "3.064",
+      "26,1",
+      "CV3 Chondrite",
+      "MET 00634",
+      "CV oxidized B 3.6",
+      "MET 00429"
+     ],
+     [
+      "MET 00742",
+      "1.189",
+      "26,1",
+      "CV3 Chondrite",
+      "MET 00634",
+      "CV oxidized B 3.6",
+      "MET 00429"
+     ],
+     [
+      "MET 00747",
+      "5.036",
+      "26,1",
+      "CV3 Chondrite",
+      "MET 00634",
+      "CV oxidized B 3.6",
+      "MET 00429"
+     ],
+     [
+      "MET 00761",
+      "5.984",
+      "26,1",
+      "CV3 Chondrite",
+      "MET 00634",
+      "CV oxidized B 3.6",
+      "MET 00429"
+     ],
+     [
+      "MET 01017",
+      "238",
+      "26,2",
+      "CV3 Chondrite (Anomalous)",
+      "",
+      "CV reduced 3.7",
+      "-"
+     ],
+     [
+      "MET 01074",
+      "46.198",
+      "25,2",
+      "CV3 Chondrite",
+      "MET 01074",
+      "CV oxidized B 3.6",
+      "MET 00429"
+     ],
+     [
+      "MET 01080",
+      "3.449",
+      "25,2",
+      "CV3 Chondrite",
+      "MET 01074",
+      "CV oxidized B 3.6",
+      "MET 00429"
+     ],
+     [
+      "MIL 07002",
+      "758.387",
+      "31,2",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 07277",
+      "34.096",
+      "33,1",
+      "CV3 Chondrite",
+      "",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 07385",
+      "3.847",
+      "34,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 07403",
+      "0.53",
+      "33,2",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 07590",
+      "1.75",
+      "33,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 07597",
+      "0.98",
+      "33,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV reduced 3.6",
+      "MIL 07597"
+     ],
+     [
+      "MIL 07669",
+      "15.75",
+      "33,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 07671",
+      "19.42",
+      "32,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 07678",
+      "7.66",
+      "33,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 07681",
+      "20.69",
+      "33,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 07683",
+      "3.08",
+      "33,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 07684",
+      "1.31",
+      "33,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 07685",
+      "9.66",
+      "33,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 07686",
+      "13.38",
+      "32,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 07690",
+      "4.933",
+      "33,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 07691",
+      "3.998",
+      "33,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 07694",
+      "12.738",
+      "33,2",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 07696",
+      "16.447",
+      "33,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 07697",
+      "15.47",
+      "32,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV reduced 3.6",
+      "MIL 07597"
+     ],
+     [
+      "MIL 07698",
+      "25.1",
+      "32,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 07699",
+      "1.958",
+      "33,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 090072",
+      "281.5",
+      "33,2",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 090170",
+      "2.5",
+      "34,2",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 090171",
+      "10.4",
+      "34,2",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 090172",
+      "0.56",
+      "34,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 090173",
+      "2.05",
+      "34,2",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 090174",
+      "0.78",
+      "34,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 090175",
+      "2.43",
+      "34,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 090176",
+      "3.6",
+      "34,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 090177",
+      "1.09",
+      "34,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 090178",
+      "0.74",
+      "34,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 090179",
+      "1.2",
+      "34,2",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 090184",
+      "0.65",
+      "34,1",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 090354",
+      "0.781",
+      "34,2",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV reduced 3.7",
+      "MIL 07597"
+     ],
+     [
+      "MIL 090444",
+      "1.06",
+      "34,2",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV reduced 3.7",
+      "MIL 07597"
+     ],
+     [
+      "MIL 090646",
+      "11.395",
+      "35,2",
+      "CV3 Chondrite",
+      "",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 090677",
+      "3.94",
+      "35,1",
+      "CV3 Chondrite",
+      "",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 090981",
+      "38.49",
+      "35,1",
+      "CV3 Chondrite",
+      "",
+      "CV reduced 3.1-3.6",
+      "-"
+     ],
+     [
+      "MIL 091010",
+      "51.66",
+      "33,2",
+      "CV3 Chondrite",
+      "MIL 07590",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 11097",
+      "69.63",
+      "36,1",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized B 3.6",
+      "-"
+     ],
+     [
+      "MIL 11206",
+      "40.03",
+      "35,2",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 13032",
+      "0.595",
+      "40,1",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized A 3.7",
+      "MIL 13328"
+     ],
+     [
+      "MIL 13067",
+      "2.462",
+      "39,2",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized A 3.7",
+      "MIL 13328"
+     ],
+     [
+      "MIL 13117",
+      "0.78",
+      "39,2",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized A 3.7",
+      "MIL 13328"
+     ],
+     [
+      "MIL 13118",
+      "0.709",
+      "39,2",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized A 3.7",
+      "MIL 13328"
+     ],
+     [
+      "MIL 13241",
+      "0.642",
+      "40,1",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized A 3.7",
+      "MIL 13328"
+     ],
+     [
+      "MIL 13328",
+      "69.008",
+      "38,2",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized A 3.7",
+      "MIL 13328"
+     ],
+     [
+      "MIL 15123",
+      "55.684",
+      "42,1",
+      "CV3 Chondrite",
+      "MIL 15123",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 15148",
+      "3.92",
+      "42,1",
+      "CV3 Chondrite",
+      "MIL 15123",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 15192",
+      "12.391",
+      "42,1",
+      "CV3 Chondrite",
+      "MIL 15123",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 15227",
+      "2.511",
+      "42,1",
+      "CV3 Chondrite",
+      "MIL 15123",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 15229",
+      "2.888",
+      "42,1",
+      "CV3 Chondrite",
+      "MIL 15123",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 15230",
+      "30.116",
+      "39,2",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized A 3.7",
+      "MIL 13328"
+     ],
+     [
+      "MIL 15240",
+      "5.41",
+      "42,1",
+      "CV3 Chondrite",
+      "MIL 15123",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 15247",
+      "7.41",
+      "42,1",
+      "CV3 Chondrite",
+      "MIL 15123",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 15254",
+      "21.468",
+      "41,2",
+      "CV3 Chondrite",
+      "MIL 15254",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 15255",
+      "7.492",
+      "41,2",
+      "CV3 Chondrite",
+      "MIL 15254",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 15257",
+      "11.258",
+      "41,2",
+      "CV3 Chondrite",
+      "MIL 15254",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 15264",
+      "4.542",
+      "42,1",
+      "CV3 Chondrite",
+      "MIL 15123",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 15265",
+      "5.6",
+      "42,1",
+      "CV3 Chondrite",
+      "MIL 15123",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 15268",
+      "4.018",
+      "42,1",
+      "CV3 Chondrite",
+      "MIL 15123",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 15306",
+      "9.012",
+      "42,2",
+      "CV3 Chondrite",
+      "",
+      "CV oxidized A 3.7",
+      "MIL 07590"
+     ],
+     [
+      "MIL 15363",
+      "21.517",
+      "42,1",
+      "CV3 Chondrite",
+      "MIL 15123",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 15381",
+      "181.02",
+      "39,2",
+      "CV3 Chondrite",
+      "",
+      "CV reduced 3.6",
+      "-"
+     ],
+     [
+      "MIL 15472",
+      "2.32",
+      "42,2",
+      "CV3 Chondrite",
+      "",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 15480",
+      "10.816",
+      "42,2",
+      "CV3 Chondrite",
+      "MIL 15480",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 15511",
+      "10.3",
+      "42,1",
+      "CV3 Chondrite",
+      "MIL 15123",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 15516",
+      "3.29",
+      "42,1",
+      "CV3 Chondrite",
+      "MIL 15123",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 15524",
+      "1.39",
+      "40,2",
+      "CV3 Chondrite",
+      "MIL 15524",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 15555",
+      "4.483",
+      "42,2",
+      "CV3 Chondrite",
+      "MIL 15480",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "MIL 15565",
+      "0.85",
+      "40,2",
+      "CV3 Chondrite",
+      "MIL 15524",
+      "CV reduced 3.6",
+      "MIL 07277"
+     ],
+     [
+      "QUE 93429",
+      "7.76",
+      "18,1",
+      "CV3 Chondrite",
+      "QUE 93429",
+      "CV reduced 3.6",
+      "QUE 93429"
+     ],
+     [
+      "QUE 93639",
+      "1.612",
+      "18,2",
+      "CV3 Chondrite",
+      "QUE 93429",
+      "CV oxidized A 3.7",
+      "QUE 93639"
+     ],
+     [
+      "QUE 93744",
+      "7.66",
+      "18,2",
+      "CV3 Chondrite",
+      "QUE 93429",
+      "CV reduced 3.6",
+      "QUE 93429"
+     ],
+     [
+      "QUE 94366",
+      "0.803",
+      "19,1",
+      "CV3 Chondrite",
+      "QUE 94366",
+      "CV reduced 3.6",
+      "QUE 93429"
+     ],
+     [
+      "QUE 94546",
+      "1.795",
+      "19,1",
+      "CV3 Chondrite",
+      "QUE 94366",
+      "CV reduced 3.6",
+      "QUE 93429"
+     ],
+     [
+      "QUE 94688",
+      "10.55",
+      "19,2",
+      "CV3 Chondrite",
+      "QUE 93429",
+      "CV oxidized A 3.7",
+      "QUE 93639"
+     ],
+     [
+      "QUE 97186",
+      "72.712",
+      "22,2",
+      "CV3 Chondrite",
+      "",
+      "CV reduced 3.6",
+      "QUE 93429"
+     ],
+     [
+      "RBT 04133",
+      "459.4",
+      "31,1",
+      "CV3 Chondrite (Reduced)",
+      "",
+      "CV reduced 3.6",
+      "RBT 04133"
+     ],
+     [
+      "RBT 04143",
+      "89.562",
+      "30,2",
+      "CV3 Chondrite",
+      "",
+      "CV reduced 3.6",
+      "RBT 04133"
+     ],
+     [
+      "RBT 04302",
+      "11.608",
+      "29,2",
+      "CV3 Chondrite",
+      "",
+      "CV reduced 3.6",
+      "RBT 04133"
+     ],
+     [
+      "RKP 80241",
+      "0.62",
+      "5,1",
+      "CV3 Chondrite",
+      "",
+      "CV reduced 3.05",
+      "-"
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Table 1:  Alpha List of New Meteorites",
+   "url": "https://curator.jsc.nasa.gov/antmet/amn/amnmar23/table1.cfm",
+   "text": "Volume 46 No. 1 \u2013 March 2023\r\n\n          Table 1. Newly Classified Antarctic Meteorites\n\n                         Sample Number \t\r\n\n                         Weight (g) \t\r\n                         Classification \t\r\n                        Weathering\t\r\n                        Fracturing\t\r\n                        %Fa\t\r\n                        %Fs\t\r\n                        Magnetic Susceptibility\t\r\n\n\tDOM 18048\t \t55.0\tH6 CHONDRITE\tB/Ce\tB/C\t19\t17\t5.040\n\n\tDOM 18049\t \t45.3\tL6 CHONDRITE \tB\tB\t24\t\t4.680\n\n\tDOM 18200\t \t30.0\tH5 CHONDRITE \tB\tB\t18\t16\t4.970\n\n\tDOM 18201\t \t17.4\tL5 CHONDRITE \tBe\tA/B\t24\t\t4.640\n\n\tDOM 18202\t \t30.6\tH5 CHONDRITE \tBe\tB\t19\t\t5.020\n\n\tDOM 18203\t \t14.1\tL6 CHONDRITE \tA/B\tB/C\t24\t\t4.460\n\n\tDOM 18204\t \t12.2\tL6 CHONDRITE \tB/C\tB/C\t25\t\t4.640\n\n\tDOM 18206\t \t6.9\tL6 CHONDRITE \tB/Ce\tB/C\t24\t21\t4.020\n\n\tDOM 18207\t \t11.4\tL5 CHONDRITE \tB/C\tA/B\t24\t\t4.560\n\n\tDOM 18208\t \t14.6\tL6 CHONDRITE \tB/C\tB/C\t24\t20\t4.610\n\n\tDOM 18209\t \t8.5\tL5 CHONDRITE \tB\tA/B\t24\t21\t4.730\n\n\tDOM 18230\t \t40.0\tH6 CHONDRITE\tB/C\tB\t19\t17\t5.090\n\n\tDOM 18231\t \t43.4\tL5 CHONDRITE \tB\tA\t24\t21\t4.490\n\n\tDOM 18232\t \t55.6\tH6 CHONDRITE\tB/C\tA/B\t19\t17\t5.080\n\n\tDOM 18233\t \t28.2\tH6 CHONDRITE\tB/C\tA/B\t19\t17\t5.020\n\n\tDOM 18234\t \t43.4\tH6 CHONDRITE\tB/C\tA/B\t18\t\t5.310\n\n\tDOM 18235\t \t53.6\tH6 CHONDRITE\tB/C\tA/B\t19\t17\t5.070\n\n\tDOM 18236\t \t75.1\tH5 CHONDRITE \tB/C\tA\t19\t17\t5.000\n\n\tDOM 18237\t \t67.7\tL5 CHONDRITE \tBe\tA\t24\t20\t4.710\n\n\tDOM 18238\t \t34.9\tL5 CHONDRITE \tB\tA\t24\t21\t4.590\n\n\tDOM 18239\t \t85.9\tL5 CHONDRITE \tB\tA/B\t24\t21\t4.710\n\n\tDOM 18240\t \t56.8\tH5 CHONDRITE \tB/Ce\tA/B\t19\t16\t5.220\n\n\tDOM 18241\t \t41.2\tL5 CHONDRITE \tB\tB\t24\t20\t4.650\n\n\tDOM 18243\t \t32.0\tH5 CHONDRITE \tB/C\tB\t18\t16\t5.060\n\n\tDOM 18245\t \t96.0\tL6 CHONDRITE \tBe\tB/C\t25\t21\t4.220\n\n\tDOM 18246\t \t66.7\tH6 CHONDRITE\tB/C\tA/B\t19\t17\t5.080\n\n\tDOM 18247\t \t52.2\tH6 CHONDRITE\tB/C\tA/B\t19\t17\t5.120\n\n\tDOM 18248\t \t51.0\tL5 CHONDRITE \tB/C\tB/C\t24\t20\t4.760\n\n\tDOM 18249\t \t62.7\tH5 CHONDRITE \tB\tB\t17\t16\t5.080\n\n\tDOM 18250\t \t47.1\tL5 CHONDRITE \tBe\tB/C\t24\t21\t4.620\n\n\tDOM 18251\t \t34.3\tL6 CHONDRITE \tB\tA/B\t24\t21\t4.770\n\n\tDOM 18252\t \t72.5\tL5 CHONDRITE \tB/Ce\tB/C\t24\t21\t4.640\n\n\tDOM 18253\t \t61.2\tL4 CHONDRITE \tB/Ce\tB/C\t24\t21\t4.680\n\n\tDOM 18254\t \t46.1\tH6 CHONDRITE\tB/C\tB\t19\t17\t5.100\n\n\tDOM 18256\t \t40.2\tL5 CHONDRITE \tB\tB/C\t24\t20\t4.630\n\n\tDOM 18257\t \t60.7\tH4 CHONDRITE \tB/C\tB\t18\t16\t5.030\n\n\tDOM 18258\t \t18.4\tL5 CHONDRITE \tB/C\tB\t24\t21\t4.540\n\n\tDOM 18259\t \t9.7\tL6 CHONDRITE \tB/Ce\tB\t24\t21\t4.570\n\n\tDOM 18260\t \t49.6\tL5 CHONDRITE \tB\tB/C\t25\t21\t4.530\n\n\tDOM 18261\t \t41.0\tH5 CHONDRITE \tB/C\tA/B\t19\t17\t4.950\n\n\tDOM 18263\t \t32.5\tH5 CHONDRITE \tB\tB\t19\t17\t4.980\n\n\tDOM 18264\t \t32.4\tL5 CHONDRITE \tB\tB/C\t25\t22\t4.560\n\n\tDOM 18265\t \t36.1\tH6 CHONDRITE\tB/C\tB/C\t20\t17\t4.960\n\n\tDOM 18266\t \t34.2\tL5 CHONDRITE \tBe\tA/B\t25\t21\t4.640\n\n\tDOM 18267\t \t61.0\tLL5 CHONDRITE \tB/C\tB\t28\t26\t4.550\n\n\tDOM 18268\t \t30.8\tH6 CHONDRITE\tB/C\tA/B\t20\t18\t5.030\n\n\tDOM 18269\t \t99.2\tIRON-UNGROUPED \tB\tA\t\t\t5.380\n\n\tDOM 18280\t \t21.0\tL5 CHONDRITE \tB/Ce\tB\t25\t20\t4.570\n\n\tDOM 18281\t \t59.8\tL5 CHONDRITE \tB/C\tB\t24\t21\t4.730\n\n\tDOM 18282\t \t35.2\tH6 CHONDRITE\tB/Ce\tB/C\t19\t17\t4.940\n\n\tDOM 18283\t \t40.2\tL5 CHONDRITE \tB/Ce\tB/C\t25\t21\t4.540\n\n\tDOM 18284\t \t28.5\tH5 CHONDRITE \tB/Ce\tB\t20\t18\t4.910\n\n\tDOM 18285\t \t37.8\tH6 CHONDRITE\tB/Ce\tB\t19\t17\t4.900\n\n\tDOM 18287\t \t46.5\tH4 CHONDRITE \tB/C\tB\t19\t17\t4.870\n\n\tDOM 18288\t \t63.9\tH4 CHONDRITE \tB\tB\t19\t17\t5.080\n\n\tDOM 18289\t \t23.0\tL5 CHONDRITE \tB/C\tB\t25\t20\t5.010\n\n\tDOM 18300\t \t11.1\tL6 CHONDRITE \tB/Ce\tB\t26\t24\t4.270\n\n\tDOM 18301\t \t10.0\tH5 CHONDRITE \tB/Ce\tB\t20\t17\t4.940\n\n\tDOM 18302\t \t11.5\tH6 CHONDRITE\tB/C\tB\t19\t17\t4.960\n\n\tDOM 18305\t \t30.9\tH5 CHONDRITE \tB/Ce\tA/B\t19\t17\t4.960\n\n\tDOM 18306\t \t15.4\tL6 CHONDRITE \tB/Ce\tA/B\t25\t21\t4.130\n\n\tDOM 18307\t \t11.3\tH6 CHONDRITE\tB/C\tB/C\t20\t17\t4.890\n\n\tDOM 18308\t \t13.9\tL6 CHONDRITE \tB/C\tB\t26\t\t4.870\n\n\tDOM 18309\t \t24.5\tH6 CHONDRITE\tB/Ce\tB/C\t20\t\t4.900\n\n\tDOM 18340\t \t8.9\tL6 CHONDRITE \tB/C\tA/B\t26\t22\t4.810\n\n\tDOM 18341\t \t7.3\tL6 CHONDRITE \tBe\tA/B\t26\t22\t4.520\n\n\tDOM 18342\t \t7.6\tH6 CHONDRITE\tB/Ce\tA\t19\t17\t4.940\n\n\tDOM 18343\t \t27.0\tL5 CHONDRITE \tB/Ce\tA\t25\t21\t4.590\n\n\tDOM 18344\t \t5.7\tL6 CHONDRITE \tB\tA/B\t25\t21\t4.740\n\n\tDOM 18345\t \t9.8\tH6 CHONDRITE\tB/Ce\tA\t20\t17\t4.930\n\n\tDOM 18346\t \t10.9\tH6 CHONDRITE\tB\tA\t20\t17\t4.950\n\n\tDOM 18347\t \t23.9\tH6 CHONDRITE\tB/C\tA\t20\t17\t5.000\n\n\tDOM 18348\t \t7.8\tCBb CHONDRITE\tBe\tA\t\t1-4\t5.660\n\n\tDOM 18349\t \t6.0\tL6 CHONDRITE \tB/C\tA\t25\t20\t5.070\n\n\tDOM 18358\t \t13.8\tL5 CHONDRITE \tA/B\tA\t24\t21\t4.530\n\n\tDOM 18396\t \t5.8\tCM2 CHONDRITE \tA/B\tA\t30\t1\t3.960\n\n\tDOM 18430\t \t2.3\tL6 CHONDRITE \tB/Ce\tB\t26\t\t4.640\n\n\tDOM 18431\t \t3.2\tL5 CHONDRITE \tB/C\tB\t24\t21\t4.420\n\n\tDOM 18432\t \t2.9\tH6 CHONDRITE\tB/C\tA/B\t19\t17\t4.960\n\n\tDOM 18433\t \t2.3\tL5 CHONDRITE \tB/C\tB\t25\t21\t4.490\n\n\tDOM 18434\t \t2.0\tL5 CHONDRITE \tB/C\tB\t25\t21\t4.530\n\n\tDOM 18435\t \t5.0\tL5 CHONDRITE \tB/C\tB\t25\t21\t4.620\n\n\tDOM 18436\t \t3.1\tL6 CHONDRITE \tB/C\tB\t25\t21\t4.520\n\n\tDOM 18437\t \t3.0\tH5 CHONDRITE \tB/C\tB/C\t20\t18\t5.150\n\n\tDOM 18438\t \t3.4\tH5 CHONDRITE \tB/Ce\tB\t19\t17\t5.020\n\n\tDOM 18439\t \t3.8\tL5 CHONDRITE \tB/C\tB/C\t25\t21\t4.650\n\n\tDOM 18450\t \t2.4\tL5 CHONDRITE \tB/C\tB\t25\t21\t4.500\n\n\tDOM 18451\t \t4.7\tH6 CHONDRITE\tB/Ce\tB\t19\t17\t5.210\n\n\tDOM 18452\t \t2.5\tL6 CHONDRITE \tB/C\tB\t25\t21\t4.560\n\n\tDOM 18453\t \t1.5\tL5 CHONDRITE \tB/C\tB\t25\t21\t4.590\n\n\tDOM 18454\t \t2.5\tH5 CHONDRITE \tB/C\tB\t19\t17\t5.150\n\n\tDOM 18455\t \t1.5\tL5 CHONDRITE \tB/C\tA/B\t24\t21\t4.340\n\n\tDOM 18456\t \t5.5\tH6 CHONDRITE\tB/C\tB/C\t20\t17\t4.900\n\n\tDOM 18457\t \t7.1\tH6 CHONDRITE\tB/Ce\tB\t20\t17\t4.910\n\n\tDOM 18458\t \t3.5\tL5 CHONDRITE \tB/C\tB\t25\t21\t4.560\n\n\tDOM 18459\t \t3.9\tH6 CHONDRITE\tB/Ce\tB\t20\t17\t4.950\n\n\tDOM 18470\t \t2.6\tH6 CHONDRITE\tB/Ce\tB\t20\t17\t4.950\n\n\tDOM 18471\t \t2.7\tL5 CHONDRITE \tB/C\tB\t25\t21\t4.540\n\n\tDOM 18472\t \t0.8\tL6 CHONDRITE \tB/Ce\tB/C\t25\t22\t4.580\n\n\tDOM 18473\t \t10.3\tL6 CHONDRITE \tB/C\tB/C\t24\t21\t4.520\n\n\tDOM 18474\t \t8.9\tL5 CHONDRITE \tB/Ce\tB/C\t25\t21\t4.560\n\n\tDOM 18475\t \t9.6\tL5 CHONDRITE \tB/C\tB/C\t25\t\t4.600\n\n\tDOM 18476\t \t6.6\tL5 CHONDRITE \tB\tB\t25\t21\t4.630\n\n\tDOM 18477\t \t10.5\tL5 CHONDRITE \tB/C\tB\t25\t21\t4.650\n\n\tDOM 18478\t \t24.3\tL5 CHONDRITE \tB/C\tB\t25\t21\t4.500\n\n\tDOM 18479\t \t24.5\tH6 CHONDRITE\tB/C\tB\t18\t16\t5.100\n\n\tDOM 18658\t \t18.6\tH6 CHONDRITE\tB/Ce\tB/C\t20\t17\t5.050\n\n\tDOM 18677\t \t8.7\tH6 CHONDRITE\tB/C\tA\t19\t17\t5.050\n\n\tDOM 18720\t \t21.3\tH6 CHONDRITE\tB/Ce\tA\t19\t17\t5.050\n\n\tDOM 18863\t \t2.0\tL6 CHONDRITE \tB/C\tA\t24\t21\t5.080\n\n\tDOM 19210\t \t12.3\tL5 CHONDRITE \tB/C\tA/B\t24\t21\t4.670\n\n\tDOM 19211\t \t7.2\tL5 CHONDRITE \tB\tB\t24\t21\t4.830\n\n\tDOM 19212\t \t2.8\tLL6 CHONDRITE \tB/C\tB\t30\t25\t4.970\n\n\tDOM 19213\t \t4.4\tH6 CHONDRITE\tB/C\tB\t17\t16\t4.170\n\n\tDOM 19214\t \t3.4\tH5 CHONDRITE \tB/C\tB\t20\t17\t4.970\n\n\tDOM 19215\t \t1.4\tH5 CHONDRITE \tB/Ce\tA/B\t19\t17\t4.790\n\n\tDOM 19216\t \t2.0\tL5 CHONDRITE \tB/C\tA/B\t25\t21\t4.540\n\n\tDOM 19217\t \t7.2\tL5 CHONDRITE \tB/C\tB\t25\t21\t4.680\n\n\tDOM 19218\t \t5.2\tL6 CHONDRITE \tB/C\tB\t25\t21\t4.450\n\n\tDOM 19219\t \t8.2\tL5 CHONDRITE \tB/C\tB\t25\t21\t4.630\n\n\tDOM 19220\t \t16.1\tH5 CHONDRITE \tB/C\tA\t19\t17\t5.040\n\n\tDOM 19221\t \t19.2\tH5 CHONDRITE \tB/C\tA/B\t19\t16\t3.890\n\n\tDOM 19222\t \t6.3\tH6 CHONDRITE\tB/C\tA\t20\t17\t5.020\n\n\tDOM 19223\t \t9.0\tH6 CHONDRITE\tB/Ce\tA\t19\t17\t5.090\n\n\tDOM 19224\t \t6.7\tH6 CHONDRITE\tB/C\tA\t19\t17\t4.930\n\n\tDOM 19225\t \t2.5\tL5 CHONDRITE \tB/Ce\tA/B\t25\t21\t4.500\n\n\tDOM 19226\t \t1.1\tL5 CHONDRITE \tB/C\tA\t25\t21\t4.490\n\n\tDOM 19227\t \t3.0\tL5 CHONDRITE \tB/C\tA/B\t25\t21\t4.600\n\n\tDOM 19228\t \t1.3\tL6 CHONDRITE \tB/C\tA/B\t25\t22\t4.620\n\n\tDOM 19229\t \t2.4\tL6 CHONDRITE \tB/C\tB\t25\t21\t4.990\n\n\tDOM 19240\t \t8.0\tH6 CHONDRITE\tB/C\tA/B\t19\t17\t4.890\n\n\tDOM 19241\t \t14.6\tH6 CHONDRITE\tB/C\tA/B\t20\t16\t5.000\n\n\tDOM 19242\t \t4.3\tH6 CHONDRITE\tB/C\tA/B\t19\t17\t4.910\n\n\tDOM 19243\t \t7.1\tH6 CHONDRITE\tB/C\tA\t19\t16\t5.010\n\n\tDOM 19244\t \t6.9\tL5 CHONDRITE \tB/C\tA\t24\t21\t4.590\n\n\tDOM 19245\t \t9.6\tL5 CHONDRITE \tB\tA\t25\t21\t4.560\n\n\tDOM 19246\t \t12.6\tH6 CHONDRITE\tB/C\tA\t19\t16\t4.900\n\n\tDOM 19247\t \t9.4\tH5 CHONDRITE \tB/C\tA/B\t19\t17\t4.990\n\n\tDOM 19248\t \t6.4\tH5 CHONDRITE \tB/C\tA/B\t19\t17\t4.970\n\n\tDOM 19249\t \t8.3\tH6 CHONDRITE\tB/C\tA\t18\t16\t4.500\n\n                        Classification of achondrites, carbonaceous chondrites and other unusual chondrites was done using electron microprobe analysis. Classification of the ordinary chondrites in Table 1 & 2 was done by Energy Dispersive Spectroscopic (EDS) methods using a Scanning Electron Microscope (SEM). This can include the analysis of several olivine and pyroxene grains to determine the approximate Fayalite and Ferrosilite values of the silicates, grouping them into H, L or LL chondrites. Petrologic types are determined by optical microscopy and are assigned based on the distinctiveness of chondrule boundaries on broken surfaces of a 1-3 g chip. While this technique is suitable for general characterization and delineation of equilibrated ordinary chondrites, those undertaking detailed study of any meteorite classified by optical methods alone should use caution. It is recommended that a polished thin section be requested to accompany any chip and appropriate steps for a more detailed characterization should be undertaken by the user. (Cari Corrigan, Smithsonian Institution)\n\n\t\tFooter\n\n\t\tSkip to Website Contact Info\n\n\t\t\tFreedom of Information Act\n\n\t\t\tNASA Privacy Policy, Accessibility  and Important Notices\n\n\t\t\tInformation-Dissemination Priorities and Inventories\n\n\t\t\tEqual Employment Opportunity Data Posted Pursuant to the No Fear Act\n\n\t\t\tBudgets, Strategic Plans and Accountability Reports\n\n\t\t\tUSA.gov\n\n\t\t\tDownload Adobe Reader\n\n\t\tNational Aeronautics and Space Administration Information \r\n\n\t\t\tResponsible NASA Official: Laura M. Lucier\n\n\t\t\tWebsite Curator: ARES Developers\n\n\t\t\tLast Updated: Mar 9, 2023\n\n\t\t\tSite Map\n\n\t\t\tA compliant PDF will be provided upon request.\nContact site curator.\n\n            Bottom Navigation\n\n                Home\r\n                |\r\n\n                Lunar\r\n                |\r\n\n             Meteorites\r\n             |\r\n\n                Stardust\r\n                |\r\n\n                Genesis\r\n                |\r\n\n                Cosmic Dust\r\n                |\r\n\n                Microparticle Impacts\r\n                |\r\n\n                Hayabusa\r\n                |\r\n\n                Hayabusa2\r\n                |\r\n\n                OSIRIS-REx\r\n                |\r\n\n                About Us",
+   "tables": [
+    [
+     [
+      "Sample Number",
+      "",
+      "Weight (g)",
+      "Classification",
+      "Weathering",
+      "Fracturing",
+      "%Fa",
+      "%Fs",
+      "Magnetic Susceptibility"
+     ],
+     [
+      "DOM 18048",
+      "",
+      "55.0",
+      "H6 CHONDRITE",
+      "B/Ce",
+      "B/C",
+      "19",
+      "17",
+      "5.040"
+     ],
+     [
+      "DOM 18049",
+      "",
+      "45.3",
+      "L6 CHONDRITE",
+      "B",
+      "B",
+      "24",
+      "",
+      "4.680"
+     ],
+     [
+      "DOM 18200",
+      "",
+      "30.0",
+      "H5 CHONDRITE",
+      "B",
+      "B",
+      "18",
+      "16",
+      "4.970"
+     ],
+     [
+      "DOM 18201",
+      "",
+      "17.4",
+      "L5 CHONDRITE",
+      "Be",
+      "A/B",
+      "24",
+      "",
+      "4.640"
+     ],
+     [
+      "DOM 18202",
+      "",
+      "30.6",
+      "H5 CHONDRITE",
+      "Be",
+      "B",
+      "19",
+      "",
+      "5.020"
+     ],
+     [
+      "DOM 18203",
+      "",
+      "14.1",
+      "L6 CHONDRITE",
+      "A/B",
+      "B/C",
+      "24",
+      "",
+      "4.460"
+     ],
+     [
+      "DOM 18204",
+      "",
+      "12.2",
+      "L6 CHONDRITE",
+      "B/C",
+      "B/C",
+      "25",
+      "",
+      "4.640"
+     ],
+     [
+      "DOM 18206",
+      "",
+      "6.9",
+      "L6 CHONDRITE",
+      "B/Ce",
+      "B/C",
+      "24",
+      "21",
+      "4.020"
+     ],
+     [
+      "DOM 18207",
+      "",
+      "11.4",
+      "L5 CHONDRITE",
+      "B/C",
+      "A/B",
+      "24",
+      "",
+      "4.560"
+     ],
+     [
+      "DOM 18208",
+      "",
+      "14.6",
+      "L6 CHONDRITE",
+      "B/C",
+      "B/C",
+      "24",
+      "20",
+      "4.610"
+     ],
+     [
+      "DOM 18209",
+      "",
+      "8.5",
+      "L5 CHONDRITE",
+      "B",
+      "A/B",
+      "24",
+      "21",
+      "4.730"
+     ],
+     [
+      "DOM 18230",
+      "",
+      "40.0",
+      "H6 CHONDRITE",
+      "B/C",
+      "B",
+      "19",
+      "17",
+      "5.090"
+     ],
+     [
+      "DOM 18231",
+      "",
+      "43.4",
+      "L5 CHONDRITE",
+      "B",
+      "A",
+      "24",
+      "21",
+      "4.490"
+     ],
+     [
+      "DOM 18232",
+      "",
+      "55.6",
+      "H6 CHONDRITE",
+      "B/C",
+      "A/B",
+      "19",
+      "17",
+      "5.080"
+     ],
+     [
+      "DOM 18233",
+      "",
+      "28.2",
+      "H6 CHONDRITE",
+      "B/C",
+      "A/B",
+      "19",
+      "17",
+      "5.020"
+     ],
+     [
+      "DOM 18234",
+      "",
+      "43.4",
+      "H6 CHONDRITE",
+      "B/C",
+      "A/B",
+      "18",
+      "",
+      "5.310"
+     ],
+     [
+      "DOM 18235",
+      "",
+      "53.6",
+      "H6 CHONDRITE",
+      "B/C",
+      "A/B",
+      "19",
+      "17",
+      "5.070"
+     ],
+     [
+      "DOM 18236",
+      "",
+      "75.1",
+      "H5 CHONDRITE",
+      "B/C",
+      "A",
+      "19",
+      "17",
+      "5.000"
+     ],
+     [
+      "DOM 18237",
+      "",
+      "67.7",
+      "L5 CHONDRITE",
+      "Be",
+      "A",
+      "24",
+      "20",
+      "4.710"
+     ],
+     [
+      "DOM 18238",
+      "",
+      "34.9",
+      "L5 CHONDRITE",
+      "B",
+      "A",
+      "24",
+      "21",
+      "4.590"
+     ],
+     [
+      "DOM 18239",
+      "",
+      "85.9",
+      "L5 CHONDRITE",
+      "B",
+      "A/B",
+      "24",
+      "21",
+      "4.710"
+     ],
+     [
+      "DOM 18240",
+      "",
+      "56.8",
+      "H5 CHONDRITE",
+      "B/Ce",
+      "A/B",
+      "19",
+      "16",
+      "5.220"
+     ],
+     [
+      "DOM 18241",
+      "",
+      "41.2",
+      "L5 CHONDRITE",
+      "B",
+      "B",
+      "24",
+      "20",
+      "4.650"
+     ],
+     [
+      "DOM 18243",
+      "",
+      "32.0",
+      "H5 CHONDRITE",
+      "B/C",
+      "B",
+      "18",
+      "16",
+      "5.060"
+     ],
+     [
+      "DOM 18245",
+      "",
+      "96.0",
+      "L6 CHONDRITE",
+      "Be",
+      "B/C",
+      "25",
+      "21",
+      "4.220"
+     ],
+     [
+      "DOM 18246",
+      "",
+      "66.7",
+      "H6 CHONDRITE",
+      "B/C",
+      "A/B",
+      "19",
+      "17",
+      "5.080"
+     ],
+     [
+      "DOM 18247",
+      "",
+      "52.2",
+      "H6 CHONDRITE",
+      "B/C",
+      "A/B",
+      "19",
+      "17",
+      "5.120"
+     ],
+     [
+      "DOM 18248",
+      "",
+      "51.0",
+      "L5 CHONDRITE",
+      "B/C",
+      "B/C",
+      "24",
+      "20",
+      "4.760"
+     ],
+     [
+      "DOM 18249",
+      "",
+      "62.7",
+      "H5 CHONDRITE",
+      "B",
+      "B",
+      "17",
+      "16",
+      "5.080"
+     ],
+     [
+      "DOM 18250",
+      "",
+      "47.1",
+      "L5 CHONDRITE",
+      "Be",
+      "B/C",
+      "24",
+      "21",
+      "4.620"
+     ],
+     [
+      "DOM 18251",
+      "",
+      "34.3",
+      "L6 CHONDRITE",
+      "B",
+      "A/B",
+      "24",
+      "21",
+      "4.770"
+     ],
+     [
+      "DOM 18252",
+      "",
+      "72.5",
+      "L5 CHONDRITE",
+      "B/Ce",
+      "B/C",
+      "24",
+      "21",
+      "4.640"
+     ],
+     [
+      "DOM 18253",
+      "",
+      "61.2",
+      "L4 CHONDRITE",
+      "B/Ce",
+      "B/C",
+      "24",
+      "21",
+      "4.680"
+     ],
+     [
+      "DOM 18254",
+      "",
+      "46.1",
+      "H6 CHONDRITE",
+      "B/C",
+      "B",
+      "19",
+      "17",
+      "5.100"
+     ],
+     [
+      "DOM 18256",
+      "",
+      "40.2",
+      "L5 CHONDRITE",
+      "B",
+      "B/C",
+      "24",
+      "20",
+      "4.630"
+     ],
+     [
+      "DOM 18257",
+      "",
+      "60.7",
+      "H4 CHONDRITE",
+      "B/C",
+      "B",
+      "18",
+      "16",
+      "5.030"
+     ],
+     [
+      "DOM 18258",
+      "",
+      "18.4",
+      "L5 CHONDRITE",
+      "B/C",
+      "B",
+      "24",
+      "21",
+      "4.540"
+     ],
+     [
+      "DOM 18259",
+      "",
+      "9.7",
+      "L6 CHONDRITE",
+      "B/Ce",
+      "B",
+      "24",
+      "21",
+      "4.570"
+     ],
+     [
+      "DOM 18260",
+      "",
+      "49.6",
+      "L5 CHONDRITE",
+      "B",
+      "B/C",
+      "25",
+      "21",
+      "4.530"
+     ],
+     [
+      "DOM 18261",
+      "",
+      "41.0",
+      "H5 CHONDRITE",
+      "B/C",
+      "A/B",
+      "19",
+      "17",
+      "4.950"
+     ],
+     [
+      "DOM 18263",
+      "",
+      "32.5",
+      "H5 CHONDRITE",
+      "B",
+      "B",
+      "19",
+      "17",
+      "4.980"
+     ],
+     [
+      "DOM 18264",
+      "",
+      "32.4",
+      "L5 CHONDRITE",
+      "B",
+      "B/C",
+      "25",
+      "22",
+      "4.560"
+     ],
+     [
+      "DOM 18265",
+      "",
+      "36.1",
+      "H6 CHONDRITE",
+      "B/C",
+      "B/C",
+      "20",
+      "17",
+      "4.960"
+     ],
+     [
+      "DOM 18266",
+      "",
+      "34.2",
+      "L5 CHONDRITE",
+      "Be",
+      "A/B",
+      "25",
+      "21",
+      "4.640"
+     ],
+     [
+      "DOM 18267",
+      "",
+      "61.0",
+      "LL5 CHONDRITE",
+      "B/C",
+      "B",
+      "28",
+      "26",
+      "4.550"
+     ],
+     [
+      "DOM 18268",
+      "",
+      "30.8",
+      "H6 CHONDRITE",
+      "B/C",
+      "A/B",
+      "20",
+      "18",
+      "5.030"
+     ],
+     [
+      "DOM 18269",
+      "",
+      "99.2",
+      "IRON-UNGROUPED",
+      "B",
+      "A",
+      "",
+      "",
+      "5.380"
+     ],
+     [
+      "DOM 18280",
+      "",
+      "21.0",
+      "L5 CHONDRITE",
+      "B/Ce",
+      "B",
+      "25",
+      "20",
+      "4.570"
+     ],
+     [
+      "DOM 18281",
+      "",
+      "59.8",
+      "L5 CHONDRITE",
+      "B/C",
+      "B",
+      "24",
+      "21",
+      "4.730"
+     ],
+     [
+      "DOM 18282",
+      "",
+      "35.2",
+      "H6 CHONDRITE",
+      "B/Ce",
+      "B/C",
+      "19",
+      "17",
+      "4.940"
+     ],
+     [
+      "DOM 18283",
+      "",
+      "40.2",
+      "L5 CHONDRITE",
+      "B/Ce",
+      "B/C",
+      "25",
+      "21",
+      "4.540"
+     ],
+     [
+      "DOM 18284",
+      "",
+      "28.5",
+      "H5 CHONDRITE",
+      "B/Ce",
+      "B",
+      "20",
+      "18",
+      "4.910"
+     ],
+     [
+      "DOM 18285",
+      "",
+      "37.8",
+      "H6 CHONDRITE",
+      "B/Ce",
+      "B",
+      "19",
+      "17",
+      "4.900"
+     ],
+     [
+      "DOM 18287",
+      "",
+      "46.5",
+      "H4 CHONDRITE",
+      "B/C",
+      "B",
+      "19",
+      "17",
+      "4.870"
+     ],
+     [
+      "DOM 18288",
+      "",
+      "63.9",
+      "H4 CHONDRITE",
+      "B",
+      "B",
+      "19",
+      "17",
+      "5.080"
+     ],
+     [
+      "DOM 18289",
+      "",
+      "23.0",
+      "L5 CHONDRITE",
+      "B/C",
+      "B",
+      "25",
+      "20",
+      "5.010"
+     ],
+     [
+      "DOM 18300",
+      "",
+      "11.1",
+      "L6 CHONDRITE",
+      "B/Ce",
+      "B",
+      "26",
+      "24",
+      "4.270"
+     ],
+     [
+      "DOM 18301",
+      "",
+      "10.0",
+      "H5 CHONDRITE",
+      "B/Ce",
+      "B",
+      "20",
+      "17",
+      "4.940"
+     ],
+     [
+      "DOM 18302",
+      "",
+      "11.5",
+      "H6 CHONDRITE",
+      "B/C",
+      "B",
+      "19",
+      "17",
+      "4.960"
+     ],
+     [
+      "DOM 18305",
+      "",
+      "30.9",
+      "H5 CHONDRITE",
+      "B/Ce",
+      "A/B",
+      "19",
+      "17",
+      "4.960"
+     ],
+     [
+      "DOM 18306",
+      "",
+      "15.4",
+      "L6 CHONDRITE",
+      "B/Ce",
+      "A/B",
+      "25",
+      "21",
+      "4.130"
+     ],
+     [
+      "DOM 18307",
+      "",
+      "11.3",
+      "H6 CHONDRITE",
+      "B/C",
+      "B/C",
+      "20",
+      "17",
+      "4.890"
+     ],
+     [
+      "DOM 18308",
+      "",
+      "13.9",
+      "L6 CHONDRITE",
+      "B/C",
+      "B",
+      "26",
+      "",
+      "4.870"
+     ],
+     [
+      "DOM 18309",
+      "",
+      "24.5",
+      "H6 CHONDRITE",
+      "B/Ce",
+      "B/C",
+      "20",
+      "",
+      "4.900"
+     ],
+     [
+      "DOM 18340",
+      "",
+      "8.9",
+      "L6 CHONDRITE",
+      "B/C",
+      "A/B",
+      "26",
+      "22",
+      "4.810"
+     ],
+     [
+      "DOM 18341",
+      "",
+      "7.3",
+      "L6 CHONDRITE",
+      "Be",
+      "A/B",
+      "26",
+      "22",
+      "4.520"
+     ],
+     [
+      "DOM 18342",
+      "",
+      "7.6",
+      "H6 CHONDRITE",
+      "B/Ce",
+      "A",
+      "19",
+      "17",
+      "4.940"
+     ],
+     [
+      "DOM 18343",
+      "",
+      "27.0",
+      "L5 CHONDRITE",
+      "B/Ce",
+      "A",
+      "25",
+      "21",
+      "4.590"
+     ],
+     [
+      "DOM 18344",
+      "",
+      "5.7",
+      "L6 CHONDRITE",
+      "B",
+      "A/B",
+      "25",
+      "21",
+      "4.740"
+     ],
+     [
+      "DOM 18345",
+      "",
+      "9.8",
+      "H6 CHONDRITE",
+      "B/Ce",
+      "A",
+      "20",
+      "17",
+      "4.930"
+     ],
+     [
+      "DOM 18346",
+      "",
+      "10.9",
+      "H6 CHONDRITE",
+      "B",
+      "A",
+      "20",
+      "17",
+      "4.950"
+     ],
+     [
+      "DOM 18347",
+      "",
+      "23.9",
+      "H6 CHONDRITE",
+      "B/C",
+      "A",
+      "20",
+      "17",
+      "5.000"
+     ],
+     [
+      "DOM 18348",
+      "",
+      "7.8",
+      "CBb CHONDRITE",
+      "Be",
+      "A",
+      "",
+      "1-4",
+      "5.660"
+     ],
+     [
+      "DOM 18349",
+      "",
+      "6.0",
+      "L6 CHONDRITE",
+      "B/C",
+      "A",
+      "25",
+      "20",
+      "5.070"
+     ],
+     [
+      "DOM 18358",
+      "",
+      "13.8",
+      "L5 CHONDRITE",
+      "A/B",
+      "A",
+      "24",
+      "21",
+      "4.530"
+     ],
+     [
+      "DOM 18396",
+      "",
+      "5.8",
+      "CM2 CHONDRITE",
+      "A/B",
+      "A",
+      "30",
+      "1",
+      "3.960"
+     ],
+     [
+      "DOM 18430",
+      "",
+      "2.3",
+      "L6 CHONDRITE",
+      "B/Ce",
+      "B",
+      "26",
+      "",
+      "4.640"
+     ],
+     [
+      "DOM 18431",
+      "",
+      "3.2",
+      "L5 CHONDRITE",
+      "B/C",
+      "B",
+      "24",
+      "21",
+      "4.420"
+     ],
+     [
+      "DOM 18432",
+      "",
+      "2.9",
+      "H6 CHONDRITE",
+      "B/C",
+      "A/B",
+      "19",
+      "17",
+      "4.960"
+     ],
+     [
+      "DOM 18433",
+      "",
+      "2.3",
+      "L5 CHONDRITE",
+      "B/C",
+      "B",
+      "25",
+      "21",
+      "4.490"
+     ],
+     [
+      "DOM 18434",
+      "",
+      "2.0",
+      "L5 CHONDRITE",
+      "B/C",
+      "B",
+      "25",
+      "21",
+      "4.530"
+     ],
+     [
+      "DOM 18435",
+      "",
+      "5.0",
+      "L5 CHONDRITE",
+      "B/C",
+      "B",
+      "25",
+      "21",
+      "4.620"
+     ],
+     [
+      "DOM 18436",
+      "",
+      "3.1",
+      "L6 CHONDRITE",
+      "B/C",
+      "B",
+      "25",
+      "21",
+      "4.520"
+     ],
+     [
+      "DOM 18437",
+      "",
+      "3.0",
+      "H5 CHONDRITE",
+      "B/C",
+      "B/C",
+      "20",
+      "18",
+      "5.150"
+     ],
+     [
+      "DOM 18438",
+      "",
+      "3.4",
+      "H5 CHONDRITE",
+      "B/Ce",
+      "B",
+      "19",
+      "17",
+      "5.020"
+     ],
+     [
+      "DOM 18439",
+      "",
+      "3.8",
+      "L5 CHONDRITE",
+      "B/C",
+      "B/C",
+      "25",
+      "21",
+      "4.650"
+     ],
+     [
+      "DOM 18450",
+      "",
+      "2.4",
+      "L5 CHONDRITE",
+      "B/C",
+      "B",
+      "25",
+      "21",
+      "4.500"
+     ],
+     [
+      "DOM 18451",
+      "",
+      "4.7",
+      "H6 CHONDRITE",
+      "B/Ce",
+      "B",
+      "19",
+      "17",
+      "5.210"
+     ],
+     [
+      "DOM 18452",
+      "",
+      "2.5",
+      "L6 CHONDRITE",
+      "B/C",
+      "B",
+      "25",
+      "21",
+      "4.560"
+     ],
+     [
+      "DOM 18453",
+      "",
+      "1.5",
+      "L5 CHONDRITE",
+      "B/C",
+      "B",
+      "25",
+      "21",
+      "4.590"
+     ],
+     [
+      "DOM 18454",
+      "",
+      "2.5",
+      "H5 CHONDRITE",
+      "B/C",
+      "B",
+      "19",
+      "17",
+      "5.150"
+     ],
+     [
+      "DOM 18455",
+      "",
+      "1.5",
+      "L5 CHONDRITE",
+      "B/C",
+      "A/B",
+      "24",
+      "21",
+      "4.340"
+     ],
+     [
+      "DOM 18456",
+      "",
+      "5.5",
+      "H6 CHONDRITE",
+      "B/C",
+      "B/C",
+      "20",
+      "17",
+      "4.900"
+     ],
+     [
+      "DOM 18457",
+      "",
+      "7.1",
+      "H6 CHONDRITE",
+      "B/Ce",
+      "B",
+      "20",
+      "17",
+      "4.910"
+     ],
+     [
+      "DOM 18458",
+      "",
+      "3.5",
+      "L5 CHONDRITE",
+      "B/C",
+      "B",
+      "25",
+      "21",
+      "4.560"
+     ],
+     [
+      "DOM 18459",
+      "",
+      "3.9",
+      "H6 CHONDRITE",
+      "B/Ce",
+      "B",
+      "20",
+      "17",
+      "4.950"
+     ],
+     [
+      "DOM 18470",
+      "",
+      "2.6",
+      "H6 CHONDRITE",
+      "B/Ce",
+      "B",
+      "20",
+      "17",
+      "4.950"
+     ],
+     [
+      "DOM 18471",
+      "",
+      "2.7",
+      "L5 CHONDRITE",
+      "B/C",
+      "B",
+      "25",
+      "21",
+      "4.540"
+     ],
+     [
+      "DOM 18472",
+      "",
+      "0.8",
+      "L6 CHONDRITE",
+      "B/Ce",
+      "B/C",
+      "25",
+      "22",
+      "4.580"
+     ],
+     [
+      "DOM 18473",
+      "",
+      "10.3",
+      "L6 CHONDRITE",
+      "B/C",
+      "B/C",
+      "24",
+      "21",
+      "4.520"
+     ],
+     [
+      "DOM 18474",
+      "",
+      "8.9",
+      "L5 CHONDRITE",
+      "B/Ce",
+      "B/C",
+      "25",
+      "21",
+      "4.560"
+     ],
+     [
+      "DOM 18475",
+      "",
+      "9.6",
+      "L5 CHONDRITE",
+      "B/C",
+      "B/C",
+      "25",
+      "",
+      "4.600"
+     ],
+     [
+      "DOM 18476",
+      "",
+      "6.6",
+      "L5 CHONDRITE",
+      "B",
+      "B",
+      "25",
+      "21",
+      "4.630"
+     ],
+     [
+      "DOM 18477",
+      "",
+      "10.5",
+      "L5 CHONDRITE",
+      "B/C",
+      "B",
+      "25",
+      "21",
+      "4.650"
+     ],
+     [
+      "DOM 18478",
+      "",
+      "24.3",
+      "L5 CHONDRITE",
+      "B/C",
+      "B",
+      "25",
+      "21",
+      "4.500"
+     ],
+     [
+      "DOM 18479",
+      "",
+      "24.5",
+      "H6 CHONDRITE",
+      "B/C",
+      "B",
+      "18",
+      "16",
+      "5.100"
+     ],
+     [
+      "DOM 18658",
+      "",
+      "18.6",
+      "H6 CHONDRITE",
+      "B/Ce",
+      "B/C",
+      "20",
+      "17",
+      "5.050"
+     ],
+     [
+      "DOM 18677",
+      "",
+      "8.7",
+      "H6 CHONDRITE",
+      "B/C",
+      "A",
+      "19",
+      "17",
+      "5.050"
+     ],
+     [
+      "DOM 18720",
+      "",
+      "21.3",
+      "H6 CHONDRITE",
+      "B/Ce",
+      "A",
+      "19",
+      "17",
+      "5.050"
+     ],
+     [
+      "DOM 18863",
+      "",
+      "2.0",
+      "L6 CHONDRITE",
+      "B/C",
+      "A",
+      "24",
+      "21",
+      "5.080"
+     ],
+     [
+      "DOM 19210",
+      "",
+      "12.3",
+      "L5 CHONDRITE",
+      "B/C",
+      "A/B",
+      "24",
+      "21",
+      "4.670"
+     ],
+     [
+      "DOM 19211",
+      "",
+      "7.2",
+      "L5 CHONDRITE",
+      "B",
+      "B",
+      "24",
+      "21",
+      "4.830"
+     ],
+     [
+      "DOM 19212",
+      "",
+      "2.8",
+      "LL6 CHONDRITE",
+      "B/C",
+      "B",
+      "30",
+      "25",
+      "4.970"
+     ],
+     [
+      "DOM 19213",
+      "",
+      "4.4",
+      "H6 CHONDRITE",
+      "B/C",
+      "B",
+      "17",
+      "16",
+      "4.170"
+     ],
+     [
+      "DOM 19214",
+      "",
+      "3.4",
+      "H5 CHONDRITE",
+      "B/C",
+      "B",
+      "20",
+      "17",
+      "4.970"
+     ],
+     [
+      "DOM 19215",
+      "",
+      "1.4",
+      "H5 CHONDRITE",
+      "B/Ce",
+      "A/B",
+      "19",
+      "17",
+      "4.790"
+     ],
+     [
+      "DOM 19216",
+      "",
+      "2.0",
+      "L5 CHONDRITE",
+      "B/C",
+      "A/B",
+      "25",
+      "21",
+      "4.540"
+     ],
+     [
+      "DOM 19217",
+      "",
+      "7.2",
+      "L5 CHONDRITE",
+      "B/C",
+      "B",
+      "25",
+      "21",
+      "4.680"
+     ],
+     [
+      "DOM 19218",
+      "",
+      "5.2",
+      "L6 CHONDRITE",
+      "B/C",
+      "B",
+      "25",
+      "21",
+      "4.450"
+     ],
+     [
+      "DOM 19219",
+      "",
+      "8.2",
+      "L5 CHONDRITE",
+      "B/C",
+      "B",
+      "25",
+      "21",
+      "4.630"
+     ],
+     [
+      "DOM 19220",
+      "",
+      "16.1",
+      "H5 CHONDRITE",
+      "B/C",
+      "A",
+      "19",
+      "17",
+      "5.040"
+     ],
+     [
+      "DOM 19221",
+      "",
+      "19.2",
+      "H5 CHONDRITE",
+      "B/C",
+      "A/B",
+      "19",
+      "16",
+      "3.890"
+     ],
+     [
+      "DOM 19222",
+      "",
+      "6.3",
+      "H6 CHONDRITE",
+      "B/C",
+      "A",
+      "20",
+      "17",
+      "5.020"
+     ],
+     [
+      "DOM 19223",
+      "",
+      "9.0",
+      "H6 CHONDRITE",
+      "B/Ce",
+      "A",
+      "19",
+      "17",
+      "5.090"
+     ],
+     [
+      "DOM 19224",
+      "",
+      "6.7",
+      "H6 CHONDRITE",
+      "B/C",
+      "A",
+      "19",
+      "17",
+      "4.930"
+     ],
+     [
+      "DOM 19225",
+      "",
+      "2.5",
+      "L5 CHONDRITE",
+      "B/Ce",
+      "A/B",
+      "25",
+      "21",
+      "4.500"
+     ],
+     [
+      "DOM 19226",
+      "",
+      "1.1",
+      "L5 CHONDRITE",
+      "B/C",
+      "A",
+      "25",
+      "21",
+      "4.490"
+     ],
+     [
+      "DOM 19227",
+      "",
+      "3.0",
+      "L5 CHONDRITE",
+      "B/C",
+      "A/B",
+      "25",
+      "21",
+      "4.600"
+     ],
+     [
+      "DOM 19228",
+      "",
+      "1.3",
+      "L6 CHONDRITE",
+      "B/C",
+      "A/B",
+      "25",
+      "22",
+      "4.620"
+     ],
+     [
+      "DOM 19229",
+      "",
+      "2.4",
+      "L6 CHONDRITE",
+      "B/C",
+      "B",
+      "25",
+      "21",
+      "4.990"
+     ],
+     [
+      "DOM 19240",
+      "",
+      "8.0",
+      "H6 CHONDRITE",
+      "B/C",
+      "A/B",
+      "19",
+      "17",
+      "4.890"
+     ],
+     [
+      "DOM 19241",
+      "",
+      "14.6",
+      "H6 CHONDRITE",
+      "B/C",
+      "A/B",
+      "20",
+      "16",
+      "5.000"
+     ],
+     [
+      "DOM 19242",
+      "",
+      "4.3",
+      "H6 CHONDRITE",
+      "B/C",
+      "A/B",
+      "19",
+      "17",
+      "4.910"
+     ],
+     [
+      "DOM 19243",
+      "",
+      "7.1",
+      "H6 CHONDRITE",
+      "B/C",
+      "A",
+      "19",
+      "16",
+      "5.010"
+     ],
+     [
+      "DOM 19244",
+      "",
+      "6.9",
+      "L5 CHONDRITE",
+      "B/C",
+      "A",
+      "24",
+      "21",
+      "4.590"
+     ],
+     [
+      "DOM 19245",
+      "",
+      "9.6",
+      "L5 CHONDRITE",
+      "B",
+      "A",
+      "25",
+      "21",
+      "4.560"
+     ],
+     [
+      "DOM 19246",
+      "",
+      "12.6",
+      "H6 CHONDRITE",
+      "B/C",
+      "A",
+      "19",
+      "16",
+      "4.900"
+     ],
+     [
+      "DOM 19247",
+      "",
+      "9.4",
+      "H5 CHONDRITE",
+      "B/C",
+      "A/B",
+      "19",
+      "17",
+      "4.990"
+     ],
+     [
+      "DOM 19248",
+      "",
+      "6.4",
+      "H5 CHONDRITE",
+      "B/C",
+      "A/B",
+      "19",
+      "17",
+      "4.970"
+     ],
+     [
+      "DOM 19249",
+      "",
+      "8.3",
+      "H6 CHONDRITE",
+      "B/C",
+      "A",
+      "18",
+      "16",
+      "4.500"
+     ],
+     [
+      "Classification of achondrites, carbonaceous chondrites and other unusual chondrites was done using electron microprobe analysis. Classification of the ordinary chondrites in Table 1 & 2 was done by Energy Dispersive Spectroscopic (EDS) methods using a Scanning Electron Microscope (SEM). This can include the analysis of several olivine and pyroxene grains to determine the approximate Fayalite and Ferrosilite values of the silicates, grouping them into H, L or LL chondrites. Petrologic types are determined by optical microscopy and are assigned based on the distinctiveness of chondrule boundaries on broken surfaces of a 1-3 g chip. While this technique is suitable for general characterization and delineation of equilibrated ordinary chondrites, those undertaking detailed study of any meteorite classified by optical methods alone should use caution. It is recommended that a polished thin section be requested to accompany any chip and appropriate steps for a more detailed characterization should be undertaken by the user. (Cari Corrigan, Smithsonian Institution)"
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Table 2:  New Specimens of Special Petrological Type",
+   "url": "https://curator.jsc.nasa.gov/antmet/amn/amnmar23/table2.cfm",
+   "text": "Volume 46 No. 1 \u2013 March 2023 \r\n\n          Table 2. Newly Classified Meteorites Listed by Type\n\n          Carbonaceous Chondrites\n\n                Sample Number\t\r\n\n                Weight (g)\t\r\n                Classification\t\r\n                Weathering\t\r\n                Fracturing\t\r\n                %Fa\t\r\n                %Fs\t\r\n                Magnetic Susceptibility\t\r\n\n\tDOM 18348\t \t7.8\tCBb CHONDRITE\tBe\tA\t\t1-4\t5.660\n\n\tDOM 18396\t \t5.8\tCM2 CHONDRITE \tA/B\tA\t30\t1\t3.960\n\n          Irons\n\n                Sample Number\t\r\n\n                Weight (g)\t\r\n                Classification\t\r\n                Weathering\t\r\n                Fracturing\t\r\n                %Fa\t\r\n                %Fs\t\r\n                Magnetic Susceptibility\t\r\n\n\tDOM 18269\t \t99.2\tIRON-UNGROUPED \tB\tA\t\t\t5.380\n\n\t\tFooter\n\n\t\tSkip to Website Contact Info\n\n\t\t\tFreedom of Information Act\n\n\t\t\tNASA Privacy Policy, Accessibility  and Important Notices\n\n\t\t\tInformation-Dissemination Priorities and Inventories\n\n\t\t\tEqual Employment Opportunity Data Posted Pursuant to the No Fear Act\n\n\t\t\tBudgets, Strategic Plans and Accountability Reports\n\n\t\t\tUSA.gov\n\n\t\t\tDownload Adobe Reader\n\n\t\tNational Aeronautics and Space Administration Information \r\n\n\t\t\tResponsible NASA Official: Laura M. Lucier\n\n\t\t\tWebsite Curator: ARES Developers\n\n\t\t\tLast Updated: Mar 9, 2023\n\n\t\t\tSite Map\n\n\t\t\tA compliant PDF will be provided upon request.\nContact site curator.\n\n            Bottom Navigation\n\n                Home\r\n                |\r\n\n                Lunar\r\n                |\r\n\n             Meteorites\r\n             |\r\n\n                Stardust\r\n                |\r\n\n                Genesis\r\n                |\r\n\n                Cosmic Dust\r\n                |\r\n\n                Microparticle Impacts\r\n                |\r\n\n                Hayabusa\r\n                |\r\n\n                Hayabusa2\r\n                |\r\n\n                OSIRIS-REx\r\n                |\r\n\n                About Us",
+   "tables": [
+    [
+     [
+      "Sample Number",
+      "",
+      "Weight (g)",
+      "Classification",
+      "Weathering",
+      "Fracturing",
+      "%Fa",
+      "%Fs",
+      "Magnetic Susceptibility"
+     ],
+     [
+      "DOM 18348",
+      "",
+      "7.8",
+      "CBb CHONDRITE",
+      "Be",
+      "A",
+      "",
+      "1-4",
+      "5.660"
+     ],
+     [
+      "DOM 18396",
+      "",
+      "5.8",
+      "CM2 CHONDRITE",
+      "A/B",
+      "A",
+      "30",
+      "1",
+      "3.960"
+     ]
+    ]
+   ]
+  }
+ ],
+ "petdes": [
+  {
+   "sample": "DOM18269",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18269",
+   "text": "Sample Number\t\r\n                        DOM 18269\t\r\n\n                        Newsletter\t\r\n                        46,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25341\t\r\n\n                        Dimensions (cm)\t\r\n                        3.5 x 3.5 x 2.5\t\r\n\n                        Weight (g)\t\r\n                        99.17\t\r\n\n                        Original Classification\t\r\n                        IRON-UNGROUPED\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Cari Corrigan, Tim McCoy\t\r\n\n                          The meteorite is roughly equidimensional in plan view and flattened in the third dimension.  A convex surface is separated from a concave surface by an indistinct lip, possibly suggesting flight orientation.  The entire surface is brown, lightly weathered, pitted, and grooved, with pits reaching a few millimeters in maximum dimension.\t\r\n\n                          Thin Section Description\r\n\n                              (,,2)\r\n\n                            - Cari Corrigan, Tim McCoy\t\r\n\n                        The section consists of equant kamacite grains up to 1.5 mm in dimension with interstitial ribbons of taenite and occasional schreibersite. Graphite blebs of a few tens of microns in size form swarms whose occurrence is independent of the kamacite grain structure. No fusion crust is observed on the section although \u03b12 structure is present along some margins of the meteorite and occasionally along kamacite-kamacite grain boundaries suggestive of an origin by shock. The average Ni concentration determined from two perpendicular longitudinal traverses is 7.4 wt.% Ni. The meteorite contains less than 0.28 wt.% P. The meteorite is likely an ungrouped iron and pairing with the ungrouped iron DOM 18173 is suggested.\t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18348",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18348",
+   "text": "Sample Number\t\r\n                        DOM 18348\t\r\n\n                        Newsletter\t\r\n                        46,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25411\t\r\n\n                        Dimensions (cm)\t\r\n                        1.5 x 1.5 x 1.3\t\r\n\n                        Weight (g)\t\r\n                        7.79\t\r\n\n                        Original Classification\t\r\n                        CBb Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Ferrosilite (mol%): 1-4\t\r\n\n                          Weathering\t\r\n\n                          Be\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Kellye Pando\t\r\n\n                          95% of exterior is covered with a possible fusion crust that is very dark brown/black and has some areas of orange rust.  There are also a few spots of white evaporites.  Fresh interior is dark red/brown matrix with some areas that are very dark brown/black along with large (up to 2.5 mm) orange rusted inclusions and some white material that might be evaporites.\t\r\n\n                          Thin Section Description\r\n\n                              (,,2)\r\n\n                            - Cari Corrigan, Tim McCoy\t\r\n\n                        The section consists of 70-80% round, elongate, and irregular metal particles typically 100-200 microns in diameter, but reaching 1 mm.  These particles are separated by terrestrial hydrated iron oxides.  Chondrules occupy 20-30% of the rock and occur in similar shapes and sizes as metal.  They are fine grained, and dominated by barred, microporphyritic and cryptocrystalline texture.  Silicates are iron-poor Fs1-4.  The meteorite is a metal rich chondrite, likely a CBb chondrite.\r\n\n                      "
+  },
+  {
+   "sample": "DOM18396",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18396",
+   "text": "Sample Number\t\r\n                        DOM 18396\t\r\n\n                        Newsletter\t\r\n                        46,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25382\t\r\n\n                        Dimensions (cm)\t\r\n                        2.2 x 1.8 x 1.3\t\r\n\n                        Weight (g)\t\r\n                        5.75\t\r\n\n                        Original Classification\t\r\n                        CM2 CHONDRITE\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 30;Ferrosilite (mol%): 1\t\r\n\n                          Weathering\t\r\n\n                          A/B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Kellye Pando\t\r\n\n                          Black fusion crust weathered to an iridescent sheen covers the entire exterior surface.  It has some white spots that are probably some type of weathering or possibly evaporites.  Fresh interior is black matrix with some dark grey inclusions up to 1 mm in size.\r\n\n                          Thin Section Description\r\n\n                              (,,2)\r\n\n                            - Cari Corrigan, Tim McCoy\t\r\n\n                        The section consists of numerous small chondrules (up to 0.5 mm), mineral grains and CAIs in a black matrix; rare metal and sulfide grains are present.  Aqueous alteration of the matrix is substantial.  One olivine composition of Fa30 was obtained.  Pyroxenes are Fs1. The meteorite is a CM2 chondrite.  Possible pairing with other CM2s from the Dominion Range should be considered.\r\n\n                      "
+  }
+ ]
+}
