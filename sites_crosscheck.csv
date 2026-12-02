@@ -1,0 +1,54 @@
+sitecode,sitename,ref_lat,ref_lon,source,feature,note,source_detail,previous_lat,previous_lon,moved_km_vs_previous
+ALH,Allan Hills,-76.7167,159.6667,AMLAMP,Allan Hills,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Allan Hills",-76.73,159.67,1.5
+AMU,Amundsen Glacier,-85.5833,-159.0,SCAR CGA,Amundsen Glacier,,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 121769: Amundsen Glacier",-85.583333,-159.0,0.0
+BEC,Beckett Nunatak,-76.0333,160.1833,AMLAMP,Beckett Nunatak,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Beckett Nunatak",-76.03,161.18,26.9
+BOW,Bowden Neve,-83.5,165.0,AMLAMP,Bowden Névé,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Bowden Névé",-83.5,165.0,0.0
+BTN,Bates Nunataks,-80.25,153.5,AMLAMP,Bates Nunatak,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Bates Nunatak",-80.25,153.5,0.0
+BUC,Buckley Island,-84.95,164.0,SCAR CGA,Buckley Island,,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 123050: Buckley Island",-84.98,164.8,8.5
+CMS,Cumulus Hills,-85.3333,-175.0,SCAR CGA,Cumulus Hills,,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 124002: Cumulus Hills",-85.2,-175.0,14.9
+CRA,Mt. Cranfield,-83.6333,160.9,SCAR CGA,Cranfield Peak,site is called Mt. Cranfield; gazetteer name is Cranfield Peak,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 123906: Cranfield Peak; site is called Mt. Cranfield; gazetteer name is Cranfield Peak",-83.633333,160.9,0.0
+CRE,Mt. Crean,-77.8833,159.5,SCAR CGA,Mount Crean,,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 123925: Mount Crean",-77.87,159.5,1.5
+DAV,David Glacier,-75.3167,162.0,AMLAMP,David Glacier,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): David Glacier",-75.316667,162.0,0.0
+DEV,Devil's Glacier,-86.3833,-165.0,SCAR CGA,Devils Glacier,site is called Devil's Glacier; gazetteer name is Devils Glacier,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 124314: Devils Glacier; site is called Devil's Glacier; gazetteer name is Devils Glacier",-86.262778,-165.056111,13.5
+DEW,Mt. DeWitt,-77.2,159.8333,SCAR CGA,Mount DeWitt,,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 124330: Mount DeWitt",-77.2,159.83,0.1
+DNG,D'Angelo Bluff,-87.3,-154.0,SCAR CGA,D'Angelo Bluff,,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 124033: D'Angelo Bluff",-87.3,-154.0,0.0
+DOM,Dominion Range,-85.3333,166.5,AMLAMP,Dominion Range,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Dominion Range",-85.7,166.0,41.2
+DRP,Derrick Peak,-80.0667,156.3833,AMLAMP,Derrick Peak,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Derrick Peak",-80.07,156.38,0.4
+EET,Elephant Moraine,-76.1833,157.1667,AMLAMP,Elephant Moraine,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Elephant Moraine",-76.18,157.17,0.4
+FIN,Finger Ridge,-79.1833,157.0,SCAR CGA,Finger Ridges,site is called Finger Ridge; gazetteer name is Finger Ridges,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 125104: Finger Ridges; site is called Finger Ridge; gazetteer name is Finger Ridges",-79.183333,157.0,0.0
+GDR,Gardner Ridge,-86.95,-148.4,SCAR CGA,Gardner Ridge,,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 125538: Gardner Ridge",-86.933333,-148.55,2.1
+GEO,Geologists Range,-82.5,155.5,AMLAMP,Geologists Range,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Geologists Range",-82.5,155.5,0.0
+GRA,Graves Nunataks,-86.7167,-141.5,SCAR CGA,Graves Nunataks,,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 125891: Graves Nunataks",-86.72,-141.5,0.4
+GRO,Grosvenor Mountains,-85.6667,175.0,AMLAMP,Grosvenor Mountains,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Grosvenor Mountains",-85.67,-175.0,84.3
+HOW,Mt. Howe,-87.3667,-149.5,AMLAMP,Mount Howe,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Mount Howe",-87.37,-149.5,0.4
+ILD,Inland Forts,-77.6333,161.0,AMLAMP,Inland Forts,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Inland Forts",-77.6,161.0,3.7
+KLE,Klein Ice Field,-86.8,-150.0,SCAR CGA,Klein Glacier,"Klein Ice Field is an informal ANSMET icefield name; the position is that of Klein Glacier (gazetteer), the feature it is named after","SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 127474: Klein Glacier; Klein Ice Field is an informal ANSMET icefield name; the position is that of Klein Glacier (gazetteer), the feature it is named after",-86.933333,-144.3,37.8
+LAP,LaPaz Ice Field,-86.3667,-70.0,AMLAMP,LaPaz Icefield,informal name; Table I says LaPaz Icefield is not an officially named feature,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): LaPaz Icefield; informal name; Table I says LaPaz Icefield is not an officially named feature",-86.37,-70.0,0.4
+LAR,Larkman Nunatak,-85.7667,179.3833,SCAR CGA,Larkman Nunatak,,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 127807: Larkman Nunatak",-85.77,179.38,0.4
+LEW,Lewis Cliff,-84.2833,161.0833,AMLAMP,Lewis Cliff,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Lewis Cliff",-84.28,161.08,0.4
+LON,Lonewolf Nunataks,-81.3333,152.8333,SCAR CGA,Lonewolf Nunataks,,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 128171: Lonewolf Nunataks",-81.33,152.83,0.4
+MAC,MacAlpine Hills,-84.2167,160.5,AMLAMP,MacAlpine Hills,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): MacAlpine Hills",-84.22,160.5,0.4
+MBR,Mount Baldr,-77.5833,160.5667,AMLAMP,Mount Baldr,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Mount Baldr",-77.6,160.6,2.0
+MCY,MacKay Glacier,-76.9667,162.0,AMLAMP,Mackay Glacier,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Mackay Glacier",-76.97,160.8,30.2
+MET,Meteorite Hills,-79.6833,155.75,AMLAMP,Meteorite Hills,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Meteorite Hills",-79.68,155.75,0.4
+MIL,Miller Range,-83.25,157.0,AMLAMP,Miller Range,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Miller Range",-83.25,157.5,6.6
+NOD,Nødtvedt Nunataks,-86.5333,-162.3,SCAR CGA,Nødtvedt Nunataks,,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 129448: Nødtvedt Nunataks",-86.469167,-162.551111,7.4
+ODE,Odell Glacier,-76.7333,159.9167,SCAR CGA,Odell Glacier,,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 129605: Odell Glacier",-76.68,159.95,6.0
+OTT,Outpost Nunatak,-75.8333,158.2,AMLAMP,Outpost Nunatak,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Outpost Nunatak",-75.83,161.0,76.5
+PAT,Patuxent Range,-84.7167,-64.5,AMLAMP,Patuxent Range,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Patuxent Range",-84.72,-63.5,10.3
+PCA,Pecora Escarpment,-85.6333,-68.7,AMLAMP,Pecora Escarpment,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Pecora Escarpment",-85.63,-68.7,0.4
+PGP,Purgatory Peak,-77.3333,162.3,AMLAMP,Purgatory Peak,Table I lists Purgatory Peak,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Purgatory Peak; Table I lists Purgatory Peak",-77.33,162.3,0.4
+PRA,Mt. Pratt,-85.4,176.6833,SCAR CGA,Mount Pratt,,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 130330: Mount Pratt",-85.4,176.683333,0.0
+PRE,Mt. Prestrud,-86.5667,-165.1167,SCAR CGA,Mount Prestrud,,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 130346: Mount Prestrud",-86.566667,-165.116667,0.0
+QUE,Queen Alexandra Range,-84.0,168.0,AMLAMP,Queen Alexandra Range,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Queen Alexandra Range",-84.6,168.0,67.0
+RBT,Roberts Massif,-85.5333,-177.0833,SCAR CGA,Roberts Massif,,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 130836: Roberts Massif",-85.53,-177.0,0.8
+RKP,Reckling Peak,-76.2667,159.25,AMLAMP,Reckling Moraine Icefield,site is called Reckling Peak; Table I lists Reckling Moraine Icefield,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Reckling Moraine Icefield; site is called Reckling Peak; Table I lists Reckling Moraine Icefield",-76.27,159.25,0.4
+SAN,Sandford Cliffs,-83.9,159.2833,SCAR CGA,Sandford Cliffs,,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 131184: Sandford Cliffs",-83.9,159.283333,0.0
+SCO,Scott Glacier,-85.75,-153.0,SCAR CGA,Scott Glacier,,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 131333: Scott Glacier",-86.0,-153.0,27.9
+STE,Stewart Hills,-84.2,-86.0,AMLAMP,Stewart Hills,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Stewart Hills",-84.2,-86.0,0.0
+SZA,Szabo Bluff,-86.4833,-144.8,SCAR CGA,Szabo Bluff,,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 132433: Szabo Bluff",-86.483333,-144.8,0.0
+TEN,Tentacle Ridge,-79.6167,157.25,SCAR CGA,Tentacle Ridge,,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 132562: Tentacle Ridge",-80.25,153.5,101.7
+TIL,Thiel Mountains,-85.25,-91.0,AMLAMP,Thiel Mountains,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Thiel Mountains",-85.25,-91.0,0.0
+TYR,Taylor Glacier,-77.7333,162.1667,AMLAMP,Taylor Glacier,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Taylor Glacier",-77.73,162.1,1.6
+WIS,Wisconsin Range,-85.75,-125.0,AMLAMP,Wisconsin Range,,"LPI Technical Report 93-07, Table I (after Annexstad et al. 1986): Wisconsin Range",-86.0,-125.0,27.9
+WSG,Mt. Wisting,-86.45,-165.4333,SCAR CGA,Mount Wisting,,"SCAR Composite Gazetteer of Antarctica, US-ACAN entry no. 133804: Mount Wisting",-86.43,-165.5,2.3

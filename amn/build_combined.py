@@ -20,6 +20,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT))
 import siteutil
+import headmeta
 
 SITE = HERE / "site"
 ISSUES_DIR = SITE / "issues"
@@ -168,7 +169,7 @@ def write_fragment_and_stub(item: dict, body: str, already_fragment: bool) -> No
     title = item["title"]
     frag = body if already_fragment else rewrite_fragment(body, anchor)
     DATA_DIR.mkdir(parents=True, exist_ok=True)
-    (DATA_DIR / f"{slug}.html").write_text(frag + "\n", encoding="utf-8")
+    (DATA_DIR / f"{slug}.html").write_text(frag.rstrip("\n") + "\n", encoding="utf-8")
 
     canon = f"{CANONICAL_BASE}#{anchor}"
     target = f"../index.html#{anchor}"
@@ -214,6 +215,8 @@ def write_search_stub() -> None:
 
 
 def write_index(items: list[dict]) -> None:
+    # data-src is extensionless on purpose: Cloudflare Pages serves issues-data/v01n1.html at
+    # issues-data/v01n1 directly, while a request for the .html name costs an extra 308 redirect.
     years = sorted({i["year"] for i in items})
     year_opts = '<option value="">All years</option>' + "".join(
         f'<option value="{y}">{y}</option>' for y in years
@@ -235,7 +238,7 @@ def write_index(items: list[dict]) -> None:
         orig = orig_cell(it["original"])
         articles.append(
             f'<article class="issue-section" id="{escape(it["anchor"])}" '
-            f'data-src="issues-data/{escape(it["id"])}.html" data-year="{it["year"]}">'
+            f'data-src="issues-data/{escape(it["id"])}" data-year="{it["year"]}">'
             f'<h2>{escape(it["title"])}</h2>'
             f'<p>Original: {orig}. Direct link: <a href="#{escape(it["anchor"])}">#{it["anchor"]}</a>.</p>'
             f'<p class="issue-status" aria-live="polite"></p>'
@@ -251,7 +254,7 @@ def write_index(items: list[dict]) -> None:
 <meta name="description" content="Archive of NASA JSC Antarctic Meteorite Newsletter issues (1978–2026), with extracted text, parsed sample tables, and links back to the original PDF pages.">
 <title>Antarctic Meteorite Newsletter archive — From Blue Ice</title>
 <link rel="canonical" href="{escape(CANONICAL_BASE)}">
-<link rel="stylesheet" href="../../css/style.css">
+{headmeta.head_meta(CANONICAL_BASE)}<link rel="stylesheet" href="../../css/style.css">
 <script src="../../js/common.js" defer></script>
 <script src="../../js/search.js" defer></script>
 <script src="../../js/archive.js" defer></script>
@@ -298,18 +301,7 @@ def write_index(items: list[dict]) -> None:
 
 
 def write_sitemap() -> None:
-    urls = [
-        "https://fromblueice.com/",
-        "https://fromblueice.com/about.html",
-        "https://fromblueice.com/changelog.html",
-        "https://fromblueice.com/amn/site/index.html",
-    ]
-    body = '<?xml version="1.0" encoding="UTF-8"?>\n'
-    body += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    for u in urls:
-        body += f"  <url><loc>{escape(u)}</loc></url>\n"
-    body += "</urlset>\n"
-    (ROOT / "sitemap.xml").write_text(body, encoding="utf-8")
+    siteutil.write_sitemap()
 
 
 def main() -> int:

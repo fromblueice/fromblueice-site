@@ -698,8 +698,8 @@
     "ocr": false,
     "original": {
       "kind": "html",
-      "label": "HTML only",
-      "href": null
+      "label": "HTML",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnaug94/News.htm"
     },
     "title": "AMN 17,3 – August 1994"
   },
@@ -811,7 +811,7 @@
     "original": {
       "kind": "pdf",
       "label": "PDF",
-      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnfeb98/ANTARCTIC_METEORITE_NEWSLETTER_VOL_21_NUMBER_1.pdf"
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/previous_newsletters/ANTARCTIC_METEORITE_NEWSLETTER_VOL_21_NUMBER_1.pdf"
     },
     "title": "AMN 21,1 – February 1998"
   },
@@ -1626,8 +1626,8 @@
     "ocr": false,
     "original": {
       "kind": "html",
-      "label": "HTML only",
-      "href": null
+      "label": "HTML",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnmar23/ProgramNews.cfm"
     },
     "title": "AMN 46,1 – March 2023"
   },
@@ -1642,8 +1642,8 @@
     "ocr": false,
     "original": {
       "kind": "html",
-      "label": "HTML only",
-      "href": null
+      "label": "HTML",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnsep23/ProgramNews.cfm"
     },
     "title": "AMN 46,2 – September 2023"
   },
@@ -1658,8 +1658,8 @@
     "ocr": false,
     "original": {
       "kind": "html",
-      "label": "HTML only",
-      "href": null
+      "label": "HTML",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnmar24/ProgramNews.cfm"
     },
     "title": "AMN 47,1 – March 2024"
   },
@@ -1674,8 +1674,8 @@
     "ocr": false,
     "original": {
       "kind": "html",
-      "label": "HTML only",
-      "href": null
+      "label": "HTML",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnsep24/ProgramNews.cfm"
     },
     "title": "AMN 47,2 – October 2024"
   },
@@ -1690,8 +1690,8 @@
     "ocr": false,
     "original": {
       "kind": "html",
-      "label": "HTML only",
-      "href": null
+      "label": "HTML",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnapr25/ProgramNews.cfm"
     },
     "title": "AMN 48,1 – April 2025"
   },
@@ -1706,8 +1706,8 @@
     "ocr": false,
     "original": {
       "kind": "html",
-      "label": "HTML only",
-      "href": null
+      "label": "HTML",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnoct25/ProgramNews.cfm"
     },
     "title": "AMN 48,2 – November 2025"
   },
@@ -1722,8 +1722,8 @@
     "ocr": false,
     "original": {
       "kind": "html",
-      "label": "HTML only",
-      "href": null
+      "label": "HTML",
+      "href": "https://curator.jsc.nasa.gov/antmet/amn/amnmay26/ProgramNews.cfm"
     },
     "title": "AMN 49,1 – May 2026"
   }

@@ -5,6 +5,29 @@
 <title>Changelog — fromblueice</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Changelog for the fromblueice Antarctic meteorite map and newsletter archive.">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<meta name="theme-color" content="#0d1b2a">
+<meta property="og:site_name" content="From Blue Ice">
+<meta property="og:title" content="From Blue Ice — Antarctic meteorite archive">
+<meta property="og:description" content="Volunteer archive of the Antarctic Meteorite Newsletter and an interactive map of the US ANSMET collection.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fromblueice.com/changelog">
+<meta property="og:image" content="https://fromblueice.com/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A jagged dark meteorite with glowing orange cracks on blue ice under a starry sky. From Blue Ice — Antarctic meteorite archive / Архив антарктических метеоритов.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="From Blue Ice — Antarctic meteorite archive">
+<meta name="twitter:description" content="Volunteer archive of the Antarctic Meteorite Newsletter and an interactive map of the US ANSMET collection.">
+<meta name="twitter:image" content="https://fromblueice.com/og-image.jpg">
+<meta name="twitter:image:alt" content="A jagged dark meteorite with glowing orange cracks on blue ice under a starry sky. From Blue Ice — Antarctic meteorite archive / Архив антарктических метеоритов.">
+
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="changelog">
@@ -13,6 +36,26 @@
   <h1>Changelog</h1>
 </header>
 <main class="about-main">
+  <h2>1 December 2026</h2>
+  <ul>
+    <li>New &ldquo;Find a meteorite by name&rdquo; search (next to &ldquo;Find an icefield&rdquo;): type part of a name such as ALH 84001, alh84001 or ALHA81005 and pick a suggestion; it searches all meteorites, opens the card, shows its place on the map and sets the link (<code>#m=</code>). If your filters hide it, choosing it resets them.</li>
+    <li>The map-circle controls are in plain words: &ldquo;Circle size: number of meteorites / total mass&rdquo; and &ldquo;Circle colour: mix of origins (pie chart) / rarest origin in the icefield&rdquo;, each with a one-line hint.</li>
+    <li>The map shows individual find positions as small dots and numbered clusters (zoom in to separate them; click a dot to open that meteorite). They are approximate positions for 10,457 meteorites at 19 icefields, from Tollenaar et al. 2022 (data CC BY 4.0, derived from the Meteoritical Bulletin Database as of July 2019). A &ldquo;Find points&rdquo; box hides them. Credits are in the map corner, on meteorite cards and pages, in every footer and in About.</li>
+    <li>Place names on the map (icefields, mountains and ranges, glaciers, lakes, bays and gulfs, seas and ice shelves) from the SCAR Composite Gazetteer (CC BY 4.0), shown by zoom level; a &ldquo;Place names&rdquo; box hides them.</li>
+    <li>The map can always be panned and zoomed, also when no meteorite matches the filters; &ldquo;Site&rdquo; is now called &ldquo;Icefield&rdquo; everywhere, and the finder column reads &ldquo;Meteorite origin at &hellip;&rdquo;.</li>
+    <li>Site positions now follow the reference literature: AMLAMP (LPI Technical Report 93-07, Table I) for 29 sites and the SCAR Composite Gazetteer for the other 24. Several sites moved noticeably (for example the Grosvenor Mountains, Outpost Nunatak, Queen Alexandra Range and Tentacle Ridge). The tooltip shows each site&rsquo;s source.</li>
+    <li>New regional map of the Transantarctic Mountains on a self-hosted satellite mosaic (LIMA) with an Antarctica inset, scale bar, zoom, pie markers by origin, and keyboard and touch support. Tap a site to filter the whole page; the choice is kept in the URL (<code>#s=</code>).</li>
+    <li>A column browser next to the map: Region &rarr; Icefield &rarr; Meteorite origin &rarr; Meteorites &rarr; meteorite card with its newsletter reference. On phones it is a one-column drill-down with a Back button.</li>
+    <li>Newsletter references are now labelled exact, approximate (several pages) or &ldquo;look in the issue&rdquo; (guessed pages are not shown), in the list, on meteorite pages and in the CSV (<code>page_match</code>, <code>pages</code>).</li>
+    <li>The map colours every icefield by the origin mix of its meteorites (Mars, Moon, Vesta/HED, irons, stony-irons, other achondrites, carbonaceous, enstatite and ordinary chondrites H/L/LL, and others), with a legend that doubles as a multi-select filter.</li>
+    <li>Origin is now the main filter: large always-visible chips (with counts), shortcuts for All, None, Mars/Moon/Vesta, rare types and ordinary chondrites, and a Reset filters button when nothing matches. The class-group menu was removed; the meteorite list can be searched by name or classification.</li>
+    <li>Found PDF page numbers for 246 more meteorites by searching the text of the original newsletter issues; a page is linked only when the sample number is printed on exactly one page of its issue.</li>
+    <li>Added a list of icefields that works without the map: each icefield expands to its filtered meteorites with links to the original newsletter issues. On small screens, or if the map cannot load, the lists come first and the map is loaded only on request.</li>
+    <li>Added a list of all meteorites in the current selection, with sorting, name search, paging, a link to the original newsletter issue for each row and a CSV download of the filtered list.</li>
+    <li>Added a page for each of about 1,300 notable meteorites, and a page built in the browser for every other meteorite.</li>
+    <li>Fixed the original link of AMN 21,1 (NASA’s own index lists a broken address) and added original links for the eight HTML-only issues. E-mail addresses were removed from the archive text and the search index.</li>
+    <li>Performance and accessibility: the map loads an Antarctica-only outline instead of the world atlas, data files are cached by version, and the page works on small screens and with the keyboard.</li>
+  </ul>
   <h2>30 November 2026</h2>
   <ul>
     <li>The site is published under the name From Blue Ice. Dates on the About page and in citations were filled; the catalog data were refreshed from the NASA JSC API.</li>
@@ -30,6 +73,6 @@
     <li>Stopped publishing a public address for corrections; the changelog remains the record of site changes.</li>
   </ul>
 </main>
-<footer class="site-footer"><p class="legal-footer">Independent volunteer project, not affiliated with or endorsed by NASA, NSF, the Smithsonian Institution or ANSMET. Data: NASA JSC Antarctic Meteorite Collection; Antarctic Meteorite Newsletter (NASA JSC). Coordinates are approximate. Sample requests go through NASA JSC only. Base map: Made with Natural Earth. Published as From Blue Ice. <a href="about.html">About &amp; sources</a></p></footer>
+<footer class="site-footer"><p class="legal-footer">Independent volunteer project, not affiliated with or endorsed by NASA, NSF, the Smithsonian Institution or ANSMET. Data: NASA JSC Antarctic Meteorite Collection; Antarctic Meteorite Newsletter (NASA JSC). Map positions are approximate. Sample requests go through NASA JSC only. Base map: Made with Natural Earth. Published as From Blue Ice. <a href="about.html">About &amp; sources</a></p><p class="legal-footer credits-footer">Map credits: find positions by Tollenaar et al. 2022 (<a href="https://doi.org/10.1126/sciadv.abj8138" rel="noopener">paper</a>; <a href="https://doi.org/10.5281/zenodo.5749753" rel="noopener">data, doi:10.5281/zenodo.5749753</a>, CC BY 4.0), derived from the <a href="https://www.lpi.usra.edu/meteor/" rel="noopener">Meteoritical Bulletin Database</a>; icefield positions from <a href="https://www.lpi.usra.edu/lpi/contribution_docs/TR/TR_9307.pdf" rel="noopener">AMLAMP</a> (Schutt et al. 1993) and the <a href="https://data.aad.gov.au/aadc/gaz/scar" rel="noopener">SCAR Composite Gazetteer</a> (CC BY 4.0), which also supplies the place names; background image: <a href="https://lima.usgs.gov/" rel="noopener">USGS LIMA</a>. <a href="about.html#map-credits">Full credits</a></p></footer>
 </body>
 </html>

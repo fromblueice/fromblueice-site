@@ -1,0 +1,501 @@
+/* Catalog browser: filters, origin legend, site list, meteorite list. Plain JavaScript, no d3.
+   The regional map (js/map.js, plain SVG over an image) is optional and loaded on demand; it reads window.FBI. */
+(function () {
+  'use strict';
+
+  var DATA_URL = 'data.json';
+  // Row layout: 0 name, 1 site, 2 class group, 3 classification, 4 year, 5 mass (g), 6 origin, 7 issue (vol*10+no), 8 page (exact only), 9 prebuilt page, 10 page match (0 none, 1 exact, 2 ambiguous)
+  var R = {name: 0, site: 1, cls: 2, sub: 3, year: 4, mass: 5, org: 6, nl: 7, page: 8, pb: 9, match: 10};
+  var collator = (typeof Intl !== 'undefined' && Intl.Collator) ? new Intl.Collator('en', {numeric: true})
+    : {compare: function (a, b) { return a < b ? -1 : a > b ? 1 : 0; }};
+  var FBI = window.FBI = {R: R, ready: false, listeners: [], mapLoaded: false,
+    // Convenience groupings of the 53 icefield codes for browsing (not official regions)
+    AREAS: [
+      ['Allan Hills to David Glacier (north)', 'DAV OTT BEC EET RKP ALH ODE MCY DEW PGP MBR ILD TYR CRE'],
+      ['Meteorite Hills to Lewis Cliff (central)', 'FIN TEN MET DRP BTN LON GEO MIL BOW CRA SAN MAC LEW'],
+      ['Queen Alexandra Range to Shackleton Glacier', 'QUE BUC CMS DOM PRA RBT GRO LAR'],
+      ['Amundsen and Scott Glaciers (Queen Maud Mountains)', 'AMU SCO DEV WSG SZA NOD PRE GRA KLE GDR DNG HOW'],
+      ['Wisconsin Range to Pensacola Mountains', 'STE PAT TIL PCA WIS LAP']
+    ]};
+
+  // Replace markup only when it changed: a re-render between mousedown and mouseup would swallow a tap.
+  function setHtml(node, html) { if (node.getAttribute('data-h') !== html) { node.innerHTML = html; node.setAttribute('data-h', html); } }
+  function el(id) { return document.getElementById(id); }
+  function fmt(n) { return Number(n).toLocaleString('en'); }
+  function range(n) { var a = []; for (var i = 0; i < n; i++) a.push(i); return a; }
+  function round2(x) { return Math.round(x * 100) / 100; }
+  function fmtMass(g) {
+    if (!g) return '—';
+    if (g >= 1000) return fmt(round2(g / 1000)) + ' kg';
+    if (g >= 10) return g.toLocaleString('en', {minimumFractionDigits: 1, maximumFractionDigits: 1}) + ' g';
+    return (Math.round(g * 1000) / 1000) + ' g';
+  }
+  FBI.fmt = fmt;
+  FBI.onUpdate = function (fn) { FBI.listeners.push(fn); if (FBI.ready) fn(); };
+
+  fetchJSON(DATA_URL).then(init).catch(function (err) {
+    console.error(err);
+    el('load-error').hidden = false;
+    el('sites-count').textContent = '';
+    el('mapstatus').textContent = 'The catalog data could not be loaded.';
+  });
+
+  function init(D) {
+    var y0 = el('y0'), y1 = el('y1');
+    var ORG = D.org, NORG = ORG.length;
+    var state = {orgs: allOrgs(), site: null, q: '', sort: 'name', dir: 1, page: 0, size: 50,
+      gq: '', gsort: 'n', open: {}, shown: {}};
+    FBI.D = D; FBI.state = state; FBI.ORG = ORG;
+
+    function allOrgs() { var o = {}; for (var i = 0; i < NORG; i++) o[i] = true; return o; }
+    function orgCount() { var n = 0; for (var k in state.orgs) if (state.orgs[k]) n++; return n; }
+
+    var Y0 = 9999, Y1 = 0;
+    D.rows.forEach(function (r) { var y = r[R.year]; if (y > 0) { if (y < Y0) Y0 = y; if (y > Y1) Y1 = y; } });
+    y0.value = Y0;
+    y1.value = Y1;
+
+    /* ---------- origin legend / filter ---------- */
+    var olist = el('origins');
+    ORG.forEach(function (o, i) {
+      var li = document.createElement('li');
+      li.innerHTML = '<label class="ochip" title="' + escapeHtml(o.note) + '"><input type="checkbox" value="' + i + '" checked>' +
+        '<span class="ck" aria-hidden="true"></span>' +
+        '<span class="sw o-' + o.id + '" aria-hidden="true"></span>' +
+        '<span class="olabel">' + escapeHtml(o.label) + '</span><span class="ocnt" id="oc' + i + '"></span></label>';
+      olist.appendChild(li);
+    });
+    olist.addEventListener('change', function (e) {
+      var i = +e.target.value;
+      state.orgs[i] = e.target.checked;
+      state.page = 0;
+      update();
+    });
+    function setOrigins(set) {
+      state.orgs = set;
+      syncControls();
+      state.page = 0;
+      update();
+    }
+    function syncControls() {
+      Array.prototype.forEach.call(olist.querySelectorAll('input'), function (c) { c.checked = !!state.orgs[+c.value]; });
+    }
+    el('o-all').addEventListener('click', function () { setOrigins(allOrgs()); });
+    el('o-none').addEventListener('click', function () { setOrigins({}); });
+    function preset(ids, invert) {
+      var set = {};
+      range(NORG).forEach(function (i) { if ((ids.indexOf(ORG[i].id) !== -1) !== !!invert) set[i] = true; });
+      setOrigins(set);
+    }
+    el('o-planet').addEventListener('click', function () { preset(['mars', 'moon', 'vesta']); });
+    el('o-rare').addEventListener('click', function () { preset(['h', 'l', 'll', 'na'], true); });
+    el('o-oc').addEventListener('click', function () { preset(['h', 'l', 'll']); });
+
+    /* ---------- filtering ---------- */
+    var base = [], orgCounts = [], sites = [], siteMap = {};
+
+    function applyBase() {
+      var a = +y0.value, b = +y1.value;
+      orgCounts = range(NORG).map(function () { return 0; });
+      base = [];
+      var rows = D.rows;
+      for (var i = 0; i < rows.length; i++) {
+        var r = rows[i];
+        if (r[R.year] < a || r[R.year] > b) continue;
+        orgCounts[r[R.org]]++;
+        if (state.orgs[r[R.org]]) base.push(r);
+      }
+      // per-site aggregates (used by the site list and by the map)
+      siteMap = {};
+      base.forEach(function (r) {
+        var k = r[R.site];
+        var d = siteMap[k];
+        if (!d) {
+          d = siteMap[k] = {k: k, s: D.sites[k] || {n: k, c: '', lat: 0, lon: 0}, n: 0, m: 0, v: [], cnt: range(NORG).map(function () { return 0; }), y0: 9999, y1: 0};
+        }
+        d.n++; d.m += r[R.mass]; d.v.push(r); d.cnt[r[R.org]]++;
+        var y = r[R.year];
+        if (y > 0) { if (y < d.y0) d.y0 = y; if (y > d.y1) d.y1 = y; }
+      });
+      sites = Object.keys(siteMap).map(function (k) {
+        var d = siteMap[k], rare = 99;
+        d.mix = [];
+        d.cnt.forEach(function (n, o) { if (n) { d.mix.push({o: o, n: n}); if (o < rare) rare = o; } });
+        d.rare = rare;
+        return d;
+      });
+      FBI.base = base; FBI.sites = sites; FBI.siteMap = siteMap; FBI.orgCounts = orgCounts;
+    }
+
+    function listRows() {
+      var q = state.q.replace(/\s+/g, '').toUpperCase(), qs = state.q.trim().toLowerCase();
+      return base.filter(function (r) {
+        return (!state.site || r[R.site] === state.site) &&
+          (!q || r[R.name].replace(/ /g, '').toUpperCase().indexOf(q) !== -1 ||
+            (D.sub[r[R.sub]] || '').toLowerCase().indexOf(qs) !== -1);
+      });
+    }
+
+    function nameHref(r) {
+      var id = r[R.name].replace(/ /g, '');
+      return r[R.pb] ? 'meteorite/' + id + '.html' : 'meteorite/?id=' + encodeURIComponent(id);
+    }
+
+    function rowHtml(r, withSite) {
+      var o = ORG[r[R.org]];
+      return '<tr><th scope="row" class="nm"><a href="' + nameHref(r) + '">' + escapeHtml(r[R.name]) + '</a></th>' +
+        '<td>' + escapeHtml(D.sub[r[R.sub]] || D.cls[r[R.cls]]) + '</td>' +
+        '<td><span class="sw o-' + o.id + '" aria-hidden="true"></span>' + escapeHtml(o.label) + '</td>' +
+        (withSite ? '<td>' + escapeHtml(r[R.site]) + '</td>' : '') +
+        '<td class="num">' + (r[R.year] || '—') + '</td>' +
+        '<td class="num">' + fmtMass(r[R.mass]) + '</td>' +
+        '<td>' + issueLinks(D, r[R.nl], r[R.page], '', r[R.match], D.pg[r[R.name].replace(/ /g, '')]) + '</td></tr>';
+    }
+
+    /* ---------- site list (works without the map) ---------- */
+    var sitelist = el('sitelist');
+
+    function siteName(d) { return d.s.n || d.k; }
+
+    function mixHtml(d) {
+      return d.mix.map(function (x) {
+        return '<li><span class="sw o-' + ORG[x.o].id + '" aria-hidden="true"></span>' + escapeHtml(ORG[x.o].label) + ': ' + fmt(x.n) + '</li>';
+      }).join('');
+    }
+
+    function bodyHtml(d) {
+      var rows = d.v.slice().sort(function (a, b) { return b[R.mass] - a[R.mass] || collator.compare(a[R.name], b[R.name]); });
+      var shown = Math.min(rows.length, state.shown[d.k] || 50);
+      var h = '<ul class="mixlist">' + mixHtml(d) + '</ul>' +
+        '<p><button type="button" class="only" data-site="' + escapeHtml(d.k) + '">List only this site below</button></p>' +
+        '<div class="tablewrap"><table class="plain"><thead><tr><th scope="col">Name</th><th scope="col">Classification</th><th scope="col">Origin</th>' +
+        '<th scope="col" class="num">Year</th><th scope="col" class="num">Mass</th><th scope="col">Newsletter (original)</th></tr></thead><tbody>';
+      for (var i = 0; i < shown; i++) h += rowHtml(rows[i], false);
+      h += '</tbody></table></div><p class="small">Showing the ' + fmt(shown) + ' heaviest of ' + fmt(rows.length) + '.' +
+        (shown < rows.length ? ' <button type="button" class="more" data-site="' + escapeHtml(d.k) + '">Show 50 more</button>' : '') + '</p>';
+      return h;
+    }
+
+    function renderSites() {
+      var q = state.gq.trim().toLowerCase();
+      var list = sites.filter(function (d) {
+        return !q || siteName(d).toLowerCase().indexOf(q) !== -1 || d.k.toLowerCase().indexOf(q) !== -1;
+      });
+      var key = state.gsort;
+      list.sort(function (a, b) {
+        if (key === 'n') return b.n - a.n || collator.compare(siteName(a), siteName(b));
+        if (key === 'm') return b.m - a.m || collator.compare(siteName(a), siteName(b));
+        if (key === 'code') return collator.compare(a.k, b.k);
+        return collator.compare(siteName(a), siteName(b));
+      });
+      var h = '';
+      list.forEach(function (d) {
+        var open = state.open[d.k];
+        h += '<details class="site" data-site="' + escapeHtml(d.k) + '"' + (open ? ' open' : '') + '><summary>' +
+          '<span class="gname">' + escapeHtml(siteName(d)) + '</span> <span class="gcode">(' + escapeHtml(d.k) + ')</span> ' +
+          '<span class="gn">' + fmt(d.n) + (d.n === 1 ? ' meteorite' : ' meteorites') + '</span> · ' +
+          '<span class="gm">' + fmt(round2(d.m / 1000)) + ' kg</span>' +
+          (d.y1 ? ' · <span class="gy">' + (d.y0 === d.y1 ? d.y0 : d.y0 + '–' + d.y1) + '</span>' : '') +
+          '</summary><div class="gbody">' + (open ? bodyHtml(d) : '') + '</div></details>';
+      });
+      if (sitelist.getAttribute('data-h') !== h) { sitelist.innerHTML = h; sitelist.setAttribute('data-h', h); }
+      var empty = el('empty'), none = !base.length;
+      el('sitebar').hidden = none;
+      el('sitelist').hidden = none;
+      if (none) {
+        empty.hidden = false;
+        setHtml(empty, '<p><strong>0 meteorites and 0 icefields match the current selection.</strong> ' +
+          (orgCount() === 0 ? 'No origin is selected. ' : 'The origins and years you chose have no meteorites in common. ') +
+          'Tap <strong>All</strong> in the Origin section above to bring everything back, or reset every filter.</p>' +
+          '<p><button type="button" class="reset primary">Reset filters</button></p>');
+      } else if (!list.length) {
+        empty.hidden = false;
+        setHtml(empty, '<p><strong>No icefield in the current selection matches &ldquo;' + escapeHtml(state.gq.trim()) + '&rdquo;.</strong> ' +
+          'This search only covers the origins and years selected above (' + fmt(sites.length) + ' icefields).</p>' +
+          '<p>' + (orgCount() !== NORG || +y0.value !== Y0 || +y1.value !== Y1 ? '<button type="button" class="reset primary" data-keep="1">Search all origins and years</button> ' : '') +
+          '<button type="button" class="clearq">Clear the search</button></p>');
+      } else {
+        empty.hidden = true;
+        setHtml(empty, '');
+      }
+      el('sites-count').textContent = fmt(sites.length) + (sites.length === 1 ? ' icefield' : ' icefields') + ' with matching meteorites' +
+        (list.length !== sites.length ? ' · ' + fmt(list.length) + ' shown' : '') + '.';
+    }
+
+    sitelist.addEventListener('toggle', function (e) {
+      var det = e.target;
+      if (!det || !det.getAttribute) return;
+      var k = det.getAttribute('data-site');
+      if (!k) return;
+      if (det.open) {
+        state.open[k] = true;
+        var body = det.querySelector('.gbody');
+        if (body && !body.firstChild && siteMap[k]) body.innerHTML = bodyHtml(siteMap[k]);
+      } else {
+        delete state.open[k];
+      }
+    }, true);
+    sitelist.addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('button') : null;
+      if (!b) return;
+      var k = b.getAttribute('data-site');
+      if (b.className === 'more') {
+        state.shown[k] = (state.shown[k] || 50) + 50;
+        var body = b.closest('.gbody');
+        body.innerHTML = bodyHtml(siteMap[k]);
+        var more = body.querySelector('.more');
+        if (more) more.focus();
+      } else if (b.className === 'only') {
+        state.site = k; state.page = 0;
+        update();
+        el('list').scrollIntoView({block: 'start'});
+      }
+    });
+    el('gq').addEventListener('input', debounce(function () { state.gq = el('gq').value; renderSites(); }, 150));
+    el('gsort').addEventListener('change', function () { state.gsort = el('gsort').value; renderSites(); });
+
+    /* ---------- meteorite list ---------- */
+    var lbody = el('lbody'), sorted = [];
+
+    function sortRows(rows) {
+      var k = state.sort, dir = state.dir;
+      var f = {
+        name: function (a, b) { return collator.compare(a[R.name], b[R.name]); },
+        sub: function (a, b) { return collator.compare(D.sub[a[R.sub]], D.sub[b[R.sub]]); },
+        org: function (a, b) { return a[R.org] - b[R.org]; },
+        site: function (a, b) { return collator.compare(a[R.site], b[R.site]); },
+        year: function (a, b) { return a[R.year] - b[R.year]; },
+        mass: function (a, b) { return a[R.mass] - b[R.mass]; }
+      }[k];
+      return rows.slice().sort(function (a, b) { return dir * f(a, b) || collator.compare(a[R.name], b[R.name]); });
+    }
+
+    function renderList() {
+      var n = sorted.length, size = state.size;
+      var pages = Math.max(1, Math.ceil(n / size));
+      if (state.page >= pages) state.page = pages - 1;
+      var from = state.page * size, to = Math.min(n, from + size);
+      var html = '';
+      for (var i = from; i < to; i++) html += rowHtml(sorted[i], true);
+      lbody.innerHTML = html || '<tr><td colspan="7">No meteorites match the current filters. <button type="button" class="reset">Reset filters</button></td></tr>';
+      el('list-count').textContent = fmt(n) + (n === 1 ? ' meteorite matches' : ' meteorites match') + (n ? ' · showing ' + fmt(from + 1) + '–' + fmt(to) : '') + '.';
+      el('lpage').textContent = 'Page ' + fmt(state.page + 1) + ' of ' + fmt(pages);
+      el('lprev').disabled = state.page === 0;
+      el('lnext').disabled = state.page >= pages - 1;
+      Array.prototype.forEach.call(document.querySelectorAll('#ltable thead th'), function (th) {
+        var b = th.querySelector('button');
+        if (!b) return;
+        th.setAttribute('aria-sort', b.getAttribute('data-k') === state.sort ? (state.dir > 0 ? 'ascending' : 'descending') : 'none');
+      });
+    }
+    function refreshList() { sorted = sortRows(listRows()); renderList(); }
+
+    /* ---------- update ---------- */
+    function update() {
+      applyBase();
+      orgCounts.forEach(function (n, i) { el('oc' + i).textContent = fmt(n); });
+      var mass = 0;
+      base.forEach(function (r) { mass += r[R.mass]; });
+      el('sn').textContent = fmt(base.length);
+      el('sm').textContent = fmt(Math.round(mass / 1000));
+      el('ss').textContent = sites.length;
+      var on = orgCount();
+      el('osum').textContent = on === 0 ? 'No origin selected. Tap All, or choose one or more origins above.' :
+        (on === NORG ? 'All ' + NORG + ' origins' : on + ' of ' + NORG + ' origins') + ' · ' + fmt(base.length) + (base.length === 1 ? ' meteorite' : ' meteorites') +
+        ' · ' + fmt(sites.length) + (sites.length === 1 ? ' icefield' : ' icefields');
+      var chip = el('site-chip'), top = el('site-top');
+      if (state.site) {
+        var nm = escapeHtml((D.sites[state.site] || {n: state.site}).n), cd = escapeHtml(state.site);
+        chip.hidden = false;
+        chip.innerHTML = '<button type="button" class="site-clear" aria-label="Icefield: ' + cd + ' (' + nm + ') ✕ Clear the icefield filter and show all icefields">Icefield: ' + cd + ' (' + nm + ') ✕</button>';
+        top.hidden = false;
+        top.innerHTML = '<button type="button" class="site-clear" aria-label="Icefield: ' + cd + ' (' + nm + ') ✕ Clear the icefield filter and show all icefields">Icefield: ' + cd + ' (' + nm + ') ✕</button> ' +
+          '<a href="#list">Jump to its ' + fmt(base.filter(function (r) { return r[R.site] === state.site; }).length) + ' meteorites</a>';
+      } else {
+        chip.hidden = true; chip.textContent = '';
+        top.hidden = true; top.textContent = '';
+      }
+      renderSites();
+      refreshList();
+      writeHash();
+      FBI.ready = true;
+      FBI.listeners.forEach(function (fn) { fn(); });
+    }
+    FBI.update = update;
+
+    function selectSite(k, scroll) {
+      state.site = state.site === k ? null : k;
+      state.page = 0;
+      update();
+      if (scroll && state.site) {
+        var h = el('list-h'), calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        el('list').scrollIntoView({block: 'start', behavior: calm ? 'auto' : 'smooth'});
+        h.setAttribute('tabindex', '-1');
+        h.focus({preventScroll: true});
+      }
+    }
+    FBI.selectSite = selectSite;
+    // Choose a site (never toggles off). Used by the map, the finder panel and keyboard activation.
+    FBI.pickSite = function (k, how) {
+      state.site = k; state.page = 0;
+      if (FBI.finderOpenSite) FBI.finderOpenSite(k);
+      update();
+      if (FBI.finderReveal) FBI.finderReveal(how);
+    };
+    FBI.writeHash = writeHash;
+    FBI.orgOn = function (o) { return !!state.orgs[o]; };
+    FBI.resetFilters = function (keepSearch) { resetFilters(keepSearch); };
+    /* Find positions (Tollenaar et al. 2022): loaded once, on demand, by the map and by the meteorite card. */
+    var findsP = null, rowIdx = null;
+    FBI.loadFinds = function () {
+      if (!findsP) {
+        findsP = fetchJSON('mapdata/finds.json').then(function (f) {
+          var byRow = {};
+          for (var i = 0; i < f.i.length; i++) byRow[f.i[i]] = i;
+          f.byRow = byRow;
+          return f;
+        });
+      }
+      return findsP;
+    };
+    FBI.rowIndex = function (row) {
+      if (!rowIdx) { rowIdx = new Map(); D.rows.forEach(function (r, i) { rowIdx.set(r, i); }); }
+      return rowIdx.get(row);
+    };
+    FBI.clearSite = function () { state.site = null; state.page = 0; update(); };
+
+    /* ---------- URL state (hash, so it can be shared) ---------- */
+    function writeHash() {
+      var p = [];
+      if (orgCount() !== NORG) p.push('o=' + range(NORG).filter(function (i) { return state.orgs[i]; }).map(function (i) { return ORG[i].id; }).join('.'));
+      if (+y0.value !== Y0 || +y1.value !== Y1) p.push('y=' + y0.value + '-' + y1.value);
+      if (state.site) p.push('s=' + state.site);
+      if (FBI.hashWrite) FBI.hashWrite(p);
+      var h = p.length ? '#' + p.join('&') : '';
+      if (location.hash !== h && (h || /^#[oysrfm]=/.test(location.hash)) && history.replaceState) {
+        history.replaceState(null, '', location.pathname + location.search + h);
+      }
+    }
+    function readHash() {
+      var raw = location.hash.replace(/^#/, '');
+      if (!/^[oysrfm]=/.test(raw)) return false;
+      raw.split('&').forEach(function (kv) {
+        var i = kv.indexOf('='), k = kv.slice(0, i), v = kv.slice(i + 1);
+        if (k === 'o') {
+          var ids = v.split('.');
+          state.orgs = {};
+          range(NORG).forEach(function (j) { if (ids.indexOf(ORG[j].id) !== -1) state.orgs[j] = true; });
+        } else if (k === 'y' && /^\d{4}-\d{4}$/.test(v)) { y0.value = v.slice(0, 4); y1.value = v.slice(5); }
+        else if (k === 's' && D.sites[v]) state.site = v;
+        else if (FBI.hashRead) FBI.hashRead(k, v);
+      });
+      return true;
+    }
+
+    /* ---------- reset ---------- */
+    function resetFilters(keepSearch) {
+      state.orgs = allOrgs(); state.site = null; state.page = 0; state.open = {}; state.shown = {};
+      if (FBI.finderReset) FBI.finderReset();
+      y0.value = Y0; y1.value = Y1;
+      state.q = ''; el('lq').value = '';
+      if (!keepSearch) { state.gq = ''; el('gq').value = ''; }
+      syncControls();
+      update();
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('button') : null;
+      if (!b) return;
+      if (b.classList.contains('reset')) {
+        resetFilters(b.getAttribute('data-keep') === '1');
+        el('origin-bar').scrollIntoView({block: 'start'});
+      } else if (b.classList.contains('site-clear')) {
+        selectSite(state.site);
+      } else if (b.classList.contains('clearq')) {
+        state.gq = ''; el('gq').value = ''; renderSites(); el('gq').focus();
+      }
+    });
+
+    /* ---------- events ---------- */
+    [y0, y1].forEach(function (e) { e.addEventListener('change', function () { state.page = 0; update(); }); });
+    el('lq').addEventListener('input', debounce(function () { state.q = el('lq').value; state.page = 0; refreshList(); }, 150));
+    el('lsize').addEventListener('change', function () { state.size = +el('lsize').value; state.page = 0; renderList(); });
+    el('lprev').addEventListener('click', function () { state.page--; renderList(); el('list-count').scrollIntoView({block: 'nearest'}); });
+    el('lnext').addEventListener('click', function () { state.page++; renderList(); el('list-count').scrollIntoView({block: 'nearest'}); });
+    el('ltable').querySelector('thead').addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('button[data-k]');
+      if (!b) return;
+      var k = b.getAttribute('data-k');
+      if (state.sort === k) state.dir = -state.dir;
+      else { state.sort = k; state.dir = (k === 'year' || k === 'mass') ? -1 : 1; }
+      state.page = 0;
+      refreshList();
+    });
+    el('dl').addEventListener('click', function () {
+      var MN = ['none', 'exact', 'ambiguous'];
+      var csv = 'name,icefield_code,class_group,classification,origin,year,original_mass_g,newsletter_issue,original_url,page_match,pages\n' +
+        sorted.map(function (r) {
+          var m = r[R.nl] && D.nl[r[R.nl]];
+          var mt = r[R.match] || 0, pgs = mt === 1 ? [r[R.page]] : (D.pg[r[R.name].replace(/ /g, '')] || []);
+          var url = m && m[2] ? m[2] + (m[1] === 'pdf' && mt === 1 ? '#page=' + r[R.page] : '') : '';
+          var issue = r[R.nl] ? Math.floor(r[R.nl] / 10) + ',' + (r[R.nl] % 10) : '';
+          return [r[R.name], r[R.site], D.cls[r[R.cls]], D.sub[r[R.sub]], ORG[r[R.org]].label, r[R.year], r[R.mass], issue, url, MN[mt], pgs.join(';')].map(csvCell).join(',');
+        }).join('\n');
+      downloadCSV('antmet_filtered.csv', csv);
+    });
+    window.addEventListener('hashchange', function () {
+      state.orgs = allOrgs(); state.site = null; y0.value = Y0; y1.value = Y1; state.page = 0;
+      if (FBI.finderReset) FBI.finderReset();
+      readHash();
+      syncControls();
+      update();
+    });
+
+    readHash();
+    syncControls();
+    update();
+    setupMap();
+  }
+
+  /* ---------- optional map, loaded on demand ---------- */
+  function setupMap() {
+    var btn = el('show-map'), status = el('mapstatus');
+    var loading = null;
+    var narrow = window.matchMedia && window.matchMedia('(max-width: 900px)').matches;
+    var saveData = navigator.connection && navigator.connection.saveData;
+
+    function loadScript(src) {
+      return new Promise(function (resolve, reject) {
+        var s = document.createElement('script');
+        s.src = assetUrl(src);
+        s.onload = resolve;
+        s.onerror = function () { reject(new Error('could not load ' + src)); };
+        document.head.appendChild(s);
+      });
+    }
+    FBI.loadMap = function () {
+      if (loading) return loading;
+      btn.hidden = true;
+      status.textContent = 'Loading the map…';
+      var slow = setTimeout(function () { status.textContent = 'The map is still loading. The lists below work without it.'; }, 10000);
+      loading = loadScript('js/map.js')
+        .then(function () { clearTimeout(slow); status.textContent = ''; })
+        .catch(function (e) {
+          clearTimeout(slow);
+          console.error(e);
+          loading = null;
+          status.textContent = 'The map could not be loaded in this browser or network. The icefield list and the meteorite list below have the same information.';
+          btn.textContent = 'Try the map again';
+          btn.hidden = false;
+        });
+      return loading;
+    };
+    btn.addEventListener('click', FBI.loadMap);
+    if (narrow || saveData) {
+      status.textContent = 'To keep this page light, the map is optional on small screens. The icefield list below shows where the meteorites were found.';
+      btn.textContent = 'Show map';
+      btn.hidden = false;
+    } else {
+      FBI.loadMap();
+    }
+  }
+})();

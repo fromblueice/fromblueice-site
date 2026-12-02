@@ -50,10 +50,7 @@
     article.classList.add('is-loading');
     article.classList.remove('is-error');
     if (status) status.textContent = 'Loading issue text…';
-    var p = fetch(src).then(function (r) {
-      if (!r.ok) throw new Error(src + ' HTTP ' + r.status);
-      return r.text();
-    }).then(function (html) {
+    var p = fetchText(src).then(function (html) {
       body.innerHTML = html;
       article.classList.remove('is-loading');
       if (status) status.textContent = '';

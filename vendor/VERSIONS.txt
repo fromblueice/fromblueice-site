@@ -15,6 +15,10 @@ world-atlas@2.0.2
   file: vendor/countries-50m.json
   source: https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json
 
+antarctica-50m.json
+  file: vendor/antarctica-50m.json
+  derived: Antarctica only, cut out of countries-50m.json by make_atlas.py (same data, same license)
+
 ISC license texts (verbatim from the tagged releases):
   vendor/LICENSE-d3.txt
   vendor/LICENSE-topojson-client.txt

@@ -11,9 +11,19 @@ MONTHS = "January February March April May June July August September October No
 FOOTER_TEXT = (
     "Independent volunteer project, not affiliated with or endorsed by NASA, NSF, "
     "the Smithsonian Institution or ANSMET. Data: NASA JSC Antarctic Meteorite "
-    "Collection; Antarctic Meteorite Newsletter (NASA JSC). Coordinates are "
+    "Collection; Antarctic Meteorite Newsletter (NASA JSC). Map positions are "
     "approximate. Sample requests go through NASA JSC only. Base map: Made with "
     "Natural Earth. Published as From Blue Ice. "
+)
+
+CREDITS_HTML = (
+    'Map credits: find positions by Tollenaar et al. 2022 (<a href="https://doi.org/10.1126/sciadv.abj8138" rel="noopener">paper</a>; '
+    '<a href="https://doi.org/10.5281/zenodo.5749753" rel="noopener">data, doi:10.5281/zenodo.5749753</a>, CC BY 4.0), '
+    'derived from the <a href="https://www.lpi.usra.edu/meteor/" rel="noopener">Meteoritical Bulletin Database</a>; '
+    'icefield positions from <a href="https://www.lpi.usra.edu/lpi/contribution_docs/TR/TR_9307.pdf" rel="noopener">AMLAMP</a> '
+    '(Schutt et al. 1993) and the <a href="https://data.aad.gov.au/aadc/gaz/scar" rel="noopener">SCAR Composite Gazetteer</a> '
+    '(CC BY 4.0), which also supplies the place names; background image: '
+    '<a href="https://lima.usgs.gov/" rel="noopener">USGS LIMA</a>. '
 )
 
 OCR_NOTE_PDF = (
@@ -82,6 +92,7 @@ def footer_html(root_href, include_dates=False, meta=None):
         f'<p class="legal-footer">{FOOTER_TEXT}'
         f'<a href="{about}">About &amp; sources</a></p>'
     )
+    parts.append(f'<p class="legal-footer credits-footer">{CREDITS_HTML}<a href="{about}#map-credits">Full credits</a></p>')
     return '<footer class="site-footer">' + "".join(parts) + "</footer>"
 
 
@@ -93,3 +104,20 @@ def fill_placeholders(text, meta=None):
         .replace("__DATA_UPDATED_RAW__", meta["data_updated"])
         .replace("__SITE_UPDATED_RAW__", meta["site_updated"])
     )
+
+
+# ---- sitemap -------------------------------------------------------------------
+SITE_URL = "https://fromblueice.com"
+STATIC_URLS = ["/", "/about.html", "/changelog.html", "/amn/site/index.html"]
+PAGES_LIST = ROOT / "meteorite-pages.txt"  # prebuilt meteorite page slugs, one per line (written by build_meteorites.py)
+
+
+def write_sitemap():
+    """Write sitemap.xml: static pages plus prebuilt meteorite pages (never the dynamic /meteorite/?id= page)."""
+    urls = [SITE_URL + u for u in STATIC_URLS]
+    if PAGES_LIST.exists():
+        urls += [f"{SITE_URL}/meteorite/{s}" for s in PAGES_LIST.read_text().split()]
+    body = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    body += "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls)
+    body += "</urlset>\n"
+    (ROOT / "sitemap.xml").write_text(body, encoding="utf-8")

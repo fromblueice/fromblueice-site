@@ -8,6 +8,8 @@ Disallow: /data.json
 Disallow: /antmet_clean.csv
 Disallow: /amn/site/data/
 Disallow: /amn/site/issues-data/
+Disallow: /meteorite-data/
+Disallow: /meteorite/?id=
 Crawl-delay: 10
 
 # Raw source dumps are not part of the public site.
