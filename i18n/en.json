@@ -135,7 +135,7 @@
   "home.name_or_class": "Name or classification",
   "home.name_or_class_ph": "e.g. ALH 84001 or eucrite",
   "home.next": "Next",
-  "home.noscript": "The map and the list need JavaScript. Pages for notable meteorites, the newsletter archive and the full CSV work without it.",
+  "home.noscript": "The map and the list need JavaScript. The newsletter archive and the full CSV work without it.",
   "home.o_all": "All",
   "home.o_none": "None",
   "home.o_oc": "Ordinary chondrites (H, L, LL)",
