@@ -90,7 +90,7 @@ def footer_html(root_href, include_dates=False, meta=None):
         parts.append(dates_html(meta))
     parts.append(
         f'<p class="legal-footer">{FOOTER_TEXT}'
-        f'<a href="{about}">About &amp; sources</a></p>'
+        f'<a href="{about}">About &amp; sources</a> · <a href="https://www.instagram.com/from.blue.ice/" target="_blank" rel="noopener">Instagram</a></p>'
     )
     parts.append(f'<p class="legal-footer credits-footer">{CREDITS_HTML}<a href="{about}#map-credits">Full credits</a></p>')
     return '<footer class="site-footer">' + "".join(parts) + "</footer>"

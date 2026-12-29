@@ -78,7 +78,7 @@ def page_html(title, body, depth=1, description='', scripts=(), dates=False):
         f'<link rel="stylesheet" href="{root}css/style.css">'
         f'{script_tags}'
         f'</head><body class="amn">'
-        f'<nav><a href="{up}index.html">All issues</a><a href="{up}search.html">Search</a><a href="{root}about.html">About</a></nav>'
+        f'<nav><a href="{up}index.html">All issues</a><a href="{up}search.html">Search</a><a href="{root}about.html">About</a><a href="https://www.instagram.com/from.blue.ice/" target="_blank" rel="noopener">Instagram</a></nav>'
         f'{body}{footer}</body></html>'
     )
 def pdflink(url,p): return f'<a href="{E(url)}#page={p}" target="_blank">PDF p.{p}</a>' if url else ''

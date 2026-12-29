@@ -265,6 +265,7 @@ def write_index(items: list[dict]) -> None:
   <a href="#search">Search</a>
   <a href="../../about.html">About</a>
   <a href="../../index.html">Collection map</a>
+  <a href="https://www.instagram.com/from.blue.ice/" target="_blank" rel="noopener">Instagram</a>
 </nav>
 <h1>Antarctic Meteorite Newsletter (AMN) archive</h1>
 <p>Volunteer digitization of NASA JSC's <a href="https://curator.jsc.nasa.gov/antmet/amn/amn.cfm">AMN</a>, 108 issues, 1978–2026. Text is machine-extracted; always check against the linked PDF page. <span class="ocr">OCR</span> marks text produced by tesseract here (older scans also carry NASA's own OCR layer, which is not marked). Each issue is a section on this page (for example <a href="#46-1">#46-1</a>); older issue URLs redirect here.</p>

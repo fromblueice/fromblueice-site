@@ -322,7 +322,7 @@ def render_body(d: dict, sid: str, name: str, row: list, det: dict, nl_meta: dic
 
 
 NAV = ('<p class="kicker"><a href="../index.html">Collection map</a> · '
-       '<a href="../amn/site/index.html">AMN archive</a> · <a href="../about.html">About</a></p>')
+       '<a href="../amn/site/index.html">AMN archive</a> · <a href="../about.html">About</a> · <a href="https://www.instagram.com/from.blue.ice/" target="_blank" rel="noopener">Instagram</a></p>')
 
 
 def build_pages(d, recs, details, notable, nl_meta):
