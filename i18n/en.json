@@ -320,5 +320,9 @@
   "sites.only_this": "List only this site below",
   "sites.show_more": "Show 50 more",
   "sites.showing_heaviest": "Showing the {shown} heaviest of {total}.",
-  "sites.shown": "{n} shown"
+  "sites.shown": "{n} shown",
+  "seo.met_title": "{name} — {cls} — From Blue Ice",
+  "seo.met_desc": "{name}: {cls}; {origin}. Found at {site} ({code}), Antarctica{collected}. Original mass {mass}. Catalog data with links to the original newsletter issue.",
+  "seo.collected": ", collected {year}",
+  "seo.not_found_title": "Meteorite not found — From Blue Ice"
 }

@@ -59,3 +59,9 @@ There is no public email address on the site. Do not add one.
 - The EN / FR switch is inserted into the page header by `js/i18n.js`.
 - All meteorites use one template, `meteorite/index.html` (`js/meteorite.js`). `_redirects` serves `/meteorite/<ID>` with that template (200 rewrite), so old addresses keep working. `PREBUILT_PAGES = True` in `build_meteorites.py` restores the old static copies.
 - `make_publish.py` warns when the file count reaches 80% of the Cloudflare Pages limit (20,000 files per deployment on the Free plan) and fails above it.
+
+## Server-rendered meteorite pages
+
+- `functions/meteorite/[[id]].js` answers `/meteorite/<ID>`, `/meteorite/<ID>.html` and `/meteorite/?id=<ID>` with `meteorite/index.html`, filling in the meteorite (heading, photos with credit, catalog data), `<title>`, description, canonical, hreflang (en, fr at `?lang=fr`, x-default), Open Graph, Twitter card and JSON-LD. Unknown IDs get 404. `?lang=fr` renders `<html lang="fr">` with `i18n/fr.json`. Deploy from a folder that contains `functions/` (this folder plus `_middleware.js`).
+- `sitemap.xml` lists the static pages and every meteorite in `data.json`, with hreflang alternates.
+- Cloudflare Web Analytics is installed automatically for the zone fromblueice.com (cookieless). `_headers` allows `static.cloudflareinsights.com` in `script-src` and `cloudflareinsights.com` in `connect-src`.

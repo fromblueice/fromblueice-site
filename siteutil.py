@@ -117,16 +117,39 @@ def fill_placeholders(text, meta=None):
 
 # ---- sitemap -------------------------------------------------------------------
 SITE_URL = "https://fromblueice.com"
-STATIC_URLS = ["/", "/about.html", "/changelog.html", "/amn/site/index.html"]
+STATIC_URLS = ["/", "/about", "/changelog", "/amn/site/"]  # final addresses (the .html forms answer with a 308)
 PAGES_LIST = ROOT / "meteorite-pages.txt"  # prebuilt meteorite page slugs, one per line (written by build_meteorites.py)
 
 
+def _hreflang(u: str) -> str:
+    """Language alternates: English at the plain address, French at ?lang=fr (honoured by js/i18n.js)."""
+    sep = "&" if "?" in u else "?"
+    fr = f"{u}{sep}lang=fr"
+    return (f'<xhtml:link rel="alternate" hreflang="en" href="{u}"/>'
+            f'<xhtml:link rel="alternate" hreflang="fr" href="{fr}"/>'
+            f'<xhtml:link rel="alternate" hreflang="x-default" href="{u}"/>')
+
+
 def write_sitemap():
-    """Write sitemap.xml: static pages plus prebuilt meteorite pages (never the dynamic /meteorite/?id= page)."""
+    """Write sitemap.xml: static pages plus every meteorite in data.json.
+
+    Every meteorite has a page at /meteorite/<ID>, rendered on the fly by functions/meteorite/[[id]].js
+    from the one template, so all of them (about 23,900) are listed, each with hreflang alternates.
+    Google's limits are 50,000 URLs and 50 MB per sitemap; this stays well below both.
+    """
+    from xml.sax.saxutils import escape
     urls = [SITE_URL + u for u in STATIC_URLS]
-    if PAGES_LIST.exists():
-        urls += [f"{SITE_URL}/meteorite/{s}" for s in PAGES_LIST.read_text().split()]
-    body = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    body += "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls)
+    data_file = ROOT / "data.json"
+    if data_file.exists():
+        rows = json.loads(data_file.read_text(encoding="utf-8"))["rows"]
+        ids = sorted({r[0].replace(" ", "").upper() for r in rows})
+    elif PAGES_LIST.exists():
+        ids = PAGES_LIST.read_text().split()
+    else:
+        ids = []
+    urls += [f"{SITE_URL}/meteorite/{s}" for s in ids]
+    body = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n')
+    body += "".join(f"  <url><loc>{escape(u)}</loc>{_hreflang(escape(u))}</url>\n" for u in urls)
     body += "</urlset>\n"
     (ROOT / "sitemap.xml").write_text(body, encoding="utf-8")

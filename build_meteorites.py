@@ -241,7 +241,7 @@ def orig_link(nl_meta: dict, key: int, page: int, prefix: str = "") -> tuple[str
 # ---------------------------------------------------------------- prebuilt page
 # PREBUILT_PAGES = True restores the old static copy per notable meteorite (about 1,300 files).
 PREBUILT_PAGES = False
-PAGE_CSS = '<script src="../js/i18n.js"></script>\\n<link rel="stylesheet" href="../css/style.css">'
+PAGE_CSS = '<script src="../js/i18n.js"></script>\n<link rel="stylesheet" href="../css/style.css">'
 
 
 def page_head(title: str, desc: str, canonical: str, noindex: bool) -> str:

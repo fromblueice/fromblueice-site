@@ -1,6 +1,6 @@
 /* Interface language (EN/FR). One set of pages for every language: the English text stays in the HTML
    (fallback, search engines, no JavaScript); this script swaps interface strings for the chosen language
-   from /i18n/<lang>.json. Choice: saved in localStorage, else the browser language if it starts with "fr".
+   from /i18n/<lang>.json. Choice: ?lang= in the address, else saved in localStorage, else the browser language if it starts with "fr".
    Markup:
      data-i18n="key"                 text of an element that holds only text
      data-i18n-html="key"            content of an element that holds links or inline markup (dictionary value is HTML)
@@ -20,7 +20,20 @@
   function stored() {
     try { var v = localStorage.getItem(KEY); return LANGS.indexOf(v) !== -1 ? v : null; } catch (e) { return null; }
   }
+  /* ?lang=fr or ?lang=en in the address wins (hreflang alternates use ?lang=fr) and is saved as the choice. */
+  function urlLang() {
+    try {
+      var m = /[?&]lang=([a-z-]+)/i.exec(location.search);
+      var v = m ? m[1].toLowerCase().slice(0, 2) : null;
+      return LANGS.indexOf(v) !== -1 ? v : null;
+    } catch (e) { return null; }
+  }
   function detect() {
+    var u = urlLang();
+    if (u) {
+      try { localStorage.setItem(KEY, u); } catch (e) { /* private mode */ }
+      return u;
+    }
     var s = stored();
     if (s) return s;
     var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
@@ -97,6 +110,15 @@
   function setLang(l) {
     if (LANGS.indexOf(l) === -1 || l === lang) return;
     try { localStorage.setItem(KEY, l); } catch (e) { /* private mode: applies for this page only */ }
+    /* Keep ?lang= in step with the switch, otherwise the address would override the click. */
+    try {
+      var url = new URL(location.href);
+      if (url.searchParams.has('lang')) {
+        url.searchParams.set('lang', l);
+        location.replace(url.toString());
+        return;
+      }
+    } catch (e) { /* fall through to reload */ }
     location.reload();
   }
 
