@@ -1,0 +1,6 @@
+# Cloudflare Pages redirects.
+# Every meteorite is rendered by the one dynamic template meteorite/index.html.
+# The 200 rewrite keeps the old pretty addresses /meteorite/<ID> (and /meteorite/<ID>.html, which Pages
+# first sends to /meteorite/<ID> with a 308) working; js/meteorite.js reads the ID from the path.
+# The destination must be /meteorite/ (not /meteorite/index.html, which Pages answers with a 308).
+/meteorite/:id  /meteorite/  200

@@ -28,34 +28,35 @@
 <meta name="twitter:image" content="https://fromblueice.com/og-image.jpg">
 <meta name="twitter:image:alt" content="A jagged dark meteorite with glowing orange cracks on blue ice under a starry sky. From Blue Ice — Antarctic meteorite archive / Архив антарктических метеоритов.">
 
+<script src="js/i18n.js"></script>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="about">
 <header>
-  <p class="kicker"><a href="index.html">Collection map</a> · <a href="amn/site/index.html">AMN archive</a> · <a href="changelog.html">Changelog</a></p>
-  <h1>About fromblueice</h1>
+  <p class="kicker"><a href="index.html" data-i18n="nav.collection_map">Collection map</a> · <a href="amn/site/index.html" data-i18n="nav.amn_archive">AMN archive</a> · <a href="changelog.html" data-i18n="nav.changelog">Changelog</a> · <a href="https://www.instagram.com/from.blue.ice/" target="_blank" rel="noopener">Instagram</a></p>
+  <h1 data-i18n="about.h1">About fromblueice</h1>
 </header>
 <main class="about-main">
   <p class="lead">fromblueice is an independent, non-commercial project. It is not affiliated with or endorsed by NASA, NSF, the Smithsonian or ANSMET.</p>
 
   <p>This is a volunteer project. NASA, NSF, the Smithsonian Institution and ANSMET have not reviewed or endorsed this site.</p>
 
-  <h2>Sources</h2>
+  <h2 data-i18n="about.h_sources">Sources</h2>
 
   <div class="source">
-    <h3>Antarctic Meteorite Collection</h3>
+    <h3 data-i18n="about.h_collection">Antarctic Meteorite Collection</h3>
     <p>NASA Johnson Space Center, Astromaterials Acquisition &amp; Curation Office. Public Antarctic Meteorite API: <a href="https://curator.jsc.nasa.gov/antmet/">https://curator.jsc.nasa.gov/antmet/</a></p>
     <p class="meta">Retrieved: 30 November 2026 · Coverage: 23,894 specimens, as returned by that API at the time of retrieval. Class groups, classifications, years, masses and site codes are taken from the API fields.</p>
   </div>
 
   <div class="source">
-    <h3>Antarctic Meteorite Newsletter (AMN)</h3>
+    <h3 data-i18n="about.h_amn">Antarctic Meteorite Newsletter (AMN)</h3>
     <p>NASA Johnson Space Center, with contributions from the Smithsonian Institution and ANSMET, 1978–2026. Original index: <a href="https://curator.jsc.nasa.gov/antmet/amn/amn.cfm">https://curator.jsc.nasa.gov/antmet/amn/amn.cfm</a></p>
     <p class="meta">Retrieved: 30 November 2026 · Coverage: 108 issues, 1978–2026 (volumes 1–49). 99 issues were read from PDF files and 9 from HTML pages (no PDF was available). Each issue is a section on the <a href="amn/site/index.html">archive page</a> (for example <a href="amn/site/index.html#46-1">#46-1</a>) and links to its original PDF, or to the original web pages where there is no PDF. Older issue URLs redirect to that section. Always verify extracted text against that original.</p>
   </div>
 
   <div class="source" id="map-credits">
-    <h3>Regional map (credits and licences)</h3>
+    <h3 data-i18n="about.h_map">Regional map (credits and licences)</h3>
     <p><strong>Background image.</strong> The shaded-relief and satellite background of the Transantarctic Mountains map comes from the Landsat Image Mosaic of Antarctica (LIMA), 1&nbsp;km layer, produced by the U.S. Geological Survey with NASA, the British Antarctic Survey and the National Science Foundation. LIMA is a U.S. Government work in the public domain; the USGS asks that it be credited. Credit: <em>USGS, NASA, British Antarctic Survey, National Science Foundation &mdash; Landsat Image Mosaic of Antarctica (LIMA)</em>, <a href="https://doi.org/10.5066/P9TEIU3H">doi:10.5066/P9TEIU3H</a>; service: <a href="https://lima.usgs.gov/">lima.usgs.gov</a>. We downloaded the image once, cropped it to the region, reduced it to a small WebP file (about 220&nbsp;KB, one pixel &asymp; 1&nbsp;km) with a contrast stretch, and host it on this site; no map tiles are loaded from other servers. The small Antarctica inset is made from the same mosaic.</p>
     <p><strong>Projection and scale.</strong> Both images use the Antarctic Polar Stereographic projection (EPSG:3031, WGS&nbsp;84, true scale at 71&deg;S). The scale bar is approximate.</p>
     <p><strong>Icefield positions.</strong> Each icefield is drawn at the position given by the reference literature, not at a position we worked out ourselves. These are positions of the <em>named feature</em> (a range, glacier or nunatak), not of the ice surface where the meteorites lie, so they can be several kilometres off the icefield itself. The tooltip of each icefield names its source. The large circles are icefields; they are not find spots.</p>
@@ -72,7 +73,7 @@
 
   <p class="meta">Data last updated: 30 November 2026 · Site updated: 4 December 2026</p>
 
-  <h2>Origin groups and meteorite pages</h2>
+  <h2 data-i18n="about.h_origins">Origin groups and meteorite pages</h2>
   <p>The map and the list colour each specimen by a broad origin group, taken from the NASA classification fields (<code>CLASS1NAME</code> and <code>CLASSIFICATION</code>). Groups say which kind of body a class is generally attributed to; they are a convenience for browsing, not a statement about any single specimen. The Martian (SNC), lunar and HED (howardite, eucrite, diogenite; commonly attributed to asteroid 4 Vesta) groups follow the classification names. Terrestrial rocks, fusion crust, metal fragments and unclassified items are kept in their own group and are not counted as meteorites of known origin. Colours come from colour-blind-safe palettes, and every group is also named in the legend, tooltips, the list and the downloaded CSV.</p>
   <ul>
     <li><span class="sw o-mars" aria-hidden="true"></span><strong>Mars (SNC meteorites)</strong>: Shergottites, nakhlites, chassignites and related Martian meteorites.</li>
@@ -91,7 +92,7 @@
   </ul>
   <p>Each row of the list links to the original newsletter issue named in the NASA catalog (for PDF issues, to the page where the specimen appears when we extracted it) and to the same issue on this site. About 1,300 notable specimens (Mars, Moon, Vesta/HED, irons, stony-irons, other achondrites, enstatite and other rare chondrites, rarer carbonaceous types, anomalous or impact-melt ordinary chondrites, and the heaviest ordinary chondrites) have their own page; every other specimen has a page built in your browser from the same data. Those pages show catalog fields and, as extracted from the newsletter tables, the classification and mass printed in each issue, with page numbers and links to the originals. They do not reproduce newsletter descriptions.</p>
 
-  <h2 id="page-match">How page links are found</h2>
+  <h2 id="page-match" data-i18n="about.h_page_match">How page links are found</h2>
   <p>For PDF issues we search the text of each newsletter page for the specimen&rsquo;s sample number and label the result:</p>
   <ul>
     <li><strong>Exact</strong> (<code>page_match = exact</code>): the number appears on one page of the issue; the link opens that page.</li>
@@ -100,33 +101,33 @@
   </ul>
   <p>The CSV download has the columns <code>page_match</code> and <code>pages</code> for the same information.</p>
 
-  <h2>Sample requests</h2>
+  <h2 data-i18n="about.h_samples">Sample requests</h2>
   <p>Sample requests must be made through NASA JSC, not through this site: <a href="https://curator.jsc.nasa.gov/antmet/requests.cfm?section=general">https://curator.jsc.nasa.gov/antmet/requests.cfm?section=general</a>.</p>
   <p>Antarctic meteorites in the U.S. collection are not for sale and are not distributed to private individuals; research samples are available only through NASA JSC’s request process.</p>
 
-  <h2>Methodology</h2>
+  <h2 data-i18n="about.h_method">Methodology</h2>
   <p>The catalog was downloaded from the public Antarctic Meteorite API, once by collection site and once by collection year, then de-duplicated by sample ID. The map plots 23,894 specimens. Circle size shows the number of specimens at each icefield; filters use the API class group (<code>CLASS1NAME</code>: for example Ordinary Chondrites, Carbonaceous Chondrites, Achondrites) and the collection year. Finer names (<code>CLASSIFICATION</code>) appear in tooltips and in the CSV download.</p>
   <p>&ldquo;Find a meteorite by name&rdquo; searches all 23,894 names in the data, ignoring case, spaces and hyphens; the old four-letter prefixes (for example ALHA81005) are read as the current three-letter ones (ALH 81005). &ldquo;Find an icefield&rdquo; searches only the icefields in the current selection.</p>
   <p>Positions on the map are approximate. The large circles are one point per icefield (53 icefield codes in the current catalog), not individual find locations. The small find points are individual positions from published data, and also approximate; see the credits above for sources and how they were checked.</p>
   <p>Newsletter text was extracted from each issue and split into sections with issue-specific handling for about seven layouts. Some older scans were read with OCR. Parsed sample tables were compared with the NASA JSC API: about 95% of the API catalog is represented in the extracted tables; about 99% of the extracted sample numbers appear in the API; mass agrees in about 94% of those comparisons. Some issues include third-party material; that text is not reproduced here and is linked to the original issue instead.</p>
   <p class="ocr-note">Text was extracted by OCR and may contain errors; the original PDF is authoritative.</p>
 
-  <h2>How to cite</h2>
+  <h2 data-i18n="about.h_cite">How to cite</h2>
   <p class="cite">From Blue Ice (2026). fromblueice. <a href="https://fromblueice.com/">fromblueice.com</a>.</p>
   <p>For research, please also cite the primary sources: the NASA JSC Antarctic Meteorite Collection, the Antarctic Meteorite Newsletter issue you used, and, where you rely on fall or find information, the Meteoritical Bulletin.</p>
 
-  <h2>Our content</h2>
+  <h2 data-i18n="about.h_content">Our content</h2>
   <p>Original work on this site by From Blue Ice — the code, the compiled datasets <code>samples.json</code> and <code>sample_rows.csv</code>, the map and other visualizations, and the About and methodology texts — is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Source data from the NASA JSC Antarctic Meteorite Collection and the Antarctic Meteorite Newsletter are U.S. government works and are not covered by that license. Third-party material is not reproduced here and remains with its rightsholders. Library licenses are listed above.</p>
 
-  <h2>Corrections</h2>
+  <h2 data-i18n="about.h_corrections">Corrections</h2>
   <p>Changes to the site are listed in the <a href="changelog.html">changelog</a>.</p>
 
-  <h2>About the author</h2>
+  <h2 data-i18n="about.h_author">About the author</h2>
   <p>This site is published under the name From Blue Ice.</p>
 
-  <h2>Privacy</h2>
+  <h2 data-i18n="about.h_privacy">Privacy</h2>
   <p>This site has no analytics, no cookies and no forms. Search on the archive pages runs in your browser and does not send queries to a server.</p>
 </main>
-<footer class="site-footer"><p class="legal-footer">Independent volunteer project, not affiliated with or endorsed by NASA, NSF, the Smithsonian Institution or ANSMET. Data: NASA JSC Antarctic Meteorite Collection; Antarctic Meteorite Newsletter (NASA JSC). Map positions are approximate. Sample requests go through NASA JSC only. Base map: Made with Natural Earth. Published as From Blue Ice. <a href="about.html">About &amp; sources</a></p><p class="legal-footer credits-footer">Map credits: find positions by Tollenaar et al. 2022 (<a href="https://doi.org/10.1126/sciadv.abj8138" rel="noopener">paper</a>; <a href="https://doi.org/10.5281/zenodo.5749753" rel="noopener">data, doi:10.5281/zenodo.5749753</a>, CC BY 4.0), derived from the <a href="https://www.lpi.usra.edu/meteor/" rel="noopener">Meteoritical Bulletin Database</a>; icefield positions from <a href="https://www.lpi.usra.edu/lpi/contribution_docs/TR/TR_9307.pdf" rel="noopener">AMLAMP</a> (Schutt et al. 1993) and the <a href="https://data.aad.gov.au/aadc/gaz/scar" rel="noopener">SCAR Composite Gazetteer</a> (CC BY 4.0), which also supplies the place names; background image: <a href="https://lima.usgs.gov/" rel="noopener">USGS LIMA</a>. <a href="about.html#map-credits">Full credits</a></p></footer>
+<footer class="site-footer"><p class="legal-footer"><span data-i18n="footer.legal">Independent volunteer project, not affiliated with or endorsed by NASA, NSF, the Smithsonian Institution or ANSMET. Data: NASA JSC Antarctic Meteorite Collection; Antarctic Meteorite Newsletter (NASA JSC). Map positions are approximate. Sample requests go through NASA JSC only. Base map: Made with Natural Earth. Published as From Blue Ice.</span> <a href="about.html" data-i18n="footer.about">About &amp; sources</a> &middot; <a href="https://www.instagram.com/from.blue.ice/" target="_blank" rel="noopener">Instagram</a></p><p class="legal-footer credits-footer"><span data-i18n-html="footer.credits">Map credits: find positions by Tollenaar et al. 2022 (<a href="https://doi.org/10.1126/sciadv.abj8138" rel="noopener">paper</a>; <a href="https://doi.org/10.5281/zenodo.5749753" rel="noopener">data, doi:10.5281/zenodo.5749753</a>, CC BY 4.0), derived from the <a href="https://www.lpi.usra.edu/meteor/" rel="noopener">Meteoritical Bulletin Database</a>; icefield positions from <a href="https://www.lpi.usra.edu/lpi/contribution_docs/TR/TR_9307.pdf" rel="noopener">AMLAMP</a> (Schutt et al. 1993) and the <a href="https://data.aad.gov.au/aadc/gaz/scar" rel="noopener">SCAR Composite Gazetteer</a> (CC BY 4.0), which also supplies the place names; background image: <a href="https://lima.usgs.gov/" rel="noopener">USGS LIMA</a>.</span> <a href="about.html#map-credits" data-i18n="footer.full_credits">Full credits</a></p></footer>
 </body>
 </html>

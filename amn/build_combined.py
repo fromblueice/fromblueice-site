@@ -180,12 +180,13 @@ def write_fragment_and_stub(item: dict, body: str, already_fragment: bool) -> No
         f"<meta name=\"description\" content=\"This AMN issue is now listed on the From Blue Ice archive page.\">"
         f"<link rel=\"canonical\" href=\"{escape(canon)}\">"
         f"<meta http-equiv=\"refresh\" content=\"0;url={escape(target)}\">"
+        "<script src=\"../../../js/i18n.js\"></script>"
         "<link rel=\"stylesheet\" href=\"../../../css/style.css\">"
         "</head>"
         f"<body class=\"amn\" data-issue-anchor=\"{escape(anchor)}\" data-redirect-base=\"../index.html\">"
         "<script src=\"../../../js/issue-redirect.js\"></script>"
-        f"<main><h1>{escape(title)} has moved</h1>"
-        f"<p>This issue is now on the combined archive page: "
+        f"<main><h1>{escape(title)} <span data-i18n=\"amn.moved\">has moved</span></h1>"
+        f"<p><span data-i18n=\"amn.issue_moved_text\">This issue is now on the combined archive page:</span> "
         f"<a href=\"{escape(target)}\">{escape(title)}</a> "
         f"(<a href=\"{escape(target)}\">#{anchor}</a>).</p></main>"
         f"{footer_issue()}</body></html>\n"
@@ -204,11 +205,12 @@ def write_search_stub() -> None:
         "<meta name=\"description\" content=\"Search the Antarctic Meteorite Newsletter archive.\">"
         f"<link rel=\"canonical\" href=\"{escape(canon)}\">"
         f"<meta http-equiv=\"refresh\" content=\"0;url={escape(target)}\">"
+        "<script src=\"../../js/i18n.js\"></script>"
         "<link rel=\"stylesheet\" href=\"../../css/style.css\">"
         "</head><body class=\"amn\">"
-        "<main><h1>Search has moved</h1>"
-        "<p>Search is now on the combined archive page: "
-        f"<a href=\"{escape(target)}\">Search issue text</a>.</p></main>"
+        "<main><h1 data-i18n=\"amn.search_moved\">Search has moved</h1>"
+        "<p><span data-i18n=\"amn.search_moved_text\">Search is now on the combined archive page:</span> "
+        f"<a href=\"{escape(target)}\" data-i18n=\"amn.search_issue_text\">Search issue text</a>.</p></main>"
         f"{footer_search()}</body></html>\n"
     )
     (SITE / "search.html").write_text(text, encoding="utf-8")
@@ -218,7 +220,7 @@ def write_index(items: list[dict]) -> None:
     # data-src is extensionless on purpose: Cloudflare Pages serves issues-data/v01n1.html at
     # issues-data/v01n1 directly, while a request for the .html name costs an extra 308 redirect.
     years = sorted({i["year"] for i in items})
-    year_opts = '<option value="">All years</option>' + "".join(
+    year_opts = '<option value="" data-i18n="amn.all_years">All years</option>' + "".join(
         f'<option value="{y}">{y}</option>' for y in years
     )
     rows_html = []
@@ -240,7 +242,7 @@ def write_index(items: list[dict]) -> None:
             f'<article class="issue-section" id="{escape(it["anchor"])}" '
             f'data-src="issues-data/{escape(it["id"])}" data-year="{it["year"]}">'
             f'<h2>{escape(it["title"])}</h2>'
-            f'<p>Original: {orig}. Direct link: <a href="#{escape(it["anchor"])}">#{it["anchor"]}</a>.</p>'
+            f'<p><span data-i18n="amn.original">Original</span>: {orig}. <span data-i18n="amn.direct_link">Direct link</span>: <a href="#{escape(it["anchor"])}">#{it["anchor"]}</a>.</p>'
             f'<p class="issue-status" aria-live="polite"></p>'
             f'<div class="issue-body"></div>'
             f'</article>'
@@ -254,43 +256,45 @@ def write_index(items: list[dict]) -> None:
 <meta name="description" content="Archive of NASA JSC Antarctic Meteorite Newsletter issues (1978–2026), with extracted text, parsed sample tables, and links back to the original PDF pages.">
 <title>Antarctic Meteorite Newsletter archive — From Blue Ice</title>
 <link rel="canonical" href="{escape(CANONICAL_BASE)}">
-{headmeta.head_meta(CANONICAL_BASE)}<link rel="stylesheet" href="../../css/style.css">
+{headmeta.head_meta(CANONICAL_BASE)}<script src="../../js/i18n.js"></script>
+<link rel="stylesheet" href="../../css/style.css">
 <script src="../../js/common.js" defer></script>
 <script src="../../js/search.js" defer></script>
 <script src="../../js/archive.js" defer></script>
 </head>
 <body class="amn" data-archive="combined">
 <nav>
-  <a href="index.html">All issues</a>
-  <a href="#search">Search</a>
-  <a href="../../about.html">About</a>
-  <a href="../../index.html">Collection map</a>
+  <a href="index.html" data-i18n="amn.all_issues">All issues</a>
+  <a href="#search" data-i18n="search.label">Search</a>
+  <a href="../../about.html" data-i18n="nav.about">About</a>
+  <a href="../../index.html" data-i18n="nav.collection_map">Collection map</a>
+  <a href="https://www.instagram.com/from.blue.ice/" target="_blank" rel="noopener">Instagram</a>
 </nav>
-<h1>Antarctic Meteorite Newsletter (AMN) archive</h1>
+<h1 data-i18n="amn.h1">Antarctic Meteorite Newsletter (AMN) archive</h1>
 <p>Volunteer digitization of NASA JSC's <a href="https://curator.jsc.nasa.gov/antmet/amn/amn.cfm">AMN</a>, 108 issues, 1978–2026. Text is machine-extracted; always check against the linked PDF page. <span class="ocr">OCR</span> marks text produced by tesseract here (older scans also carry NASA's own OCR layer, which is not marked). Each issue is a section on this page (for example <a href="#46-1">#46-1</a>); older issue URLs redirect here.</p>
 <div class="archive-controls">
-  <label for="year-filter">Year
+  <label for="year-filter"><span data-i18n="col.year">Year</span>
     <select id="year-filter">{year_opts}</select>
   </label>
-  <label for="issue-filter">Filter issues
-    <input id="issue-filter" type="search" placeholder="volume, month, or title">
+  <label for="issue-filter"><span data-i18n="amn.filter_issues">Filter issues</span>
+    <input id="issue-filter" type="search" placeholder="volume, month, or title" data-i18n-attrs="placeholder:amn.filter_ph">
   </label>
 </div>
 <p class="issue-filter-status" id="issue-filter-status" aria-live="polite"></p>
-<p><a href="data/sample_rows.csv">all parsed sample rows (CSV)</a></p>
+<p><a href="data/sample_rows.csv" data-i18n="amn.all_rows_csv">all parsed sample rows (CSV)</a></p>
 <table id="issue-index">
-<thead><tr><th>Year</th><th>Vol,No</th><th>Month</th><th>Issue</th><th>Original</th><th>Parsed rows</th><th>Has OCR'd pages</th></tr></thead>
+<thead><tr><th data-i18n="col.year">Year</th><th>Vol,No</th><th data-i18n="amn.month">Month</th><th data-i18n="met.th_issue">Issue</th><th data-i18n="amn.original">Original</th><th data-i18n="amn.parsed_rows">Parsed rows</th><th data-i18n="amn.has_ocr">Has OCR'd pages</th></tr></thead>
 <tbody>
 {"".join(rows_html)}
 </tbody>
 </table>
 <section id="search">
-  <h2>Search issue text</h2>
+  <h2 data-i18n="amn.search_issue_text">Search issue text</h2>
   <p>Sample number (e.g. <code>ALH 84001</code>, <code>ALHA77005</code>) or words (all must match). Searches extracted text, so OCR errors may hide hits. The large search index is loaded only after you start typing.</p>
-  <p><label for="q">Search <input id="q" type="search" size="50" data-root="data/"></label> <span id="n" aria-live="polite"></span></p>
+  <p><label for="q"><span data-i18n="search.label">Search</span> <input id="q" type="search" size="50" data-root="data/"></label> <span id="n" aria-live="polite"></span></p>
   <div id="out"></div>
 </section>
-<h2>Issues</h2>
+<h2 data-i18n="amn.issues">Issues</h2>
 <p>Issue text is loaded when you open a section, so this page stays small until you need it. Without JavaScript, use the original PDF or HTML link in the table above.</p>
 {"".join(articles)}
 {footer_index()}

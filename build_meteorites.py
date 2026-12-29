@@ -239,7 +239,9 @@ def orig_link(nl_meta: dict, key: int, page: int, prefix: str = "") -> tuple[str
 
 
 # ---------------------------------------------------------------- prebuilt page
-PAGE_CSS = '<link rel="stylesheet" href="../css/style.css">'
+# PREBUILT_PAGES = True restores the old static copy per notable meteorite (about 1,300 files).
+PREBUILT_PAGES = False
+PAGE_CSS = '<script src="../js/i18n.js"></script>\\n<link rel="stylesheet" href="../css/style.css">'
 
 
 def page_head(title: str, desc: str, canonical: str, noindex: bool) -> str:
@@ -279,12 +281,17 @@ def photos_html(name: str, sid: str, issue_html: str) -> str:
             f'alt="{esc(name)}: {esc(ph["t"])}">'
             f'<figcaption><strong>{esc(ph["t"])}</strong>{nid}<br>'
             f'<span class="credit">{esc(c["credit"])}.</span> '
-            f'<span class="small">{esc(c["terms"])} <a href="{esc(c["terms_url"])}" rel="noopener">Terms</a> · '
-            f'<a href="{esc(ph["src"])}" rel="noopener">original image</a></span></figcaption></figure>')
-    note = (f'<p class="small">Source: <a href="{esc(it["page"])}" rel="noopener">NASA JSC Antarctic Meteorite catalog page</a>.'
-            + (f' Newsletter issue: {issue_html}.' if issue_html else '')
-            + ' Photographs are credited to their sources and are not covered by this site&rsquo;s CC BY 4.0 licence.</p>')
-    return f'<section class="met-photos" aria-label="Photographs of {esc(name)}">{"".join(figs)}{note}</section>'
+            f'<span class="small">{esc(c["terms"])} <a href="{esc(c["terms_url"])}" rel="noopener" data-i18n="met.terms">Terms</a> · '
+            f'<a href="{esc(ph["src"])}" rel="noopener" data-i18n="met.original_image">original image</a></span></figcaption></figure>')
+    note = (f'<p class="small"><span data-i18n="met.photo_source">Source:</span> <a href="{esc(it["page"])}" rel="noopener" data-i18n="met.catalog_page">NASA JSC Antarctic Meteorite catalog page</a>.'
+            + (f' <span data-i18n="met.newsletter_issue">Newsletter issue:</span> {issue_html}.' if issue_html else '')
+            + ' <span data-i18n="met.photo_licence">Photographs are credited to their sources and are not covered by this site&rsquo;s CC BY 4.0 licence.</span></p>')
+    return f'<section class="met-photos" aria-label="Photographs of {esc(name)}" data-i18n-attrs="aria-label:met.photos_aria">{"".join(figs)}{note}</section>'
+
+
+def dt(label: str, key: str) -> str:
+    """A fact label with its translation key (js/meteorite.js writes the same markup)."""
+    return f'<span data-i18n="{key}">{label}</span>'
 
 
 def render_body(d: dict, sid: str, name: str, row: list, det: dict, nl_meta: dict, sites: dict) -> str:
@@ -298,35 +305,35 @@ def render_body(d: dict, sid: str, name: str, row: list, det: dict, nl_meta: dic
     if row[7] and title:
         parts = []
         if href:
-            parts.append(f'{esc(title)}: {orig_refs(nl_meta, row, d["pg"], sid)} (original at NASA)')
+            parts.append(f'{esc(title)}: {orig_refs(nl_meta, row, d["pg"], sid)} <span data-i18n="met.original_at_nasa">(original at NASA)</span>')
         vol, no = divmod(row[7], 10)
         anchor = f"{vol}-{no}" + (f"-s-{det['key']}" if det["key"] else "")
-        parts.append(f'<a href="../amn/site/index.html#{esc(anchor)}">same issue on this site</a>')
+        parts.append(f'<a href="../amn/site/index.html#{esc(anchor)}" data-i18n="met.same_issue">same issue on this site</a>')
         rep = " · ".join(parts)
     else:
-        rep = "No newsletter issue is recorded for this specimen in the catalog."
+        rep = '<span data-i18n="met.no_issue">No newsletter issue is recorded for this specimen in the catalog.</span>'
     facts = [
-        ("Classification (NASA catalog)", esc(sub[row[3]] or "—")),
-        ("Class group", esc(cls[row[2]])),
-        ("Meteorite origin", f'<span class="sw o-{esc(o["id"])}" aria-hidden="true"></span> {esc(o["long"])}'),
-        ("Found at", f'{esc(site_name)} ({esc(row[1])}), Antarctica'),
-        ("Collected", esc(row[4]) if row[4] else "—"),
-        ("Original mass", esc(fmt_mass(row[5]))),
+        (dt("Classification (NASA catalog)", "met.f_classification"), esc(sub[row[3]] or "—")),
+        (dt("Class group", "met.f_class_group"), esc(cls[row[2]])),
+        (dt("Meteorite origin", "met.f_origin"), f'<span class="sw o-{esc(o["id"])}" aria-hidden="true"></span> {esc(o["long"])}'),
+        (dt("Found at", "met.f_found_at"), f'{esc(site_name)} ({esc(row[1])}), <span data-i18n="met.antarctica">Antarctica</span>'),
+        (dt("Collected", "met.f_collected"), esc(row[4]) if row[4] else "—"),
+        (dt("Original mass", "met.f_original_mass"), esc(fmt_mass(row[5]))),
     ]
     if det.get("ll"):
-        facts.append(("Find position (approximate)", f'{fmt_ll(*det["ll"])} <span class="small">· {find_note_html()}</span>'))
+        facts.append((dt("Find position (approximate)", "met.f_find_position"), f'{fmt_ll(*det["ll"])} <span class="small">· {find_note_html()}</span>'))
     if det["avail"] != "":
-        facts.append(("Mass available at data retrieval", esc(fmt_mass(det["avail"]))))
+        facts.append((dt("Mass available at data retrieval", "met.f_mass_available"), esc(fmt_mass(det["avail"]))))
     if det["w"]:
-        facts.append(("Weathering grade", esc(det["w"])))
+        facts.append((dt("Weathering grade", "met.f_weathering"), esc(det["w"])))
     if det["f"]:
-        facts.append(("Fracturing grade", esc(det["f"])))
+        facts.append((dt("Fracturing grade", "met.f_fracturing"), esc(det["f"])))
     if det["fa"]:
-        facts.append(("Fa (mol %)", esc(det["fa"])))
+        facts.append((dt("Fa (mol %)", "met.f_fa"), esc(det["fa"])))
     if det["fs"]:
-        facts.append(("Fs (mol %)", esc(det["fs"])))
+        facts.append((dt("Fs (mol %)", "met.f_fs"), esc(det["fs"])))
     if det["pair"]:
-        facts.append(("Pairing (catalog)", esc(det["pair"])))
+        facts.append((dt("Pairing (catalog)", "met.f_pairing"), esc(det["pair"])))
     dl = "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in facts)
     hist_html = ""
     if det["hist"]:
@@ -339,32 +346,39 @@ def render_body(d: dict, sid: str, name: str, row: list, det: dict, nl_meta: dic
             trs.append(f"<tr><td>{link}</td><td>{page or '—'}</td><td>{esc(c)}</td><td>{esc(mass)}</td></tr>")
         if trs:
             hist_html = (
-                '<h2>As printed in the newsletter</h2>'
-                '<p class="small">Classification and mass as extracted from each issue&rsquo;s sample table '
+                '<h2 data-i18n="met.as_printed">As printed in the newsletter</h2>'
+                '<p class="small" data-i18n="met.as_printed_note">Classification and mass as extracted from each issue&rsquo;s sample table '
                 '(OCR may contain errors; the original is authoritative). Changes between issues show '
                 'reclassifications.</p>'
-                '<div class="tablewrap"><table class="plain"><thead><tr><th>Issue</th><th>Page</th><th>Classification as printed</th>'
-                '<th>Mass (g)</th></tr></thead><tbody>' + "".join(trs) + "</tbody></table></div>"
+                '<div class="tablewrap"><table class="plain"><thead><tr><th data-i18n="met.th_issue">Issue</th><th data-i18n="met.th_page">Page</th><th data-i18n="met.th_class_printed">Classification as printed</th>'
+                '<th data-i18n="met.th_mass_g">Mass (g)</th></tr></thead><tbody>' + "".join(trs) + "</tbody></table></div>"
             )
     return (
         f'<h1>{esc(name)}</h1>'
         f'<p class="lead">{esc(sub[row[3]] or cls[row[2]])} · {esc(o["long"])}</p>'
         f'{photos_html(name, sid, orig_refs(nl_meta, row, d["pg"], sid))}'
-        f'<h2>Catalog data</h2><dl class="facts">{dl}</dl>'
-        f'<h2>Reported in</h2><p>{rep}</p>{hist_html}'
-        '<p class="small">Sample requests go through NASA JSC only. Catalog fields come from the NASA JSC Antarctic '
+        f'<h2 data-i18n="met.catalog_data">Catalog data</h2><dl class="facts">{dl}</dl>'
+        f'<h2 data-i18n="met.reported_in">Reported in</h2><p>{rep}</p>{hist_html}'
+        '<p class="small" data-i18n="met.bottom_note">Sample requests go through NASA JSC only. Catalog fields come from the NASA JSC Antarctic '
         'Meteorite Collection; positions on the map are approximate.</p>'
     )
 
 
-NAV = ('<p class="kicker"><a href="../index.html">Collection map</a> · '
-       '<a href="../amn/site/index.html">AMN archive</a> · <a href="../about.html">About</a></p>')
+NAV = ('<p class="kicker"><a href="../index.html" data-i18n="nav.collection_map">Collection map</a> · '
+       '<a href="../amn/site/index.html" data-i18n="nav.amn_archive">AMN archive</a> · <a href="../about.html" data-i18n="nav.about">About</a> · '
+       + siteutil.instagram_link() + '</p>')
 
 
 def build_pages(d, recs, details, notable, nl_meta):
+    # Dynamic mode (default): meteorite/ holds only index.html, the one template that renders every
+    # meteorite in the browser; /meteorite/<ID> is served by that template through _redirects (200).
+    # The list of notable meteorites is still written to meteorite-pages.txt for the sitemap.
     OUT_PAGES.mkdir(exist_ok=True)
     for p in OUT_PAGES.glob("*.html"):
         p.unlink()
+    (ROOT / "meteorite-pages.txt").write_text("\n".join(sorted(notable)) + "\n")
+    if not PREBUILT_PAGES:
+        return 0
     rowmap = {r["SAMPLEID"].strip(): row for r, row in zip(recs, d["rows"])}
     meta = siteutil.load_meta()
     footer = siteutil.footer_html("..", include_dates=True, meta=meta)
@@ -410,10 +424,10 @@ def build_dynamic_page(d):
     page = (page_head("Meteorite — From Blue Ice", "Catalog data and newsletter references for one Antarctic meteorite.", "", True)
             + '<script src="../js/common.js" defer></script>\n<script src="../js/meteorite.js" defer></script>\n'
             + '</head>\n<body class="met" data-dynamic="1">\n<header>' + NAV + "</header>\n"
-            + '<main class="about-main" id="met"><h1>Meteorite</h1>'
-              '<p id="met-status" role="status">Loading…</p>'
-              '<noscript><p>This page needs JavaScript. Pages for notable meteorites work without it; see the '
-              '<a href="../index.html">collection map and list</a>.</p></noscript></main>\n'
+            + '<main class="about-main" id="met"><h1 data-i18n="met.title">Meteorite</h1>'
+              '<p id="met-status" role="status" data-i18n="met.loading">Loading…</p>'
+              '<noscript><p data-i18n-html="met.noscript">This page needs JavaScript. The '
+              '<a href="../index.html">collection map and list</a> and the full CSV download work without it.</p><p><a href="../antmet_clean.csv" download data-i18n="met.full_csv">Full CSV</a></p></noscript></main>\n'
             + footer + "\n</body>\n</html>\n")
     OUT_PAGES.mkdir(exist_ok=True)
     (OUT_PAGES / "index.html").write_text(page, encoding="utf-8")

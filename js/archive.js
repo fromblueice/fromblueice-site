@@ -24,8 +24,8 @@
     });
     if (statusEl) {
       var total = rows.length;
-      if (!year && !q) statusEl.textContent = total + ' issues';
-      else statusEl.textContent = shown + ' of ' + total + ' issues';
+      if (!year && !q) statusEl.textContent = window.t ? t('amn.n_issues', '{n} issues', {n: total}) : total + ' issues';
+      else statusEl.textContent = window.t ? t('amn.k_of_n_issues', '{k} of {n} issues', {k: shown, n: total}) : shown + ' of ' + total + ' issues';
     }
   }
 
@@ -49,7 +49,7 @@
     if (!src || !body) return Promise.resolve(article);
     article.classList.add('is-loading');
     article.classList.remove('is-error');
-    if (status) status.textContent = 'Loading issue text…';
+    if (status) status.textContent = window.t ? t('amn.loading_issue', 'Loading issue text…') : 'Loading issue text…';
     var p = fetchText(src).then(function (html) {
       body.innerHTML = html;
       article.classList.remove('is-loading');
@@ -59,7 +59,7 @@
     }).catch(function (err) {
       article.classList.remove('is-loading');
       article.classList.add('is-error');
-      if (status) status.textContent = 'Could not load this issue. Use the original PDF or page link above.';
+      if (status) status.textContent = window.t ? t('amn.issue_failed', 'Could not load this issue. Use the original PDF or page link above.') : 'Could not load this issue. Use the original PDF or page link above.';
       loaded[anchor] = null;
       console.error(err);
       return article;

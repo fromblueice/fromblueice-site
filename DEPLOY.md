@@ -52,3 +52,10 @@ After a rebuild, run `python3 build.py` in this folder and `python3 build.py` in
 There is no public email address on the site. Do not add one.
 
 <!-- TODO: a GitHub issues link may be added later, only if the owner agrees. -->
+
+## Languages (EN/FR) and the dynamic meteorite page
+
+- Interface strings live in `i18n/en.json` and `i18n/fr.json`. `js/i18n.js` (loaded synchronously in `<head>`) picks the language: saved choice in `localStorage` (`fbi-lang`), otherwise French when the browser language starts with `fr`, otherwise English. The English text stays in the HTML as the fallback. Elements carry `data-i18n`, `data-i18n-html` or `data-i18n-attrs`; scripts call `t()`, `tn()` and `tOrg()`.
+- The EN / FR switch is inserted into the page header by `js/i18n.js`.
+- All meteorites use one template, `meteorite/index.html` (`js/meteorite.js`). `_redirects` serves `/meteorite/<ID>` with that template (200 rewrite), so old addresses keep working. `PREBUILT_PAGES = True` in `build_meteorites.py` restores the old static copies.
+- `make_publish.py` warns when the file count reaches 80% of the Cloudflare Pages limit (20,000 files per deployment on the Free plan) and fails above it.

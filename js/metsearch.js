@@ -7,7 +7,9 @@
   var FBI = window.FBI, R = FBI.R, siteCount = {}, sitesIdx = [], D, input, list, status, wrapEl, idx = null, items = [], active = -1, lastQ = '', MAX = 10;
   function el(id) { return document.getElementById(id); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
-  function fmt(n) { return Number(n).toLocaleString('en'); }
+  function fmt(n) { return Number(n).toLocaleString(window.FBII18N ? FBII18N.locale : 'en'); }
+  function T(key, en, vars) { return window.t ? t(key, en, vars) : String(en); }
+  function TN(key, n, one, other, vars) { return window.tn ? tn(key, n, one, other, vars) : String(n === 1 ? one : other).replace('{n}', fmt(n)); }
   function norm(s) { return String(s).toUpperCase().replace(/[^A-Z0-9]/g, ''); }
 
   function buildIndex() {
@@ -75,19 +77,19 @@
     var h = items.map(function (e, n) {
       if (e.site) {
         return '<li role="option" id="mq-o' + n + '" data-n="' + n + '" aria-selected="false" class="mqs"><span class="mqn">' + esc(e.name) + ' (' + esc(e.site) + ')</span> ' +
-          '<span class="mqd">Icefield · ' + fmt(siteCount[e.site]) + ' meteorites</span></li>';
+          '<span class="mqd">' + T('col.icefield', 'Icefield') + ' · ' + TN('count.meteorites', siteCount[e.site], '{n} meteorite', '{n} meteorites') + '</span></li>';
       }
       var r = e.r, org = FBI.ORG[r[R.org]], hid = !visible(r), site = D.sites[r[R.site]] || {n: r[R.site]};
       return '<li role="option" id="mq-o' + n + '" data-n="' + n + '" aria-selected="false"' + (hid ? ' class="hid"' : '') + '>' +
         '<span class="sw o-' + org.id + '" aria-hidden="true"></span><span class="mqn">' + esc(r[R.name]) + '</span> ' +
         '<span class="mqd">' + esc(D.sub[r[R.sub]] || D.cls[r[R.cls]]) + ' · ' + esc(site.n) + ' (' + esc(r[R.site]) + ')' + (r[R.year] ? ' · ' + r[R.year] : '') + '</span>' +
-        (hid ? ' <span class="mqh">hidden by current filters; choosing it resets them</span>' : '') + '</li>';
+        (hid ? ' <span class="mqh">' + T('search.hidden', 'hidden by current filters; choosing it resets them') + '</span>' : '') + '</li>';
     }).join('');
-    if (!items.length) h = '<li class="none" role="presentation">No meteorite or icefield name contains “' + esc(raw.trim()) + '”.</li>';
-    else if (o.total > items.length) h += '<li class="more" role="presentation">' + fmt(o.total) + ' results match; type more to narrow them down.</li>';
+    if (!items.length) h = '<li class="none" role="presentation">' + T('search.no_contains', 'No meteorite or icefield name contains “{q}”.', {q: esc(raw.trim())}) + '</li>';
+    else if (o.total > items.length) h += '<li class="more" role="presentation">' + T('search.more_results', '{n} results match; type more to narrow them down.', {n: fmt(o.total)}) + '</li>';
     list.innerHTML = h; list.hidden = false;
     input.setAttribute('aria-expanded', 'true');
-    status.textContent = items.length ? fmt(o.total) + (o.total === 1 ? ' result. ' : ' results. ') + 'Use the arrow keys, then Enter.' : 'No meteorite or icefield matches.';
+    status.textContent = items.length ? TN('search.results', o.total, '{n} result.', '{n} results.') + ' ' + T('search.arrows', 'Use the arrow keys, then Enter.') : T('search.no_match', 'No meteorite or icefield matches.');
   }
   function close() {
     list.hidden = true; list.innerHTML = ''; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); active = -1;
@@ -108,7 +110,7 @@
       close(); input.value = e.name; lastQ = input.value;
       var any = FBI.D.rows.some(function (x) { return x[R.site] === e.site && visible(x); });
       if (!any && FBI.resetFilters) FBI.resetFilters(true);
-      status.textContent = e.name + ' icefield opened.' + (any ? '' : ' Your filters were reset because they hid it.');
+      status.textContent = T('search.site_opened', '{name} icefield opened.', {name: e.name}) + (any ? '' : ' ' + T('search.filters_reset', 'Your filters were reset because they hid it.'));
       FBI.pickSite(e.site, 'search');
       var tg = window.matchMedia && window.matchMedia('(max-width: 900px)').matches ? el('finder') : el('mapbox');
       if (tg && tg.scrollIntoView) tg.scrollIntoView({block: 'start', behavior: 'auto'});
@@ -117,7 +119,7 @@
     var r = e.r, hidden = !visible(r);
     close(); input.value = r[R.name]; lastQ = input.value;
     if (hidden && FBI.resetFilters) FBI.resetFilters(true);
-    status.textContent = r[R.name] + ' opened.' + (hidden ? ' Your filters were reset because they hid it.' : '');
+    status.textContent = T('search.met_opened', '{name} opened.', {name: r[R.name]}) + (hidden ? ' ' + T('search.filters_reset', 'Your filters were reset because they hid it.') : '');
     if (FBI.finderOpenMeteorite) FBI.finderOpenMeteorite(r, 'search');
     if (FBI.mapFocusMeteorite) FBI.mapFocusMeteorite(r); else FBI.pendingFocus = r;
     var target = window.matchMedia && window.matchMedia('(max-width: 900px)').matches ? el('finder') : el('mapbox');

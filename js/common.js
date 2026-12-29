@@ -2,6 +2,8 @@
 (function (global) {
   'use strict';
 
+  function T(key, en) { return global.t ? global.t(key, en) : en; }
+
   var ESC = {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'};
 
   // Cache-busting: the publish step stamps this script's URL with ?v=<hash of the site>.
@@ -70,12 +72,12 @@
     if (!m || !m[2]) return label;
     function a(text, href) { return '<a href="' + escapeHtml(href) + '" target="_blank" rel="noopener">' + text + '</a>'; }
     if (m[1] !== 'pdf') return a(label, m[2]);
-    if (match === 1 && page) return a(label + (long ? ', PDF page ' : ', p.') + page, m[2] + '#page=' + page);
+    if (match === 1 && page) return a(label + (long ? ', ' + T('ref.pdf_page', 'PDF page') + ' ' : ', p.') + page, m[2] + '#page=' + page);
     if (match === 2 && pages && pages.length) {
       var links = pages.map(function (p) { return a(String(p), m[2] + '#page=' + p); }).join(', ');
-      return 'Appears in issue ' + a(label, m[2]) + ', pages ' + links + ' <span class="mut">(approximate)</span>';
+      return '<span data-i18n="ref.appears_in">' + T('ref.appears_in', 'Appears in issue') + '</span> ' + a(label, m[2]) + ', <span data-i18n="ref.pages">' + T('ref.pages', 'pages') + '</span> ' + links + ' <span class="mut" data-i18n="ref.approximate">' + T('ref.approximate', '(approximate)') + '</span>';
     }
-    return 'Look in issue ' + a(label, m[2]) + ' <span class="mut">(exact page not located automatically)</span>';
+    return '<span data-i18n="ref.look_in">' + T('ref.look_in', 'Look in issue') + '</span> ' + a(label, m[2]) + ' <span class="mut" data-i18n="ref.page_not_located">' + T('ref.page_not_located', '(exact page not located automatically)') + '</span>';
   }
 
   /* Original reference plus a link to the same issue in this site's archive. */
@@ -83,18 +85,18 @@
     if (!nl) return '—';
     var vol = Math.floor(nl / 10), no = nl % 10, label = 'AMN ' + vol + ',' + no;
     return originalRef(D, nl, page, match, pages, false) + ' <a class="small" href="' + (archivePrefix || '') +
-      'amn/site/index.html#' + vol + '-' + no + '" aria-label="' + label + ' on this site">(here)</a>';
+      'amn/site/index.html#' + vol + '-' + no + '" aria-label="' + label + ' ' + T('ref.on_this_site', 'on this site') + '">(' + T('ref.here', 'here') + ')</a>';
   }
 
   /* Find positions: Tollenaar et al. 2022 (Zenodo data, CC BY 4.0), derived from the Meteoritical Bulletin Database. */
   var PAPER_URL = 'https://doi.org/10.1126/sciadv.abj8138', ZENODO_URL = 'https://doi.org/10.5281/zenodo.5749753',
       METBULL_URL = 'https://www.lpi.usra.edu/meteor/';
   function findNoteHtml() {
-    return 'Coordinates (approximate): <a href="' + PAPER_URL + '" rel="noopener" target="_blank">Tollenaar et al. 2022</a>, from ' +
-      '<a href="' + METBULL_URL + '" rel="noopener" target="_blank">Meteoritical Bulletin</a> data';
+    return '<span data-i18n="ref.coordinates">' + T('ref.coordinates', 'Coordinates (approximate):') + '</span> <a href="' + PAPER_URL + '" rel="noopener" target="_blank">Tollenaar et al. 2022</a>, <span data-i18n="ref.from">' + T('ref.from', 'from') + '</span> ' +
+      '<a href="' + METBULL_URL + '" rel="noopener" target="_blank">Meteoritical Bulletin</a> <span data-i18n="ref.data">' + T('ref.data', 'data') + '</span>';
   }
   function fmtLL(lat, lon) {
-    return Math.abs(lat).toFixed(2) + '° ' + (lat < 0 ? 'S' : 'N') + ', ' + Math.abs(lon).toFixed(2) + '° ' + (lon < 0 ? 'W' : 'E');
+    return Math.abs(lat).toFixed(2) + '° ' + (lat < 0 ? T('coord.s', 'S') : T('coord.n', 'N')) + ', ' + Math.abs(lon).toFixed(2) + '° ' + (lon < 0 ? T('coord.w', 'W') : T('coord.e', 'E'));
   }
 
   global.findNoteHtml = findNoteHtml;

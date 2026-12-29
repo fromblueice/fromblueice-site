@@ -25,7 +25,8 @@ ROOT = Path(__file__).resolve().parent
 DEST = ROOT.parent / f"{ROOT.name}-publish-site"
 ZIP_PATH = ROOT.parent / f"{ROOT.name}-publish-site.zip"
 MAX_FILE_BYTES = 25 * 1024 * 1024
-MAX_FILES = 20_000
+MAX_FILES = 20_000          # Cloudflare Pages, Free plan: 20,000 files per deployment (paid plans: 100,000)
+WARN_FILES = int(MAX_FILES * 0.8)
 
 # Exact paths listed under "Publish these paths" in DEPLOY.md.
 PUBLISH_FILES = [
@@ -38,6 +39,7 @@ PUBLISH_FILES = [
     "_headers",
     "sitemap.xml",
     "404.html",
+    "_redirects",       # /meteorite/<ID> -> the one dynamic meteorite page (200 rewrite)
     "favicon.ico",
     "apple-touch-icon.png",
     "icon-192.png",
@@ -54,6 +56,7 @@ PUBLISH_DIRS = [
     "meteorite-data",   # per-site detail shards for the dynamic page
     "mapdata",          # map place names and find points (loaded only when the map is shown)
     "photos",           # meteorite photos (WebP) + photos.json with credits; NASA JSC / ANSMET only
+    "i18n",             # interface dictionaries en.json, fr.json
 ]
 # Source files that stay in the repo but are not published (the map only needs antarctica-50m.json).
 # The home page no longer uses d3/topojson (the regional map is plain SVG over an image), so the libraries
@@ -133,7 +136,7 @@ EMAIL_RE = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9\-]+(?:\.[A-Za-z0-9\-]+)*\.
 def site_version(base: Path) -> str:
     """Short hash of everything that is fetched with ?v= (code, styles, data, issue fragments, shards)."""
     h = hashlib.sha1()
-    paths = [base / "data.json"]
+    paths = [base / "data.json"] + [p for p in (base / "i18n").glob("*.json")]
     for d in ("css", "js", "vendor", "img", "amn/site/data", "amn/site/issues-data", "meteorite-data", "mapdata", "photos"):
         paths += [p for p in (base / d).rglob("*") if p.is_file()]
     paths.append(base / "amn/site/issues-meta.json")
@@ -289,10 +292,12 @@ def main() -> int:
             print(f"  {p.relative_to(DEST)} {human(s)}")
     else:
         print("size check:   no file exceeds 25 MB")
-    if nfiles >= MAX_FILES:
-        print(f"ERROR: file count {nfiles} >= {MAX_FILES}")
+    if nfiles > MAX_FILES:
+        print(f"ERROR: file count {nfiles} > {MAX_FILES} (Cloudflare Pages limit per deployment)")
+    elif nfiles >= WARN_FILES:
+        print(f"WARNING: file count {nfiles} is at or above 80% of the {MAX_FILES} file limit ({nfiles / MAX_FILES:.0%})")
     else:
-        print(f"count check:  {nfiles} < {MAX_FILES}")
+        print(f"count check:  {nfiles} <= {MAX_FILES} ({nfiles / MAX_FILES:.1%} of the Cloudflare Pages limit)")
     if forbidden:
         print("ERROR: forbidden paths present:")
         for rel in forbidden:

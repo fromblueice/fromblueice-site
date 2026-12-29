@@ -21,13 +21,16 @@
   // Replace markup only when it changed: a re-render between mousedown and mouseup would swallow a tap.
   function setHtml(node, html) { if (node.getAttribute('data-h') !== html) { node.innerHTML = html; node.setAttribute('data-h', html); } }
   function el(id) { return document.getElementById(id); }
-  function fmt(n) { return Number(n).toLocaleString('en'); }
+  function fmt(n) { return Number(n).toLocaleString(window.FBII18N ? FBII18N.locale : 'en'); }
+  function T(key, en, vars) { return window.t ? t(key, en, vars) : String(en); }
+  function TN(key, n, one, other, vars) { return window.tn ? tn(key, n, one, other, vars) : String(n === 1 ? one : other).replace('{n}', fmt(n)); }
+  function ORG_L(o, f) { return window.tOrg ? tOrg(o, f || 'label') : o[f || 'label']; }
   function range(n) { var a = []; for (var i = 0; i < n; i++) a.push(i); return a; }
   function round2(x) { return Math.round(x * 100) / 100; }
   function fmtMass(g) {
     if (!g) return '—';
     if (g >= 1000) return fmt(round2(g / 1000)) + ' kg';
-    if (g >= 10) return g.toLocaleString('en', {minimumFractionDigits: 1, maximumFractionDigits: 1}) + ' g';
+    if (g >= 10) return g.toLocaleString(window.FBII18N ? FBII18N.locale : 'en', {minimumFractionDigits: 1, maximumFractionDigits: 1}) + ' g';
     return (Math.round(g * 1000) / 1000) + ' g';
   }
   FBI.fmt = fmt;
@@ -37,7 +40,7 @@
     console.error(err);
     el('load-error').hidden = false;
     el('sites-count').textContent = '';
-    el('mapstatus').textContent = 'The catalog data could not be loaded.';
+    el('mapstatus').textContent = T('home.catalog_error_short', 'The catalog data could not be loaded.');
   });
 
   function init(D) {
@@ -59,10 +62,10 @@
     var olist = el('origins');
     ORG.forEach(function (o, i) {
       var li = document.createElement('li');
-      li.innerHTML = '<label class="ochip" title="' + escapeHtml(o.note) + '"><input type="checkbox" value="' + i + '" checked>' +
+      li.innerHTML = '<label class="ochip" title="' + escapeHtml(ORG_L(o, 'note')) + '"><input type="checkbox" value="' + i + '" checked>' +
         '<span class="ck" aria-hidden="true"></span>' +
         '<span class="sw o-' + o.id + '" aria-hidden="true"></span>' +
-        '<span class="olabel">' + escapeHtml(o.label) + '</span><span class="ocnt" id="oc' + i + '"></span></label>';
+        '<span class="olabel">' + escapeHtml(ORG_L(o)) + '</span><span class="ocnt" id="oc' + i + '"></span></label>';
       olist.appendChild(li);
     });
     olist.addEventListener('change', function (e) {
@@ -138,14 +141,14 @@
 
     function nameHref(r) {
       var id = r[R.name].replace(/ /g, '');
-      return r[R.pb] ? 'meteorite/' + id + '.html' : 'meteorite/?id=' + encodeURIComponent(id);
+      return 'meteorite/' + encodeURIComponent(id);
     }
 
     function rowHtml(r, withSite) {
       var o = ORG[r[R.org]];
       return '<tr><th scope="row" class="nm"><a href="' + nameHref(r) + '">' + escapeHtml(r[R.name]) + '</a></th>' +
         '<td>' + escapeHtml(D.sub[r[R.sub]] || D.cls[r[R.cls]]) + '</td>' +
-        '<td><span class="sw o-' + o.id + '" aria-hidden="true"></span>' + escapeHtml(o.label) + '</td>' +
+        '<td><span class="sw o-' + o.id + '" aria-hidden="true"></span>' + escapeHtml(ORG_L(o)) + '</td>' +
         (withSite ? '<td>' + escapeHtml(r[R.site]) + '</td>' : '') +
         '<td class="num">' + (r[R.year] || '—') + '</td>' +
         '<td class="num">' + fmtMass(r[R.mass]) + '</td>' +
@@ -159,7 +162,7 @@
 
     function mixHtml(d) {
       return d.mix.map(function (x) {
-        return '<li><span class="sw o-' + ORG[x.o].id + '" aria-hidden="true"></span>' + escapeHtml(ORG[x.o].label) + ': ' + fmt(x.n) + '</li>';
+        return '<li><span class="sw o-' + ORG[x.o].id + '" aria-hidden="true"></span>' + escapeHtml(ORG_L(ORG[x.o])) + ': ' + fmt(x.n) + '</li>';
       }).join('');
     }
 
@@ -167,12 +170,12 @@
       var rows = d.v.slice().sort(function (a, b) { return b[R.mass] - a[R.mass] || collator.compare(a[R.name], b[R.name]); });
       var shown = Math.min(rows.length, state.shown[d.k] || 50);
       var h = '<ul class="mixlist">' + mixHtml(d) + '</ul>' +
-        '<p><button type="button" class="only" data-site="' + escapeHtml(d.k) + '">List only this site below</button></p>' +
-        '<div class="tablewrap"><table class="plain"><thead><tr><th scope="col">Name</th><th scope="col">Classification</th><th scope="col">Origin</th>' +
-        '<th scope="col" class="num">Year</th><th scope="col" class="num">Mass</th><th scope="col">Newsletter (original)</th></tr></thead><tbody>';
+        '<p><button type="button" class="only" data-site="' + escapeHtml(d.k) + '">' + T('sites.only_this', 'List only this site below') + '</button></p>' +
+        '<div class="tablewrap"><table class="plain"><thead><tr><th scope="col">' + T('col.name', 'Name') + '</th><th scope="col">' + T('col.classification', 'Classification') + '</th><th scope="col">' + T('col.origin', 'Origin') + '</th>' +
+        '<th scope="col" class="num">' + T('col.year', 'Year') + '</th><th scope="col" class="num">' + T('col.mass', 'Mass') + '</th><th scope="col">' + T('col.newsletter', 'Newsletter (original)') + '</th></tr></thead><tbody>';
       for (var i = 0; i < shown; i++) h += rowHtml(rows[i], false);
-      h += '</tbody></table></div><p class="small">Showing the ' + fmt(shown) + ' heaviest of ' + fmt(rows.length) + '.' +
-        (shown < rows.length ? ' <button type="button" class="more" data-site="' + escapeHtml(d.k) + '">Show 50 more</button>' : '') + '</p>';
+      h += '</tbody></table></div><p class="small">' + T('sites.showing_heaviest', 'Showing the {shown} heaviest of {total}.', {shown: fmt(shown), total: fmt(rows.length)}) +
+        (shown < rows.length ? ' <button type="button" class="more" data-site="' + escapeHtml(d.k) + '">' + T('sites.show_more', 'Show 50 more') + '</button>' : '') + '</p>';
       return h;
     }
 
@@ -193,7 +196,7 @@
         var open = state.open[d.k];
         h += '<details class="site" data-site="' + escapeHtml(d.k) + '"' + (open ? ' open' : '') + '><summary>' +
           '<span class="gname">' + escapeHtml(siteName(d)) + '</span> <span class="gcode">(' + escapeHtml(d.k) + ')</span> ' +
-          '<span class="gn">' + fmt(d.n) + (d.n === 1 ? ' meteorite' : ' meteorites') + '</span> · ' +
+          '<span class="gn">' + TN('count.meteorites', d.n, '{n} meteorite', '{n} meteorites') + '</span> · ' +
           '<span class="gm">' + fmt(round2(d.m / 1000)) + ' kg</span>' +
           (d.y1 ? ' · <span class="gy">' + (d.y0 === d.y1 ? d.y0 : d.y0 + '–' + d.y1) + '</span>' : '') +
           '</summary><div class="gbody">' + (open ? bodyHtml(d) : '') + '</div></details>';
@@ -204,22 +207,22 @@
       el('sitelist').hidden = none;
       if (none) {
         empty.hidden = false;
-        setHtml(empty, '<p><strong>0 meteorites and 0 icefields match the current selection.</strong> ' +
-          (orgCount() === 0 ? 'No origin is selected. ' : 'The origins and years you chose have no meteorites in common. ') +
-          'Tap <strong>All</strong> in the Origin section above to bring everything back, or reset every filter.</p>' +
-          '<p><button type="button" class="reset primary">Reset filters</button></p>');
+        setHtml(empty, '<p><strong>' + T('empty.none_match', '0 meteorites and 0 icefields match the current selection.') + '</strong> ' +
+          (orgCount() === 0 ? T('empty.no_origin', 'No origin is selected.') : T('empty.no_common', 'The origins and years you chose have no meteorites in common.')) +
+          ' ' + T('empty.tap_all', 'Tap <strong>All</strong> in the Origin section above to bring everything back, or reset every filter.') + '</p>' +
+          '<p><button type="button" class="reset primary">' + T('filters.reset', 'Reset filters') + '</button></p>');
       } else if (!list.length) {
         empty.hidden = false;
-        setHtml(empty, '<p><strong>No icefield in the current selection matches &ldquo;' + escapeHtml(state.gq.trim()) + '&rdquo;.</strong> ' +
-          'This search only covers the origins and years selected above (' + fmt(sites.length) + ' icefields).</p>' +
-          '<p>' + (orgCount() !== NORG || +y0.value !== Y0 || +y1.value !== Y1 ? '<button type="button" class="reset primary" data-keep="1">Search all origins and years</button> ' : '') +
-          '<button type="button" class="clearq">Clear the search</button></p>');
+        setHtml(empty, '<p><strong>' + T('empty.no_site_match', 'No icefield in the current selection matches “{q}”.', {q: escapeHtml(state.gq.trim())}) + '</strong> ' +
+          T('empty.site_search_scope', 'This search only covers the origins and years selected above ({n} icefields).', {n: fmt(sites.length)}) + '</p>' +
+          '<p>' + (orgCount() !== NORG || +y0.value !== Y0 || +y1.value !== Y1 ? '<button type="button" class="reset primary" data-keep="1">' + T('empty.search_all', 'Search all origins and years') + '</button> ' : '') +
+          '<button type="button" class="clearq">' + T('empty.clear_search', 'Clear the search') + '</button></p>');
       } else {
         empty.hidden = true;
         setHtml(empty, '');
       }
-      el('sites-count').textContent = fmt(sites.length) + (sites.length === 1 ? ' icefield' : ' icefields') + ' with matching meteorites' +
-        (list.length !== sites.length ? ' · ' + fmt(list.length) + ' shown' : '') + '.';
+      el('sites-count').textContent = TN('sites.count', sites.length, '{n} icefield with matching meteorites', '{n} icefields with matching meteorites') +
+        (list.length !== sites.length ? ' · ' + T('sites.shown', '{n} shown', {n: fmt(list.length)}) : '') + '.';
     }
 
     sitelist.addEventListener('toggle', function (e) {
@@ -277,9 +280,9 @@
       var from = state.page * size, to = Math.min(n, from + size);
       var html = '';
       for (var i = from; i < to; i++) html += rowHtml(sorted[i], true);
-      lbody.innerHTML = html || '<tr><td colspan="7">No meteorites match the current filters. <button type="button" class="reset">Reset filters</button></td></tr>';
-      el('list-count').textContent = fmt(n) + (n === 1 ? ' meteorite matches' : ' meteorites match') + (n ? ' · showing ' + fmt(from + 1) + '–' + fmt(to) : '') + '.';
-      el('lpage').textContent = 'Page ' + fmt(state.page + 1) + ' of ' + fmt(pages);
+      lbody.innerHTML = html || '<tr><td colspan="7">' + T('list.none', 'No meteorites match the current filters.') + ' <button type="button" class="reset">' + T('filters.reset', 'Reset filters') + '</button></td></tr>';
+      el('list-count').textContent = TN('list.matches', n, '{n} meteorite matches', '{n} meteorites match') + (n ? ' · ' + T('list.showing', 'showing {from}–{to}', {from: fmt(from + 1), to: fmt(to)}) : '') + '.';
+      el('lpage').textContent = T('list.page_of', 'Page {page} of {pages}', {page: fmt(state.page + 1), pages: fmt(pages)});
       el('lprev').disabled = state.page === 0;
       el('lnext').disabled = state.page >= pages - 1;
       Array.prototype.forEach.call(document.querySelectorAll('#ltable thead th'), function (th) {
@@ -300,17 +303,17 @@
       el('sm').textContent = fmt(Math.round(mass / 1000));
       el('ss').textContent = sites.length;
       var on = orgCount();
-      el('osum').textContent = on === 0 ? 'No origin selected. Tap All, or choose one or more origins above.' :
-        (on === NORG ? 'All ' + NORG + ' origins' : on + ' of ' + NORG + ' origins') + ' · ' + fmt(base.length) + (base.length === 1 ? ' meteorite' : ' meteorites') +
-        ' · ' + fmt(sites.length) + (sites.length === 1 ? ' icefield' : ' icefields');
+      el('osum').textContent = (on === 0 ? T('origin.none_selected', 'No origin selected. Tap All, or choose one or more origins above.') :
+        (on === NORG ? T('origin.all_n', 'All {n} origins', {n: NORG}) : T('origin.k_of_n', '{k} of {n} origins', {k: on, n: NORG}))) + ' · ' + TN('count.meteorites', base.length, '{n} meteorite', '{n} meteorites') +
+        ' · ' + TN('count.icefields', sites.length, '{n} icefield', '{n} icefields');
       var chip = el('site-chip'), top = el('site-top');
       if (state.site) {
         var nm = escapeHtml((D.sites[state.site] || {n: state.site}).n), cd = escapeHtml(state.site);
         chip.hidden = false;
-        chip.innerHTML = '<button type="button" class="site-clear" aria-label="Icefield: ' + cd + ' (' + nm + ') ✕ Clear the icefield filter and show all icefields">Icefield: ' + cd + ' (' + nm + ') ✕</button>';
+        chip.innerHTML = '<button type="button" class="site-clear" aria-label="' + T('chip.icefield', 'Icefield:') + ' ' + cd + ' (' + nm + ') ✕ ' + T('chip.clear_aria', 'Clear the icefield filter and show all icefields') + '">' + T('chip.icefield', 'Icefield:') + ' ' + cd + ' (' + nm + ') ✕</button>';
         top.hidden = false;
-        top.innerHTML = '<button type="button" class="site-clear" aria-label="Icefield: ' + cd + ' (' + nm + ') ✕ Clear the icefield filter and show all icefields">Icefield: ' + cd + ' (' + nm + ') ✕</button> ' +
-          '<a href="#list">Jump to its ' + fmt(base.filter(function (r) { return r[R.site] === state.site; }).length) + ' meteorites</a>';
+        top.innerHTML = '<button type="button" class="site-clear" aria-label="' + T('chip.icefield', 'Icefield:') + ' ' + cd + ' (' + nm + ') ✕ ' + T('chip.clear_aria', 'Clear the icefield filter and show all icefields') + '">' + T('chip.icefield', 'Icefield:') + ' ' + cd + ' (' + nm + ') ✕</button> ' +
+          '<a href="#list">' + TN('chip.jump', base.filter(function (r) { return r[R.site] === state.site; }).length, 'Jump to its {n} meteorite', 'Jump to its {n} meteorites') + '</a>';
       } else {
         chip.hidden = true; chip.textContent = '';
         top.hidden = true; top.textContent = '';
@@ -474,16 +477,16 @@
     FBI.loadMap = function () {
       if (loading) return loading;
       btn.hidden = true;
-      status.textContent = 'Loading the map…';
-      var slow = setTimeout(function () { status.textContent = 'The map is still loading. The lists below work without it.'; }, 10000);
+      status.textContent = T('map.loading', 'Loading the map…');
+      var slow = setTimeout(function () { status.textContent = T('map.still_loading', 'The map is still loading. The lists below work without it.'); }, 10000);
       loading = loadScript('js/map.js')
         .then(function () { clearTimeout(slow); status.textContent = ''; })
         .catch(function (e) {
           clearTimeout(slow);
           console.error(e);
           loading = null;
-          status.textContent = 'The map could not be loaded in this browser or network. The icefield list and the meteorite list below have the same information.';
-          btn.textContent = 'Try the map again';
+          status.textContent = T('map.load_failed', 'The map could not be loaded in this browser or network. The icefield list and the meteorite list below have the same information.');
+          btn.textContent = T('map.try_again', 'Try the map again');
           btn.hidden = false;
         });
       return loading;
@@ -491,8 +494,8 @@
     btn.addEventListener('click', FBI.loadMap);
     // The map loads on phones too (it is what people come for); only the browser's "Data Saver" setting keeps it behind a button.
     if (saveData) {
-      status.textContent = 'To keep this page light, the map is optional while Data Saver is on. The icefield list below shows where the meteorites were found.';
-      btn.textContent = 'Show map';
+      status.textContent = T('map.saver', 'To keep this page light, the map is optional while Data Saver is on. The icefield list below shows where the meteorites were found.');
+      btn.textContent = T('map.show', 'Show map');
       btn.hidden = false;
     } else {
       FBI.loadMap();

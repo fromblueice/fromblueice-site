@@ -12,7 +12,11 @@
 
   function el(id) { return document.getElementById(id); }
   function esc(s) { return escapeHtml(String(s)); }
-  function fmt(n) { return Number(n).toLocaleString('en'); }
+  function fmt(n) { return Number(n).toLocaleString(window.FBII18N ? FBII18N.locale : 'en'); }
+  function T(key, en, vars) { return window.t ? t(key, en, vars) : String(en); }
+  function TN(key, n, one, other, vars) { return window.tn ? tn(key, n, one, other, vars) : String(n === 1 ? one : other).replace('{n}', fmt(n)); }
+  function ORG_L(o, f) { return window.tOrg ? tOrg(o, f || 'label') : o[f || 'label']; }
+  function AREA(i) { return T('area.' + i, FBI.AREAS[i][0]); }
   function narrow() { return window.matchMedia && window.matchMedia('(max-width: 900px)').matches; }
   function calm() { return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; }
   function fmtMass(g) {
@@ -22,7 +26,7 @@
   }
   function nameHref(r) {
     var id = r[R.name].replace(/ /g, '');
-    return r[R.pb] ? 'meteorite/' + id + '.html' : 'meteorite/?id=' + encodeURIComponent(id);
+    return 'meteorite/' + encodeURIComponent(id);
   }
 
   /* ---------- state hooks used by browse.js (URL state, reset) ---------- */
@@ -121,50 +125,50 @@
     FBI.AREAS.forEach(function (a, i) {
       var ss = areaSites(i), n = 0;
       ss.forEach(function (d) { n += d.n; });
-      h += item('region', i, fs.region === i, '<span class="ft">' + esc(a[0]) + '</span><span class="fc">' + fmt(n) + '</span>', true,
+      h += item('region', i, fs.region === i, '<span class="ft">' + esc(AREA(i)) + '</span><span class="fc">' + fmt(n) + '</span>', true,
         n ? '' : ' disabled');
     });
-    cols.push(column('region', 'Region', h + '</ul>', 'Convenience groups of icefields, not official regions.'));
+    cols.push(column('region', T('finder.region', 'Region'), h + '</ul>', T('finder.region_note', 'Convenience groups of icefields, not official regions.')));
     // 2 Sites
     if (fs.region !== null) {
       h = '<ul>';
       areaSites(fs.region).sort(function (a, b) { return b.n - a.n; }).forEach(function (d) {
         h += item('site', d.k, state.site === d.k, '<span class="ft">' + esc(d.s.n) + ' <span class="mut">(' + esc(d.k) + ')</span></span><span class="fc">' + fmt(d.n) + '</span>', true);
       });
-      if (h === '<ul>') h += '<li class="fempty">No icefield in this region has meteorites under the current filters.</li>';
-      cols.push(column('site', 'Icefield', h + '</ul>'));
+      if (h === '<ul>') h += '<li class="fempty">' + T('finder.no_site_in_region', 'No icefield in this region has meteorites under the current filters.') + '</li>';
+      cols.push(column('site', T('col.icefield', 'Icefield'), h + '</ul>'));
     }
     // 3 Origin groups at the site, 4 meteorites
     if (state.site) {
       d = siteData(state.site);
       var sname = (FBI.D.sites[state.site] || {n: state.site}).n;
       if (!d) {
-        cols.push(column('org', 'Meteorite origin at ' + state.site, '<p class="fempty">No meteorites at ' + esc(sname) + ' match the current filters. Use All in the Meteorite origin section above.</p>'));
+        cols.push(column('org', T('finder.origin_at', 'Meteorite origin at {site}', {site: state.site}), '<p class="fempty">' + T('finder.no_met_at_site', 'No meteorites at {site} match the current filters. Use All in the Meteorite origin section above.', {site: esc(sname)}) + '</p>'));
       } else {
-        h = '<ul>' + item('org', '', fs.forg === null, '<span class="ft">All origins</span><span class="fc">' + fmt(d.n) + '</span>', true);
+        h = '<ul>' + item('org', '', fs.forg === null, '<span class="ft">' + T('finder.all_origins', 'All origins') + '</span><span class="fc">' + fmt(d.n) + '</span>', true);
         d.mix.slice().sort(function (a, b) { return b.n - a.n; }).forEach(function (x) {
-          h += item('org', x.o, fs.forg === x.o, '<span class="sw o-' + ORG[x.o].id + '" aria-hidden="true"></span><span class="ft">' + esc(ORG[x.o].label) + '</span><span class="fc">' + fmt(x.n) + '</span>', true);
+          h += item('org', x.o, fs.forg === x.o, '<span class="sw o-' + ORG[x.o].id + '" aria-hidden="true"></span><span class="ft">' + esc(ORG_L(ORG[x.o])) + '</span><span class="fc">' + fmt(x.n) + '</span>', true);
         });
-        cols.push(column('org', 'Meteorite origin at ' + state.site, h + '</ul>', 'What the meteorites came from: asteroid, Moon, Mars, and so on.'));
+        cols.push(column('org', T('finder.origin_at', 'Meteorite origin at {site}', {site: state.site}), h + '</ul>', T('finder.origin_note', 'What the meteorites came from: asteroid, Moon, Mars, and so on.')));
         var rows = siteRows(d), shown = Math.min(rows.length, PAGE + fs.more * PAGE);
         if (fs.met) {                                  // make sure the chosen meteorite is in the visible part of the list
           for (i = 0; i < rows.length; i++) if (rows[i][R.name].replace(/ /g, '') === fs.met) break;
           if (i < rows.length && i >= shown) { fs.more = Math.ceil((i + 1) / PAGE) - 1; shown = Math.min(rows.length, PAGE + fs.more * PAGE); }
         }
         // compact origin chips for phones (the origin column is hidden there)
-        var chips = '<p class="fchipl">Meteorite origin at ' + esc(state.site) + '</p><div class="fochips" role="group" aria-label="Meteorite origin at this icefield">' +
-          '<button type="button" class="fchip' + (fs.forg === null ? ' sel' : '') + '" data-col="org" data-key="" aria-pressed="' + (fs.forg === null) + '">All</button>' +
+        var chips = '<p class="fchipl">' + T('finder.origin_at', 'Meteorite origin at {site}', {site: esc(state.site)}) + '</p><div class="fochips" role="group" aria-label="' + T('finder.origin_at_aria', 'Meteorite origin at this icefield') + '">' +
+          '<button type="button" class="fchip' + (fs.forg === null ? ' sel' : '') + '" data-col="org" data-key="" aria-pressed="' + (fs.forg === null) + '">' + T('home.o_all', 'All') + '</button>' +
           d.mix.slice().sort(function (a, b) { return b.n - a.n; }).map(function (x) {
-            return '<button type="button" class="fchip' + (fs.forg === x.o ? ' sel' : '') + '" data-col="org" data-key="' + x.o + '" aria-pressed="' + (fs.forg === x.o) + '"><span class="sw o-' + ORG[x.o].id + '" aria-hidden="true"></span>' + esc(ORG[x.o].label) + ' ' + fmt(x.n) + '</button>';
+            return '<button type="button" class="fchip' + (fs.forg === x.o ? ' sel' : '') + '" data-col="org" data-key="' + x.o + '" aria-pressed="' + (fs.forg === x.o) + '"><span class="sw o-' + ORG[x.o].id + '" aria-hidden="true"></span>' + esc(ORG_L(ORG[x.o])) + ' ' + fmt(x.n) + '</button>';
           }).join('') + '</div>';
         h = chips + '<ul>';
         for (i = 0; i < shown; i++) {
           var r = rows[i], id = r[R.name].replace(/ /g, '');
           h += item('met', id, fs.met === id, '<span class="ft">' + esc(r[R.name]) + ' <span class="mut">' + esc(FBI.D.sub[r[R.sub]] || '') + '</span></span><span class="fc">' + fmtMass(r[R.mass]) + '</span>', true);
         }
-        h += '</ul>' + (shown < rows.length ? '<p><button type="button" class="fmore" data-col="more">Show ' + Math.min(PAGE, rows.length - shown) + ' more (' + fmt(rows.length - shown) + ' left)</button></p>' : '');
-        cols.push(column('met', fmt(rows.length) + (rows.length === 1 ? ' meteorite' : ' meteorites') + ' · ' + state.site, h,
-          'Heaviest first. Pick one for its card.'));
+        h += '</ul>' + (shown < rows.length ? '<p><button type="button" class="fmore" data-col="more">' + T('finder.show_more', 'Show {k} more ({left} left)', {k: Math.min(PAGE, rows.length - shown), left: fmt(rows.length - shown)}) + '</button></p>' : '');
+        cols.push(column('met', TN('count.meteorites', rows.length, '{n} meteorite', '{n} meteorites') + ' · ' + state.site, h,
+          T('finder.heaviest_first', 'Heaviest first. Pick one for its card.')));
       }
     }
     // 5 Meteorite card
@@ -186,7 +190,7 @@
     FBI.loadFinds().then(function (f) {
       var i = f.byRow[FBI.rowIndex(row)];
       if (i === undefined || p.getAttribute('data-pos') !== id) return;
-      p.innerHTML = 'Find position (approximate): ' + fmtLL(f.la[i], f.lo[i]) + '<br>' + findNoteHtml();
+      p.innerHTML = T('met.f_find_position', 'Find position (approximate)') + ': ' + fmtLL(f.la[i], f.lo[i]) + '<br>' + findNoteHtml();
       p.setAttribute('data-done', id);
     }).catch(function () { /* optional */ });
   }
@@ -194,29 +198,29 @@
   function cardHtml(r) {
     var o = ORG[r[R.org]], site = FBI.D.sites[r[R.site]] || {n: r[R.site]}, id = r[R.name].replace(/ /g, '');
     var nl = r[R.nl], vol = Math.floor(nl / 10), no = nl % 10;
-    var ref = nl ? originalRef(FBI.D, nl, r[R.page], r[R.match], (FBI.D.pg || {})[id], true) : 'No newsletter issue is recorded in the catalog.';
+    var ref = nl ? originalRef(FBI.D, nl, r[R.page], r[R.match], (FBI.D.pg || {})[id], true) : T('finder.no_issue', 'No newsletter issue is recorded in the catalog.');
     return '<dl class="fcard">' +
-      '<dt>Classification</dt><dd>' + esc(FBI.D.sub[r[R.sub]] || FBI.D.cls[r[R.cls]]) + '</dd>' +
-      '<dt>Meteorite origin</dt><dd><span class="sw o-' + o.id + '" aria-hidden="true"></span>' + esc(o.label) + '</dd>' +
-      '<dt>Found at</dt><dd>' + esc(site.n) + ' (' + esc(r[R.site]) + ')</dd>' +
-      '<dt>Collected</dt><dd>' + (r[R.year] || '—') + '</dd>' +
-      '<dt>Original mass</dt><dd>' + fmtMass(r[R.mass]) + '</dd>' +
-      '<dt>Newsletter</dt><dd>' + ref + (nl ? ' <a class="small" href="amn/site/index.html#' + vol + '-' + no + '">(same issue here)</a>' : '') + '</dd>' +
-      '</dl><p class="fpos small" data-pos="' + esc(id) + '"></p><p><a class="fopen" href="' + nameHref(r) + '">Open the full page for ' + esc(r[R.name]) + '</a></p>';
+      '<dt>' + T('col.classification', 'Classification') + '</dt><dd>' + esc(FBI.D.sub[r[R.sub]] || FBI.D.cls[r[R.cls]]) + '</dd>' +
+      '<dt>' + T('met.f_origin', 'Meteorite origin') + '</dt><dd><span class="sw o-' + o.id + '" aria-hidden="true"></span>' + esc(ORG_L(o)) + '</dd>' +
+      '<dt>' + T('met.f_found_at', 'Found at') + '</dt><dd>' + esc(site.n) + ' (' + esc(r[R.site]) + ')</dd>' +
+      '<dt>' + T('met.f_collected', 'Collected') + '</dt><dd>' + (r[R.year] || '—') + '</dd>' +
+      '<dt>' + T('met.f_original_mass', 'Original mass') + '</dt><dd>' + fmtMass(r[R.mass]) + '</dd>' +
+      '<dt>' + T('finder.newsletter', 'Newsletter') + '</dt><dd>' + ref + (nl ? ' <a class="small" href="amn/site/index.html#' + vol + '-' + no + '">(' + T('finder.same_issue_here', 'same issue here') + ')</a>' : '') + '</dd>' +
+      '</dl><p class="fpos small" data-pos="' + esc(id) + '"></p><p><a class="fopen" href="' + nameHref(r) + '">' + T('finder.open_full', 'Open the full page for {name}', {name: esc(r[R.name])}) + '</a></p>';
   }
 
   /* ---------- render ---------- */
   function crumbs(cols) {
     var parts = [];
-    if (fs.region !== null) parts.push(['region', FBI.AREAS[fs.region][0]]);
+    if (fs.region !== null) parts.push(['region', AREA(fs.region)]);
     if (state.site) parts.push(['site', state.site]);
-    if (state.site && fs.forg !== null) parts.push(['org', ORG[fs.forg].label]);
+    if (state.site && fs.forg !== null) parts.push(['org', ORG_L(ORG[fs.forg])]);
     if (fs.met && cols.some(function (c) { return c.id === 'card'; })) parts.push(['met', fs.met]);
-    var h = '<button type="button" class="fback" data-act="back"' + (parts.length ? '' : ' hidden') + '>‹ Back</button><ol>';
+    var h = '<button type="button" class="fback" data-act="back"' + (parts.length ? '' : ' hidden') + '>‹ ' + T('finder.back', 'Back') + '</button><ol>';
     parts.forEach(function (p, i) {
       h += '<li>' + (i < parts.length - 1 ? '<button type="button" class="fcr" data-act="crumb" data-lvl="' + p[0] + '">' + esc(p[1]) + '</button>' : '<span aria-current="location">' + esc(p[1]) + '</span>') + '</li>';
     });
-    h += '</ol>' + (parts.length ? '<button type="button" class="fclear" data-act="clear" aria-label="Clear the whole selection">✕ Clear</button>' : '');
+    h += '</ol>' + (parts.length ? '<button type="button" class="fclear" data-act="clear" aria-label="' + T('finder.clear_aria', 'Clear the whole selection') + '">✕ ' + T('finder.clear', 'Clear') + '</button>' : '');
     return h || '';
   }
 

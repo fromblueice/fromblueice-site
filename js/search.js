@@ -33,16 +33,16 @@
   function loadData() {
     if (docs && samples) return Promise.resolve();
     if (loading) return loading;
-    status('Loading search index…');
+    status(window.t ? t('amn.loading_index', 'Loading search index…') : 'Loading search index…');
     loading = Promise.all([fetchJSON(url('docs.json')), fetchJSON(url('samples.json'))])
       .then(function (pair) {
         docs = pair[0];
         samples = pair[1];
-        status(docs.length + ' text blocks loaded');
+        status(window.t ? t('amn.blocks_loaded', '{n} text blocks loaded', {n: docs.length}) : docs.length + ' text blocks loaded');
       })
       .catch(function (err) {
         loading = null;
-        status('Could not load search data');
+        status(window.t ? t('amn.search_failed', 'Could not load search data') : 'Could not load search data');
         console.error(err);
       });
     return loading;
@@ -57,7 +57,7 @@
     var keys = new Set([sid, alt, sid.replace(/^([A-Z]{3})(\d)/, '$1A$2')]);
     keys.forEach(function (k) {
       if (samples[k]) {
-        h += '<h3>Table rows for ' + escapeHtml(k) + '</h3><ul>' +
+        h += '<h3>' + (window.t ? t('amn.table_rows_for', 'Table rows for {id}', {id: escapeHtml(k)}) : 'Table rows for ' + escapeHtml(k)) + '</h3><ul>' +
           samples[k].map(function (x) {
             return '<li><a href="' + issueArchiveHref(x[0], 's-' + k) + '">' +
               escapeHtml(x[0]) + '</a> p.' + (x[1] != null ? x[1] : 'html') + ' – ' +
@@ -76,7 +76,7 @@
       if (idre ? idre.test(d.x) : terms.every(function (t) { return x.includes(t); })) hits.push(d);
       if (hits.length > 300) break;
     }
-    h += '<h3>Text matches: ' + hits.length + (hits.length > 300 ? '+' : '') + '</h3>';
+    h += '<h3>' + (window.t ? t('amn.text_matches', 'Text matches:') : 'Text matches:') + ' ' + hits.length + (hits.length > 300 ? '+' : '') + '</h3>';
     for (var j = 0; j < hits.length; j++) {
       d = hits[j];
       var xt = d.x;

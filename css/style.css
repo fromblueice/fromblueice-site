@@ -495,3 +495,11 @@ body.map .hdr-links a{white-space:normal}
   body.amn .issue-section a[target="_blank"]{display:inline-block;padding:13px 4px;margin:-13px 0}
   body.amn a[href$=".csv"]{display:inline-flex;align-items:center;min-height:44px}
 }
+
+/* Language switch (EN / FR), inserted by js/i18n.js into the page header */
+.langsw{display:inline-flex;align-items:center;white-space:nowrap}
+.langsw button{font:inherit;color:inherit;background:none;border:0;padding:0 .15em;cursor:pointer;text-decoration:underline;opacity:.8}
+.langsw button.on{font-weight:700;text-decoration:none;opacity:1;cursor:default}
+.langsw button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.langsw .sep{opacity:.7}
+body.amn nav .langsw{margin-left:.4em}

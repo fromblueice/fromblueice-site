@@ -16,6 +16,14 @@ FOOTER_TEXT = (
     "Natural Earth. Published as From Blue Ice. "
 )
 
+# Instagram profile (added 29 December 2026), in the footer of every page and in the page headers.
+INSTAGRAM_URL = "https://www.instagram.com/from.blue.ice/"
+
+
+def instagram_link():
+    return f'<a href="{INSTAGRAM_URL}" target="_blank" rel="noopener">Instagram</a>'
+
+
 CREDITS_HTML = (
     'Map credits: find positions by Tollenaar et al. 2022 (<a href="https://doi.org/10.1126/sciadv.abj8138" rel="noopener">paper</a>; '
     '<a href="https://doi.org/10.5281/zenodo.5749753" rel="noopener">data, doi:10.5281/zenodo.5749753</a>, CC BY 4.0), '
@@ -76,8 +84,8 @@ def format_date(value):
 def dates_html(meta=None):
     meta = meta or load_meta()
     return (
-        f'<p class="update-dates">Data last updated: {format_date(meta["data_updated"])}'
-        f' · Site updated: {format_date(meta["site_updated"])}</p>'
+        f'<p class="update-dates"><span data-i18n="footer.data_updated">Data last updated:</span> {format_date(meta["data_updated"])}'
+        f' · <span data-i18n="footer.site_updated">Site updated:</span> {format_date(meta["site_updated"])}</p>'
     )
 
 
@@ -89,10 +97,11 @@ def footer_html(root_href, include_dates=False, meta=None):
     if include_dates:
         parts.append(dates_html(meta))
     parts.append(
-        f'<p class="legal-footer">{FOOTER_TEXT}'
-        f'<a href="{about}">About &amp; sources</a></p>'
+        f'<p class="legal-footer"><span data-i18n="footer.legal">{FOOTER_TEXT.rstrip()}</span> '
+        f'<a href="{about}" data-i18n="footer.about">About &amp; sources</a> &middot; {instagram_link()}</p>'
     )
-    parts.append(f'<p class="legal-footer credits-footer">{CREDITS_HTML}<a href="{about}#map-credits">Full credits</a></p>')
+    parts.append(f'<p class="legal-footer credits-footer"><span data-i18n-html="footer.credits">{CREDITS_HTML.rstrip()}</span> '
+                 f'<a href="{about}#map-credits" data-i18n="footer.full_credits">Full credits</a></p>')
     return '<footer class="site-footer">' + "".join(parts) + "</footer>"
 
 

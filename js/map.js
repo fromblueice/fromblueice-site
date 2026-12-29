@@ -4,12 +4,15 @@
    Plain SVG, no map or chart library. */
 (function () {
   'use strict';
+  function T(key, en, vars) { return window.t ? t(key, en, vars) : String(en); }
+  function TN(key, n, one, other, vars) { return window.tn ? tn(key, n, one, other, vars) : String(n === 1 ? one : other).replace('{n}', fmt(n)); }
+  function ORG_L(o, f) { return window.tOrg ? tOrg(o, f || 'label') : o[f || 'label']; }
 
   var FBI = window.FBI, R = FBI.R, D = FBI.D, ORG = FBI.ORG, NORG = ORG.length;
   var M = D.map;                       // {w, h, img, inset, insetPx, box:[x0,y0,x1,y1], kmpx}
   var NS = 'http://www.w3.org/2000/svg';
   function el(id) { return document.getElementById(id); }
-  function fmt(n) { return Number(n).toLocaleString('en'); }
+  function fmt(n) { return Number(n).toLocaleString(window.FBII18N ? FBII18N.locale : 'en'); }
   function svgEl(name, attrs, parent) {
     var e = document.createElementNS(NS, name);
     for (var k in attrs) e.setAttribute(k, attrs[k]);
@@ -29,7 +32,7 @@
   var img = svgEl('image', {width: M.w, height: M.h, href: assetUrl(M.img)}, gView);
   img.setAttribute('preserveAspectRatio', 'none');
   img.addEventListener('error', function () {
-    el('mapstatus').textContent = 'The map image could not be loaded. The icefield list and the meteorite list below have the same information.';
+    el('mapstatus').textContent = T('map.image_failed', 'The map image could not be loaded. The icefield list and the meteorite list below have the same information.');
   });
   var gFinds = svgEl('g', {'class': 'finds', 'pointer-events': 'none', 'aria-hidden': 'true'}, svg);
   var gPlaces = svgEl('g', {'class': 'places', 'pointer-events': 'none', 'aria-hidden': 'true'}, svg);
@@ -80,12 +83,12 @@
   /* ---------- markers ---------- */
   function mixText(d) {
     return d.mix.map(function (x) {
-      return '<span class="sw o-' + ORG[x.o].id + '"></span>' + escapeHtml(ORG[x.o].label) + ': ' + fmt(x.n);
+      return '<span class="sw o-' + ORG[x.o].id + '"></span>' + escapeHtml(ORG_L(ORG[x.o])) + ': ' + fmt(x.n);
     }).join('<br>');
   }
   function siteLabel(d) {
-    return d.k + ', ' + d.s.n + ': ' + fmt(d.n) + ' meteorites, ' + fmt(Math.round(d.m / 10) / 100) + ' kg. ' +
-      d.mix.map(function (x) { return ORG[x.o].label + ': ' + fmt(x.n); }).join(', ') + '. Press Enter to list only this icefield.';
+    return d.k + ', ' + d.s.n + ': ' + TN('count.meteorites', d.n, '{n} meteorite', '{n} meteorites') + ', ' + fmt(Math.round(d.m / 10) / 100) + ' kg. ' +
+      d.mix.map(function (x) { return ORG_L(ORG[x.o]) + ': ' + fmt(x.n); }).join(', ') + '. ' + T('map.press_enter', 'Press Enter to list only this icefield.');
   }
   function arcPath(r, a0, a1) {
     var x0 = r * Math.sin(a0), y0 = -r * Math.cos(a0), x1 = r * Math.sin(a1), y1 = -r * Math.cos(a1);
@@ -171,11 +174,11 @@
       if (r[R.year] > 0) { if (r[R.year] < y0) y0 = r[R.year]; if (r[R.year] > y1) y1 = r[R.year]; }
     });
     var top = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; }).slice(0, 4);
-    tip.innerHTML = '<b>' + escapeHtml(d.s.n) + '</b> (' + escapeHtml(d.k) + ')<br>' + fmt(d.n) + ' meteorites · ' +
-      fmt(Math.round(d.m / 10) / 100) + ' kg' + (y1 ? '<br>Years: ' + y0 + '–' + y1 : '') +
-      '<br>' + mixText(d) + '<br><i>Top classes:</i> ' + top.map(function (t) { return escapeHtml(t) + ' ' + fmt(counts[t]); }).join(', ') +
+    tip.innerHTML = '<b>' + escapeHtml(d.s.n) + '</b> (' + escapeHtml(d.k) + ')<br>' + TN('count.meteorites', d.n, '{n} meteorite', '{n} meteorites') + ' · ' +
+      fmt(Math.round(d.m / 10) / 100) + ' kg' + (y1 ? '<br>' + T('map.years', 'Years:') + ' ' + y0 + '–' + y1 : '') +
+      '<br>' + mixText(d) + '<br><i>' + T('map.top_classes', 'Top classes:') + '</i> ' + top.map(function (t) { return escapeHtml(t) + ' ' + fmt(counts[t]); }).join(', ') +
       '<br><span class="tip-mut">Position: ' + escapeHtml(d.s.src === 'AMLAMP' ? 'AMLAMP, LPI Tech. Rep. 93-07, Table I' : 'SCAR Composite Gazetteer') +
-      ' (' + escapeHtml(d.s.ft) + '), the named feature, not the exact ice surface.' + (d.s.nt ? ' ' + escapeHtml(d.s.nt) + '.' : '') +
+      ' (' + escapeHtml(d.s.ft) + ')' + T('map.named_feature', ', the named feature, not the exact ice surface.') + (d.s.nt ? ' ' + escapeHtml(d.s.nt) + '.' : '') +
       '</span>';
     tip.style.display = 'block';
     var tw = tip.offsetWidth, th = tip.offsetHeight;
@@ -200,11 +203,11 @@
   function closePicker() { picker.hidden = true; picker.textContent = ''; }
   function openPicker(p, list) {
     hideTip();
-    picker.innerHTML = '<p>Several icefields are close together. Choose one:</p>' + list.map(function (c) {
+    picker.innerHTML = '<p>' + T('map.several_sites', 'Several icefields are close together. Choose one:') + '</p>' + list.map(function (c) {
       var d = c.m.d;
       return '<button type="button" data-k="' + escapeHtml(d.k) + '"><span class="sw o-' + ORG[d.rare].id + '" aria-hidden="true"></span>' +
         escapeHtml(d.k) + ' · ' + escapeHtml(d.s.n) + ' · ' + fmt(d.n) + '</button>';
-    }).join('') + '<button type="button" data-close="1" class="plainbtn">Close</button>';
+    }).join('') + '<button type="button" data-close="1" class="plainbtn">' + T('map.close', 'Close') + '</button>';
     picker.hidden = false;
     var pw = picker.offsetWidth, ph = picker.offsetHeight;
     picker.style.left = Math.max(4, Math.min(cw - pw - 4, p.x - pw / 2)) + 'px';
@@ -398,10 +401,10 @@
     if (e.n === 1) {
       var r = findInfo(e.k);
       h = '<b>' + escapeHtml(r[R.name]) + '</b><br>' + escapeHtml(D.sub[r[R.sub]] || D.cls[r[R.cls]]) + ' · ' + fmtMassG(r[R.mass]) +
-        (r[R.year] ? ' · ' + r[R.year] : '') + '<br><span class="sw o-' + ORG[r[R.org]].id + '"></span>' + escapeHtml(ORG[r[R.org]].label) +
-        '<br><span class="tip-mut">Find position approximate. Tollenaar et al. 2022, from Meteoritical Bulletin data. Click to open its card.</span>';
+        (r[R.year] ? ' · ' + r[R.year] : '') + '<br><span class="sw o-' + ORG[r[R.org]].id + '"></span>' + escapeHtml(ORG_L(ORG[r[R.org]])) +
+        '<br><span class="tip-mut">' + T('map.find_tip', 'Find position approximate. Tollenaar et al. 2022, from Meteoritical Bulletin data. Click to open its card.') + '</span>';
     } else {
-      h = '<b>' + fmt(e.n) + ' meteorites</b> close together<br><span class="tip-mut">Click to zoom in. Find positions are approximate (Tollenaar et al. 2022).</span>';
+      h = '<b>' + TN('count.meteorites', e.n, '{n} meteorite', '{n} meteorites') + '</b> ' + T('map.close_together', 'close together') + '<br><span class="tip-mut">' + T('map.click_zoom', 'Click to zoom in. Find positions are approximate (Tollenaar et al. 2022).') + '</span>';
     }
     tip.innerHTML = h; tip.style.display = 'block';
     var tw = tip.offsetWidth, th = tip.offsetHeight, x = e.px + e.r + 10, y = e.py - th / 2;
@@ -416,9 +419,9 @@
     if (s < maxS * 0.97) { zoomToPx(e.px, e.py, 2.6); return; }
     // already at the closest zoom: let the user choose among the meteorites there
     var list = e.m.slice(0, 8).map(function (k) { return {k: k, r: findInfo(k)}; });
-    picker.innerHTML = '<p>' + fmt(e.n) + ' meteorites at almost the same position. Choose one:</p>' + list.map(function (c) {
+    picker.innerHTML = '<p>' + TN('map.same_position', e.n, '{n} meteorite at almost the same position. Choose one:', '{n} meteorites at almost the same position. Choose one:') + '</p>' + list.map(function (c) {
       return '<button type="button" data-met="' + c.k + '"><span class="sw o-' + ORG[c.r[R.org]].id + '" aria-hidden="true"></span>' + escapeHtml(c.r[R.name]) + '</button>';
-    }).join('') + '<button type="button" data-close="1" class="plainbtn">Close</button>';
+    }).join('') + '<button type="button" data-close="1" class="plainbtn">' + T('map.close', 'Close') + '</button>';
     picker.hidden = false;
     var pw = picker.offsetWidth, ph = picker.offsetHeight;
     picker.style.left = Math.max(4, Math.min(cw - pw - 4, e.px - pw / 2)) + 'px';
@@ -483,7 +486,7 @@
      the map. A touch pointer is only captured once a second finger is down. */
   var ptrs = {}, npt = 0, moved = false, startPt = null, pinch0 = null, touchHintShown = false, lastScrollHint = 0;
   var hint = document.createElement('div'), hintTimer = 0;
-  hint.className = 'maphint'; hint.setAttribute('aria-hidden', 'true'); hint.textContent = 'Use two fingers to move the map';
+  hint.className = 'maphint'; hint.setAttribute('aria-hidden', 'true'); hint.textContent = T('map.two_fingers', 'Use two fingers to move the map');
   wrap.appendChild(hint);
   function showTouchHint() {
     hint.classList.add('on');
@@ -612,7 +615,7 @@
     else zoomAt(cw / 2, ch / 2, z === 'in' ? 1.6 : 1 / 1.6);
   });
   var AREAS = FBI.AREAS;
-  AREAS.forEach(function (a, i) { zsel.add(new Option(a[0], i)); });
+  AREAS.forEach(function (a, i) { zsel.add(new Option(T('area.' + i, a[0]), i)); });
   function zoomArea(i) {
     zsel.value = i === null || i === undefined ? '' : String(i);
     if (zsel.value === '') { reset(); return; }

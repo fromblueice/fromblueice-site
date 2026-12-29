@@ -14,7 +14,7 @@
     if (!bar || !tgl) return;
     bar.classList.toggle('collapsed', !open);
     tgl.setAttribute('aria-expanded', open ? 'true' : 'false');
-    tgl.textContent = open ? 'Hide origin and year filters' : 'Choose origins and years';
+    tgl.textContent = open ? (window.t ? t('mobile.hide_filters', 'Hide origin and year filters') : 'Hide origin and year filters') : (window.t ? t('home.obar_toggle', 'Choose origins and years') : 'Choose origins and years');
   }
   function apply() {
     var n = !mq || mq.matches;
