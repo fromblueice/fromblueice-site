@@ -324,5 +324,15 @@
   "seo.met_title": "{name} — {cls} — From Blue Ice",
   "seo.met_desc": "{name}: {cls}; {origin}. Found at {site} ({code}), Antarctica{collected}. Original mass {mass}. Catalog data with links to the original newsletter issue.",
   "seo.collected": ", collected {year}",
-  "seo.not_found_title": "Meteorite not found — From Blue Ice"
+  "seo.not_found_title": "Meteorite not found — From Blue Ice",
+  "years.slider_from": "First year (slider)",
+  "years.slider_to": "Last year (slider)",
+  "years.unknown": "Unknown year",
+  "list.sort": "Sort by",
+  "list.sort_name": "name",
+  "list.sort_site": "icefield",
+  "list.sort_year_desc": "year, newest first",
+  "list.sort_year_asc": "year, oldest first",
+  "list.sort_mass_desc": "mass, largest first",
+  "list.sort_mass_asc": "mass, smallest first"
 }

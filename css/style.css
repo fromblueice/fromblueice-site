@@ -503,3 +503,24 @@ body.map .hdr-links a{white-space:normal}
 .langsw button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 .langsw .sep{opacity:.7}
 body.amn nav .langsw{margin-left:.4em}
+
+/* Year-of-find range slider (two handles) next to the from/to year inputs. */
+body.map .year-slider{position:relative;flex:1 1 220px;max-width:360px;height:44px;--a:0%;--b:100%}
+body.map .year-slider::before,body.map .year-slider::after{content:"";position:absolute;left:0;right:0;top:20px;height:4px;border-radius:2px;background:#c9d3dc;pointer-events:none}
+body.map .year-slider::after{left:var(--a);right:calc(100% - var(--b));background:#2f5d7c}
+body.map .year-slider input[type=range]{position:absolute;left:0;top:0;width:100%;height:44px;margin:0;background:none;pointer-events:none;-webkit-appearance:none;appearance:none}
+body.map .year-slider input[type=range]::-webkit-slider-runnable-track{background:transparent;height:44px}
+body.map .year-slider input[type=range]::-moz-range-track{background:transparent;height:44px}
+body.map .year-slider input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;pointer-events:auto;width:28px;height:28px;border-radius:50%;background:#fff;border:3px solid #2f5d7c;box-shadow:0 1px 2px rgba(0,0,0,.25);cursor:pointer}
+body.map .year-slider input[type=range]::-moz-range-thumb{pointer-events:auto;width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid #2f5d7c;box-shadow:0 1px 2px rgba(0,0,0,.25);cursor:pointer}
+body.map .year-slider input[type=range]:focus-visible{outline:none}
+body.map .year-slider input[type=range]:focus-visible::-webkit-slider-thumb{outline:3px solid #c0392b;outline-offset:2px}
+body.map .year-slider input[type=range]:focus-visible::-moz-range-thumb{outline:3px solid #c0392b;outline-offset:2px}
+body.map .year-unknown{display:inline-flex;align-items:center;gap:6px;min-height:44px}
+body.map .year-unknown input{width:22px;height:22px}
+@media (max-width:900px){
+  body.map .year-slider{flex:1 1 100%;max-width:none}
+  body.map .year-slider input[type=range]::-webkit-slider-thumb{width:36px;height:36px}
+  body.map .year-slider input[type=range]::-moz-range-thumb{width:32px;height:32px}
+  body.map .obar.collapsed .obar-foot .year-slider,body.map .obar.collapsed .obar-foot .year-unknown{display:none}
+}

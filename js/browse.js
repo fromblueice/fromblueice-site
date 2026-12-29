@@ -53,8 +53,30 @@
     function allOrgs() { var o = {}; for (var i = 0; i < NORG; i++) o[i] = true; return o; }
     function orgCount() { var n = 0; for (var k in state.orgs) if (state.orgs[k]) n++; return n; }
 
-    var Y0 = 9999, Y1 = 0;
-    D.rows.forEach(function (r) { var y = r[R.year]; if (y > 0) { if (y < Y0) Y0 = y; if (y > Y1) Y1 = y; } });
+    /* Year of find: the catalog year; when it is missing, the season in the specimen number
+       (ALH 84001 -> 1984, LAR 06001 -> 2006; seasons 70-99 are 19xx, 00-69 are 20xx). 0 = unknown. */
+    var yearOf = new Map();
+    function seasonYear(name) {
+      var m = /^[A-Z]+\s*(\d{5,})$/.exec(String(name).toUpperCase());
+      if (!m) return 0;
+      var yy = +m[1].slice(0, 2);
+      return yy >= 70 ? 1900 + yy : 2000 + yy;
+    }
+    function findYear(r) {
+      var y = yearOf.get(r);
+      if (y === undefined) { y = +r[R.year] > 0 ? +r[R.year] : seasonYear(r[R.name]); yearOf.set(r, y); }
+      return y;
+    }
+    var Y0 = 9999, Y1 = 0, NUNKNOWN = 0;
+    D.rows.forEach(function (r) { var y = findYear(r); if (y > 0) { if (y < Y0) Y0 = y; if (y > Y1) Y1 = y; } else NUNKNOWN++; });
+    var yunk = el('yunk');
+    if (NUNKNOWN && yunk) el('yunk-label').hidden = false;
+    var yr0 = el('yr0'), yr1 = el('yr1'), slider = el('year-slider');
+    if (slider) {
+      [yr0, yr1].forEach(function (e) { e.min = Y0; e.max = Y1; });
+      slider.hidden = false;
+    }
+    function includeUnknown() { return !yunk || !NUNKNOWN || yunk.checked; }
     y0.value = Y0;
     y1.value = Y1;
 
@@ -104,7 +126,8 @@
       var rows = D.rows;
       for (var i = 0; i < rows.length; i++) {
         var r = rows[i];
-        if (r[R.year] < a || r[R.year] > b) continue;
+        var fy = findYear(r);
+        if (fy ? (fy < a || fy > b) : !includeUnknown()) continue;
         orgCounts[r[R.org]]++;
         if (state.orgs[r[R.org]]) base.push(r);
       }
@@ -117,7 +140,7 @@
           d = siteMap[k] = {k: k, s: D.sites[k] || {n: k, c: '', lat: 0, lon: 0}, n: 0, m: 0, v: [], cnt: range(NORG).map(function () { return 0; }), y0: 9999, y1: 0};
         }
         d.n++; d.m += r[R.mass]; d.v.push(r); d.cnt[r[R.org]]++;
-        var y = r[R.year];
+        var y = findYear(r);
         if (y > 0) { if (y < d.y0) d.y0 = y; if (y > d.y1) d.y1 = y; }
       });
       sites = Object.keys(siteMap).map(function (k) {
@@ -150,7 +173,7 @@
         '<td>' + escapeHtml(D.sub[r[R.sub]] || D.cls[r[R.cls]]) + '</td>' +
         '<td><span class="sw o-' + o.id + '" aria-hidden="true"></span>' + escapeHtml(ORG_L(o)) + '</td>' +
         (withSite ? '<td>' + escapeHtml(r[R.site]) + '</td>' : '') +
-        '<td class="num">' + (r[R.year] || '—') + '</td>' +
+        '<td class="num">' + (findYear(r) || '—') + '</td>' +
         '<td class="num">' + fmtMass(r[R.mass]) + '</td>' +
         '<td>' + issueLinks(D, r[R.nl], r[R.page], '', r[R.match], D.pg[r[R.name].replace(/ /g, '')]) + '</td></tr>';
     }
@@ -267,7 +290,7 @@
         sub: function (a, b) { return collator.compare(D.sub[a[R.sub]], D.sub[b[R.sub]]); },
         org: function (a, b) { return a[R.org] - b[R.org]; },
         site: function (a, b) { return collator.compare(a[R.site], b[R.site]); },
-        year: function (a, b) { return a[R.year] - b[R.year]; },
+        year: function (a, b) { var ya = findYear(a) || 9999, yb = findYear(b) || 9999; return ya - yb; },
         mass: function (a, b) { return a[R.mass] - b[R.mass]; }
       }[k];
       return rows.slice().sort(function (a, b) { return dir * f(a, b) || collator.compare(a[R.name], b[R.name]); });
@@ -368,10 +391,46 @@
     FBI.clearSite = function () { state.site = null; state.page = 0; update(); };
 
     /* ---------- URL state (hash, so it can be shared) ---------- */
+    /* The year range is also written as ?from=1980&to=1990 (and unknown=0), keeping ?lang= and the hash. */
+    function writeQuery() {
+      if (!history.replaceState) return;
+      try {
+        var u = new URL(location.href), q = u.searchParams;
+        if (+y0.value !== Y0) q.set('from', y0.value); else q.delete('from');
+        if (+y1.value !== Y1) q.set('to', y1.value); else q.delete('to');
+        if (NUNKNOWN && yunk && !yunk.checked) q.set('unknown', '0'); else q.delete('unknown');
+        if (state.sort !== 'name' || state.dir !== 1) { q.set('sort', state.sort); q.set('dir', state.dir > 0 ? 'asc' : 'desc'); }
+        else { q.delete('sort'); q.delete('dir'); }
+        var next = u.pathname + u.search + u.hash;
+        if (next !== location.pathname + location.search + location.hash) history.replaceState(null, '', next);
+      } catch (e) { /* URL API missing: hash state still works */ }
+    }
+    function readQuery() {
+      var q;
+      try { q = new URLSearchParams(location.search); } catch (e) { return; }
+      var f = q.get('from'), t = q.get('to');
+      if (f && /^\d{4}$/.test(f)) y0.value = Math.max(Y0, Math.min(Y1, +f));
+      if (t && /^\d{4}$/.test(t)) y1.value = Math.max(Y0, Math.min(Y1, +t));
+      if (+y0.value > +y1.value) { var tmp = y0.value; y0.value = y1.value; y1.value = tmp; }
+      if (yunk && q.get('unknown') === '0') yunk.checked = false;
+      var so = q.get('sort');
+      if (so && ['name', 'sub', 'org', 'site', 'year', 'mass'].indexOf(so) !== -1) {
+        state.sort = so;
+        state.dir = q.get('dir') === 'asc' ? 1 : q.get('dir') === 'desc' ? -1 : (so === 'year' || so === 'mass' ? -1 : 1);
+      }
+    }
+    function syncYears() {
+      if (!slider) return;
+      yr0.value = y0.value; yr1.value = y1.value;
+      var span = Math.max(1, Y1 - Y0);
+      slider.style.setProperty('--a', ((+y0.value - Y0) / span * 100) + '%');
+      slider.style.setProperty('--b', ((+y1.value - Y0) / span * 100) + '%');
+    }
     function writeHash() {
       var p = [];
       if (orgCount() !== NORG) p.push('o=' + range(NORG).filter(function (i) { return state.orgs[i]; }).map(function (i) { return ORG[i].id; }).join('.'));
       if (+y0.value !== Y0 || +y1.value !== Y1) p.push('y=' + y0.value + '-' + y1.value);
+      writeQuery();
       if (state.site) p.push('s=' + state.site);
       if (FBI.hashWrite) FBI.hashWrite(p);
       var h = p.length ? '#' + p.join('&') : '';
@@ -400,6 +459,8 @@
       state.orgs = allOrgs(); state.site = null; state.page = 0; state.open = {}; state.shown = {};
       if (FBI.finderReset) FBI.finderReset();
       y0.value = Y0; y1.value = Y1;
+      if (yunk) yunk.checked = true;
+      syncYears();
       state.q = ''; el('lq').value = '';
       if (!keepSearch) { state.gq = ''; el('gq').value = ''; }
       syncControls();
@@ -419,7 +480,53 @@
     });
 
     /* ---------- events ---------- */
-    [y0, y1].forEach(function (e) { e.addEventListener('change', function () { state.page = 0; update(); }); });
+    function clampYears(changed) {
+      var a = +y0.value, b = +y1.value;
+      if (!a) y0.value = a = Y0;
+      if (!b) y1.value = b = Y1;
+      y0.value = a = Math.max(Y0, Math.min(Y1, a));
+      y1.value = b = Math.max(Y0, Math.min(Y1, b));
+      if (a > b) { if (changed === y1) y0.value = b; else y1.value = a; }
+    }
+    [y0, y1].forEach(function (e) { e.addEventListener('change', function () { clampYears(e); syncYears(); state.page = 0; update(); }); });
+    if (slider) {
+      yr0.addEventListener('input', function () {
+        if (+yr0.value > +y1.value) yr0.value = y1.value;
+        y0.value = yr0.value; syncYears(); state.page = 0; update();
+      });
+      yr1.addEventListener('input', function () {
+        if (+yr1.value < +y0.value) yr1.value = y0.value;
+        y1.value = yr1.value; syncYears(); state.page = 0; update();
+      });
+    }
+    if (yunk) yunk.addEventListener('change', function () { state.page = 0; update(); });
+    var lsort = el('lsort');
+    function syncSort() {
+      if (!lsort) return;
+      var v = state.sort + ':' + (state.dir > 0 ? 1 : -1);
+      var has = Array.prototype.some.call(lsort.options, function (o) { return o.value === v; });
+      if (!has) {
+        var o = document.createElement('option');
+        o.value = v;
+        o.textContent = sortLabel(state.sort, state.dir);
+        o.setAttribute('data-extra', '1');
+        lsort.appendChild(o);
+      }
+      Array.prototype.slice.call(lsort.querySelectorAll('option[data-extra]')).forEach(function (o) { if (o.value !== v) o.remove(); else o.textContent = sortLabel(state.sort, state.dir); });
+      lsort.value = v;
+    }
+    function sortLabel(k, dir) {
+      var names = {name: T('col.name', 'Name'), sub: T('col.classification', 'Classification'), org: T('col.origin', 'Origin'), site: T('col.icefield', 'Icefield'), year: T('col.year', 'Year'), mass: T('col.mass', 'Mass')};
+      return names[k] + (dir > 0 ? ' ↑' : ' ↓');
+    }
+    if (lsort) lsort.addEventListener('change', function () {
+      var parts = lsort.value.split(':');
+      state.sort = parts[0]; state.dir = +parts[1];
+      state.page = 0;
+      syncSort();
+      refreshList();
+      writeQuery();
+    });
     el('lq').addEventListener('input', debounce(function () { state.q = el('lq').value; state.page = 0; refreshList(); }, 150));
     el('lsize').addEventListener('change', function () { state.size = +el('lsize').value; state.page = 0; renderList(); });
     el('lprev').addEventListener('click', function () { state.page--; renderList(); el('list-count').scrollIntoView({block: 'nearest'}); });
@@ -431,7 +538,9 @@
       if (state.sort === k) state.dir = -state.dir;
       else { state.sort = k; state.dir = (k === 'year' || k === 'mass') ? -1 : 1; }
       state.page = 0;
+      syncSort();
       refreshList();
+      writeQuery();
     });
     el('dl').addEventListener('click', function () {
       var MN = ['none', 'exact', 'ambiguous'];
@@ -441,20 +550,27 @@
           var mt = r[R.match] || 0, pgs = mt === 1 ? [r[R.page]] : (D.pg[r[R.name].replace(/ /g, '')] || []);
           var url = m && m[2] ? m[2] + (m[1] === 'pdf' && mt === 1 ? '#page=' + r[R.page] : '') : '';
           var issue = r[R.nl] ? Math.floor(r[R.nl] / 10) + ',' + (r[R.nl] % 10) : '';
-          return [r[R.name], r[R.site], D.cls[r[R.cls]], D.sub[r[R.sub]], ORG[r[R.org]].label, r[R.year], r[R.mass], issue, url, MN[mt], pgs.join(';')].map(csvCell).join(',');
+          return [r[R.name], r[R.site], D.cls[r[R.cls]], D.sub[r[R.sub]], ORG[r[R.org]].label, findYear(r) || '', r[R.mass], issue, url, MN[mt], pgs.join(';')].map(csvCell).join(',');
         }).join('\n');
       downloadCSV('antmet_filtered.csv', csv);
     });
     window.addEventListener('hashchange', function () {
       state.orgs = allOrgs(); state.site = null; y0.value = Y0; y1.value = Y1; state.page = 0;
+      if (yunk) yunk.checked = true;
       if (FBI.finderReset) FBI.finderReset();
       readHash();
+      readQuery();
+      syncYears();
+      syncSort();
       syncControls();
       update();
     });
 
     readHash();
+    readQuery();
     syncControls();
+    syncYears();
+    syncSort();
     update();
     setupMap();
   }

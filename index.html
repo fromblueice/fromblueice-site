@@ -61,6 +61,9 @@
   <ul id="origins" class="ochips" aria-labelledby="origin-h"></ul>
   <div class="obar-foot">
     <label><span data-i18n="home.years">Years</span> <input id="y0" class="year-input" type="number" aria-label="First year" data-i18n-attrs="aria-label:home.first_year"> &ndash; <input id="y1" class="year-input" type="number" aria-label="Last year" data-i18n-attrs="aria-label:home.last_year"></label>
+    <div class="year-slider" id="year-slider" hidden><input type="range" id="yr0" step="1" aria-label="First year (slider)" data-i18n-attrs="aria-label:years.slider_from"><input type="range" id="yr1" step="1" aria-label="Last year (slider)" data-i18n-attrs="aria-label:years.slider_to"></div>
+    <label class="year-unknown" id="yunk-label" hidden><input type="checkbox" id="yunk" checked> <span data-i18n="years.unknown">Unknown year</span> <span class="mut small" id="yunk-n"></span></label>
+    
     <p id="osum" class="osum" aria-live="polite"></p>
     <p id="site-top" class="sitechip" hidden></p>
   </div>
@@ -147,6 +150,7 @@
   <div id="site-chip" class="chips" hidden></div>
   <div class="listbar">
     <label class="only-wide"><span data-i18n="home.name_or_class">Name or classification</span> <input id="lq" type="search" placeholder="e.g. ALH 84001 or eucrite" data-i18n-attrs="placeholder:home.name_or_class_ph" autocomplete="off"></label>
+    <label><span data-i18n="list.sort">Sort by</span> <select id="lsort"><option value="name:1" data-i18n="list.sort_name">name</option><option value="sub:1" data-i18n="col.classification">Classification</option><option value="org:1" data-i18n="col.origin">Origin</option><option value="site:1" data-i18n="list.sort_site">icefield</option><option value="year:-1" data-i18n="list.sort_year_desc">year, newest first</option><option value="year:1" data-i18n="list.sort_year_asc">year, oldest first</option><option value="mass:-1" data-i18n="list.sort_mass_desc">mass, largest first</option><option value="mass:1" data-i18n="list.sort_mass_asc">mass, smallest first</option></select></label>
     <label><span data-i18n="home.rows">Rows</span> <select id="lsize"><option>25</option><option selected>50</option><option>100</option><option>250</option></select></label>
     <button type="button" id="dl" data-i18n="home.download_filtered">Download filtered CSV</button>
   </div>

@@ -329,5 +329,15 @@
   "seo.met_title": "{name} — {cls} — From Blue Ice",
   "seo.met_desc": "{name} : {cls} ; {origin}. Trouvée à {site} ({code}), Antarctique{collected}. Masse d’origine : {mass}. Données du catalogue avec des liens vers le numéro original de la newsletter.",
   "seo.collected": ", collectée en {year}",
-  "seo.not_found_title": "Météorite introuvable — From Blue Ice"
+  "seo.not_found_title": "Météorite introuvable — From Blue Ice",
+  "years.slider_from": "Première année (curseur)",
+  "years.slider_to": "Dernière année (curseur)",
+  "years.unknown": "Année inconnue",
+  "list.sort": "Trier par",
+  "list.sort_name": "nom",
+  "list.sort_site": "champ de glace",
+  "list.sort_year_desc": "année, de la plus récente à la plus ancienne",
+  "list.sort_year_asc": "année, de la plus ancienne à la plus récente",
+  "list.sort_mass_desc": "masse, de la plus grande à la plus petite",
+  "list.sort_mass_asc": "masse, de la plus petite à la plus grande"
 }
