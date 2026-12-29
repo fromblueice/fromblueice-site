@@ -1,0 +1,39 @@
+{
+  "comment": "Third-party material that must not be reproduced on issue pages or in docs.json. Used by amn/build.py and amn/third_party.py. type=pages drops extracted text for those PDF pages; type=pattern replaces a caption or excerpt with the notice.",
+  "notice_pdf": "Third-party material, not reproduced here — see the original issue, page {page}.",
+  "notice_html": "Third-party material, not reproduced here — see the original issue.",
+  "items": [
+    {
+      "id": "v09n2-geotimes-lipschutz",
+      "issue": "v09n2",
+      "type": "pages",
+      "pages": [32, 33, 34],
+      "link_page": 32,
+      "reason": "Reprinted article: Lipschutz, Michael E. (1985). Unique meteorites attract researchers. Geotimes, November 1985."
+    },
+    {
+      "id": "v46n2-maxar-fig4",
+      "issue": "v46n2",
+      "type": "pattern",
+      "pattern": "Figure 4\\.\\s*Progress map of Davis-Ward icefields\\..*?Imagery © 2021 Maxar\\.",
+      "reason": "Caption for satellite imagery (Imagery © 2021 Maxar) in Program News.",
+      "original_url": "https://curator.jsc.nasa.gov/antmet/amn/amnsep23/ProgramNews.cfm"
+    },
+    {
+      "id": "v46n2-maxar-fig5",
+      "issue": "v46n2",
+      "type": "pattern",
+      "pattern": "Figure 5\\.\\s*Satellite mosaic showing both the Dominion Range Main icefield and the Davis Ward icefields\\..*?Imagery © 2019 Maxar\\.",
+      "reason": "Caption for satellite mosaic (Imagery © 2019 Maxar) in Program News.",
+      "original_url": "https://curator.jsc.nasa.gov/antmet/amn/amnsep23/ProgramNews.cfm"
+    },
+    {
+      "id": "v49n1-maxar-fig1",
+      "issue": "v49n1",
+      "type": "pattern",
+      "pattern": "Figure 1\\.\\s*Satellite image of the DOM Main icefield \\(light blue\\)\\..*?Imagery © 2021 Maxar; provided by the Polar Geospatial Center-PGC\\)\\.",
+      "reason": "Caption for satellite image (Imagery © 2021 Maxar; Polar Geospatial Center) in Program News.",
+      "original_url": "https://curator.jsc.nasa.gov/antmet/amn/amnmay26/ProgramNews.cfm"
+    }
+  ]
+}

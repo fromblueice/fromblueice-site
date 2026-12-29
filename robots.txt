@@ -1,0 +1,24 @@
+# Be polite: index the pages, do not bulk-download the large JSON/CSV indexes.
+# Aggressive crawlers that ignore this still need rate limits at the host
+# (see nginx-security-headers.conf).
+
+User-agent: *
+Allow: /
+Disallow: /data.json
+Disallow: /antmet_clean.csv
+Disallow: /amn/site/data/
+Disallow: /amn/site/issues-data/
+Disallow: /meteorite-data/
+Disallow: /meteorite/?id=
+Crawl-delay: 10
+
+# Raw source dumps are not part of the public site.
+Disallow: /antmet_raw.json
+Disallow: /raw_all.json
+Disallow: /sites_raw.json
+Disallow: /years_raw.json
+Disallow: /amn/pdf/
+Disallow: /amn/extracted/
+Disallow: /amn/html/
+
+Sitemap: https://fromblueice.com/sitemap.xml

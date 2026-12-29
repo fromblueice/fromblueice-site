@@ -1,0 +1,2780 @@
+{
+ "volume": "47",
+ "number": "1",
+ "month": "March",
+ "year": "2024",
+ "sections": [
+  {
+   "title": "Program News",
+   "url": "https://curator.jsc.nasa.gov/antmet/amn/amnmar24/ProgramNews.cfm",
+   "text": "Volume 47 No. 1 \u2013 March 2024\r\n\n  Program News\n\n  Curator Comments\n\n  Kevin Righter, NASA-JSC\n\n\tThis newsletter announces the availability of 125 new meteorites collected from the 2018-19 ANSMET season in the Dominion Range (DOM), as well as one new chondrite from the Allan Hills (ALH).  The latter was recovered in 2022-23 season by the COLDEX group operating in the Allan Hills region.  We extend our thanks to Jacob Morgan of Scripps Institution of Oceanography for providing detailed information on this find and ensuring its safe transport to McMurdo and on to JSC.  New samples in the newsletter include a CR2 chondrite, several low-grade ordinary chondrites (L3.5 and L3.6), and a brecciated eucrite.  In addition to these new samples, we announce the reclassification or pairing updates for many samples in our collection, including many HEDs from the Miller Range.\r\n\n   Reclassification and pairing updates\n\n\tBased on newly available data, or data acquired since initial classification, we re-classify the following samples.  More detailed information, references upon which the change is based, are in notes following this table in the order of appearance of samples in the table.\r\n\n\tTable 1: Reclassification information for some achondrites and chondrites\n\n\tSample\t\r\n\tOriginal classification\t\r\n\tAMN\t\r\n\tNew classification\t\r\n\treferences\t\r\n\n\tAchondrites\n\n\tMIL 07665\n\n\tHowardite\n\n\t32,1\n\n\tDiogenite\n\n\t[1]\n\n\tMIL 090153\n\n\tHowardite\n\n\t34,2\n\n\tEucrite (Brecciated)\n\n\t[1]\n\n\tMIL 07009\n\n\tHowardite\n\n\t31,2\n\n\tEucrite (Brecciated)\n\n\t[1]\n\n\tMIL 11294\n\n\tHowardite\n\n\t36,1\n\n\tEucrite (Brecciated)\n\n\t[1]\n\n\tMIL 07664\n\n\tHowardite\n\n\t32,1\n\n\tEucrite (Brecciated)\n\n\t[1]\n\n\tMIL 05062\n\n\tHowardite\n\n\t30,1\n\n\tEucrite (Brecciated)\n\n\t[1]\n\n\tMIL 05085\n\n\tHowardite\n\n\t29,2\n\n\tEucrite (Brecciated)\n\n\t[1]\n\n\tMIL 05165\n\n\tHowardite\n\n\t30,1\n\n\tEucrite (Brecciated)\n\n\t[1] and petrogr.\n\n\tMIL 090640\n\n\tHowardite\n\n\t35,2\n\n\tEucrite (Brecciated)\n\n\t[1] and petrogr.\n\n\tMIL 07006\n\n\tLunar Anorth. Breccia\n\n\t31,2; 33,1\n\n\tLunar Polymict Anorthositic Regolith Breccia\n\n\tAdded polymict to reflect the presence of minor basaltic and major anorthositic clasts as well as glassy spherules in the matrix [7].\n\n\tMIL 13317\n\n\tLunar Anorth. Breccia\n\n\t38,2\n\n\tLunar Polymict Regolith Breccia\n\n\tDropped the anorthositic intensifier and added polymict to reflect the presence of subequal basaltic and anorthositic clasts.  Added regolith to name consistent with glassy matrix    [8].\n\n\tMIL 090036\n\n\tLunar Anorth. Breccia\n\n\t33,2\n\n\tLunar Anorthositic Regolith Breccia\n\n\tRevised the name based on glassy    spherules reported in matrix (i.e., regolithic) [9]. Unpaired due to    composition and CRE ages [10,11].\n\n\tMIL 090034, MIL 090070, MIL 090075\n\n\tLunar Anorth. Breccia\n\n\t33,2\n\n\tLunar Anorthositic Regolith Breccia\n\n\tPaired these three based on CRE ages    and composition, and revised the name based on glassy spherules reported in    matrix (i.e., regolithic) [9,10,11]\n\n\tChondrites\n\n\tLAR 12156\n\n\tEH3\n\n\t40,1\n\n\tEL3\n\n\t[2] and new analyses.\n\n\tDOM 18071\n\n\tCM2\n\n\t42,2\n\n\tCO3.05\n\n\tNew oxygen and EMPA analyses (see notes    below)\n\n\tSZA 12431\n\n\tCO3\n\n\t36,2\n\n\tCM2\n\n\tNew oxygen and petrographic analyses    (see notes below)\n\n\tMIL 090001\n\n\tCR2\n\n\t33,2; 35,1\n\n\tC2 ungrouped\n\n\tCombination of geochemical and    petrographic information ([3]-[6] and see notes below)\n\n\tDOM 10900\n\n\tCO3\n\n\tCO3.05\n\n\tBased on [12]; Type II olivine Cr    contents, CRE ages, and H, C, N bulk and isotopic compositions.\n\n\tDOM 14359\n\n\tCO3\n\n\tCO3.05\n\n\t\u201c\n\n\tDOM 18070\n\n\tCO3\n\n\tCO3.05\n\n\t\u201c\n\n\tDOM 08004 and pairs\n\n\tCO3\n\n\tCO3.05\n\n\t\u201c\n\n\tDOM 18286\n\n\tCO3\n\n\tCO3.2\n\n\t\u201c\n\n\tDOM 19034\n\n\tCO3\n\n\tCO3.2\n\n\t\u201c\n\n\tMIL 07099 and pairs\n\n\tCO3\n\n\tCO3.05\n\n\t\u201c\n\n\tMIL 11069 and pairs\n\n\tCO3\n\n\tCO3.15\n\n\t\u201c\n\n\t[1] Welten, K. et al. (2024) Terrestrial Ages and Pairing of HEDs from the Miller Range Icefields, Antarctica. LPSC abstract. 55th Lunar and Planetary Science Conference, #1295.\r\n\n\t[2] Anzures, B. (2021) Volatiles and Redox in Mercury and Chondritic Parent Bodies: Insights from Experiments and Laboratory Analyses of Meteorites, Ph.D. Thesis. Brown University.\r\n\n\t[3] Abreu, N. M. (2016) Why is it so difficult to classify Renazzo-type (CR) carbonaceous chondrites? - Implications from TEM observations of matrices for the sequences of aqueous alteration. Geochimica et Cosmochimica Acta, 194, 91-122.\r\n\n\t[4] Alexander, C. M., and Bowden, R. (2018) Lewis Cliff (LEW) 85332 and Miller Range (MIL) 090001, a New Grouplet that is Distinct from the CR Chondrites? Meteoritics & Planetary Science Supplement 81: 6063.\r\n\n\t[5] Keller, L. P., McKeegan, K. D., and Shard, Z. D. (2012) The Oxygen Isotopic Composition of MIL 090001: A CR2 Chondrite with Abundant Refractory Inclusions. 43rd Lunar and Planetary Science Conference, abstract #2065.\r\n\n\t[6] Prestgard, T., Beck, P., Bonal, L., Eschrig, J., Gattacceca, J., Sonzogni, C., & Kr\u00e4mer Ruggiu, L. (2023) The parent bodies of CR chondrites and their secondary history. Meteoritics & Planetary Science, 58(8), 1117-1148.\r\n\n\t[7] Joy, K. H., Crawford, I. A., & Snape, J. F. (2010) Lunar Meteorite Miller Range 07006: Petrography and VLT Basalt Clast Inventory. In 41st Annual Lunar and Planetary Science Conference (No. 1533, p. 1793).  \r\n\n\t[8] Curran, N. M., Joy, K. H., Snape, J. F., Pernet-Fisher, J. F., Gilmour, J. D., Nemchin, A. A., ... & Burgess, R. (2019) The early geological history of the Moon inferred from ancient lunar meteorite Miller Range 13317. Meteoritics & Planetary Science, 54(7), 1401-1430.  \r\n\n\t[9] Calzada-Diaz, A., Joy, K. H., Crawford, I. A., & Strekopytov, S. (2017) The petrology, geochemistry, and age of lunar regolith breccias Miller Range 090036 and 090070: Insights into the crustal history of the Moon. Meteoritics & Planetary Science, 52(1), 3-23.\r\n\n\t[10] Nishiizumi, K., & Caffee, M. W. (2013) Relationships among six lunar meteorites from Miller Range, Antarctica based on cosmogenic radionuclides. In 44th Annual Lunar and Planetary Science Conference (No. 1719, p. 2715).\r\n\n\t[11] Zeigler, R. A., & Korotev, R. L. (2016) Petrography and Geochemistry of Lunar Meteorite Miller Range 13317. In 47th Annual Lunar and Planetary Science Conference (No. 1903, p. 2554).\r\n\n\t[12] Righter, K. et al. (2024) Pairing relations within CO3 chondrites recovered at the Dominion Range and Miller Range, Transantarctic mountains: Constraints from chondrule olivines, noble gas, and H, C, N bulk and isotopic compositions. Meteoritics and Planetary Science 59; https://doi.org/10.1111/maps.14146.\r\n\nDetailed notes for reclassification or pairing updates:\n\nMiller Range HEDs [1]\n\nReclassifications:\n\n\tBased on new data and observations from several Miller Range HEDs we are proposing re-classifications as follows:\r\n\n\tMIL 07665 has a low POEM value (percentage of eucrite material) similar to other MIL diogenites ~ 12 [1].  \r\n\n\tMIL 090153 has a high POEM value > 88, within the range of eucrites.\r\n\n\tMIL 07009 has a high POEM ~ 90, within the range of eucrites.\r\n\n\tMIL 11294 is a breccia and has petrography dominated by eucrite clasts.\r\n\n\tMIL 07664 is a breccia and has petrography dominated by eucrite clasts.\r\n\n\tMIL 05062 and MIL 05085 have high POEM values, within the range of eucrites; MIL 05165, MIL 090640, and MIL 15428 have identical petrography to MIL 05062 and MIL 05085.   Pairing: All five of these can be paired based on combination of terrestrial ages, find location, and petrographic textures.\r\n\nPairing updates:\n\n\tMIL 11041, 11291, 13079, and 15080 all paired based on young ages for 11291 and 15080, as well as identical textures and mineralogy of MIL 11041 and MIL 13079 to these two.\r\n\n\tMIL 07003, MIL 07613 (4 - 090105, 090106, 090107), MIL 090159 (3 - 090220, 090221), MIL 090112 (7 - 090291, 11099, 11201, 11202, 11204, 11205), MIL 11197, MIL 11198, and MIL 11199.  Combination of these three diogenite pairing groups as well as four previously unpaired masses to form a new large 18 member pairing group of diogenites MIL 07003; based on terrestrial ages, compositions, find locations, and petrographic textures.\n\n\tMIL 090995, MIL 03368, MIL 15309, and MIL 07001 all remain unpaired due to their distinct or unique characteristics.\r\n\nChondrites:\n\nLAR 12156 [2]\n\n\tLAR 12156 was classified in AMN 40, no. 1 as an EH3 chondrite.  Analyses originally reported for the FeNi metal phases included 3 wt% Si.  Brendan Anzures received a thin section of LAR 12156 and carried out a detailed study of the metal and sulfide phases and found that the metal contained < 1.4 wt% Si, and in the range of EL chondrites [2].  In addition, Anzures found alabandite to be present in the section which is also more consistent with classification as an EL chondrite (niningerite being more common in EH3) [2].  Smithsonian Antarctic meteorite curator Corrigan re-analyzed LAR 12156 metal grains for this newsletter and found the FeNi to contain 1.4 wt% Si (average of 10 analyses).  Based on the observations of Anzures and the follow-up analyses of Corrigan, we now re-classify LAR 12156 as an EL3 chondrite.\r\n\nMIL 090001\n\nMIL 090001 was classified as a CV2, then reclassified as a CR2.  It has some affinity to CR chondrites including bulk composition and oxygen isotopes but details of its petrography and geochemistry are inconsistent with CR.  Thus, even since the new classification there are lingering doubts about this sample being a CR chondrite, including the degree of aqueous alteration, the presence of more CAIs than a typical CR, and the bulk and isotopic H, C, and N compositions.  For this reason we will re-classify this sample as ungrouped C2.\r\n\nDOM 18071\n\nOxygen isotopes (Table 2), Cr in Type II chondrule olivines, and hand specimen characteristics all suggest a possible pairing with DOM 10900 or DOM 18070, both of which are CO 3.05.  DOM 18071 has Cr2O3 = 0.36 wt.% (\u03c3 = 0.07) for 43 analyses on olivines from Type II FeO-rich chondrules in section DOM 08071 ,5.  A pairing between these several samples could be the focus of a future effort, but they are currently not paired to be conservative.    DOM 18071 is re-classified here from CM to CO.\r\n\nSZA 12431\n\nOxygen isotopes (Table 2) and overall petrography (high matrix, rare chondrules) both indicate re-classification from CO to CM chondrite is in order.\r\n\nNew oxygen data for some carbonaceous chondrites\n\nA new analytical capability at ARES has allowed us to measure oxygen isotopic values in Antarctic meteorite samples as an aid in classification.  Triple-oxygen-isotope compositions were measured using a laser fluorination system and Isotope Ratio Mass Spectrometer (MAT 253) located at JSC. The laser fluorination system was designed in-house and uses BrF5 as a reactant for quantitative conversion of silicates and oxides to oxygen gas (O2) and fluoride byproducts. The line contains an automated cryogenic and GC purification system for removing trace contaminated from the produced O2. Oxygen isotope results are reported on the VSMOW2-VSLAP scale. Inter-sample reproducibility (1\u03c3) for isotopically homogenous standards is \u00b10.008\u2030 or better for \u03b4'17O and \u00b10.1\u2030 or better for \u03b418O. The primary anchoring standard used is UWG-2 (Valley et al. 1995) run routinely with the accepted composition of \u03b418O = 5.750\u2030 and \u0394'17O(0.5305) = -0.06\u2030 (Sharp and Wostbrock, 2021). Regular analysis of additional standards including purified Air-O2, NBS-28, UNM-SCO and various VSMOW2-VSLAP calibrated internal standards indicate a lack of significant scale distortion over a >30\u2030 range for the JSC IRMS setup.\r\n\nAs initial test analyses, we measured three CO chondrites whose classification is of highest confidence - DOM 08004, MIL 05013, and MIL 090010 (Table 2).  For all three samples the new (duplicate) analyses are in excellent agreement with previous values published by [1].  In addition to these, we measured oxygen isotopes for eight additional samples for which classification seemed less confident based on fraction of matrix, chondrule abundance, or magnetic susceptibility values.   For most samples the oxygen data supported the original classification and so no changes are necessary (Table 2).  However, the following samples yielded values that suggest a need to re-classify: (a) DOM 18071 has lower \u03b417O and \u03b418O values than the field of CM chondrites, suggesting it should be a CO chondrite; (b) SZA 12431 has higher \u03b417O and \u03b418O values than the field of CO chondrites, suggesting it should instead be a CM chondrite.   The other five samples remain classified as originally - MIL 090134, MIL 090233, and SZA 12432 are all CO chondrites, and MIL 13137 and MIL 13322 are both CM chondrites.\r\n\nValley, J.W., Kitchen, N., Kohn, M.J., Niendorf, C.R., & Spicuzza, M.J. (1995) UWG-2, a garnet standard for oxygen isotope ratios: strategies for high precision and accuracy with laser heating. Geochimica et Cosmochimica Acta 59, 5223-5231.\r\n\nSharp, Z.D., & Wostbrock, J.A. (2021) Standardization for the triple oxygen isotope system: Waters, silicates, carbonates, air, and sulfates. Reviews in Mineralogy and Geochemistry 86, 179-196.\r\n\nTable 2: Oxygen isotope measurements on Antarctic meteorites\n\n\tSample\t\r\n\t\u03b417O\t\r\n\t\u03b418O\t\r\n\t\u039417O\t\r\n\n\tDOM 08004, 20\t\r\n\t-7.001\u2030\t\r\n\t-3.879\u2030 \t\r\n\t-4.984\u2030 \t\r\n\n\tDOM 08004,20\t\r\n\t-6.865\u2030 \t\r\n\t-3.735\u2030 \t\r\n\t-4.923\u2030 \t\r\n\n\tLiterature [1]\t\r\n\t-6.89 \t\r\n\t-4.14 \t\r\n\t-4.74 \t\r\n\n\tMIL 05013, 37\t\r\n\t-8.524\u2030 \t\r\n\t-5.673\u2030 \t\r\n\t-5.574\u2030 \t\r\n\n\tMIL 05013,37\t\r\n\t-6.918\u2030 \t\r\n\t-4.299\u2030 \t\r\n\t-4.682\u2030 \t\r\n\n\tLiterature [1]\t\r\n\t-7.65 \t\r\n\t-5.35 \t\r\n\t-4.87 \t\r\n\n\tMIL 090010, 48\t\r\n\t-7.490\u2030 \t\r\n\t-4.943\u2030 \t\r\n\t-4.919\u2030 \t\r\n\n\tMIL 090010, 48\t\r\n\t-7.000\u2030 \t\r\n\t-4.405\u2030 \t\r\n\t-4.710\u2030 \t\r\n\n\tLiterature [1]\t\r\n\t-7.26 \t\r\n\t-4.73 \t\r\n\t-4.8 \t\r\n\n\tDOM 10900, 19\t\r\n\t-7.553\u2030 \t\r\n\t-5.487\u2030 \t\r\n\t-4.700\u2030 \t\r\n\n\tDOM 10900,19\t\r\n\t-6.599\u2030 \t\r\n\t-3.987\u2030 \t\r\n\t-4.526\u2030 \t\r\n\n\tDOM 10900 ,21\t\r\n\t-6.302\u2030\t\r\n\t-3.952\u2030\t\r\n\t-4.247\u2030\t\r\n\n\tDOM 18071, 11\t\r\n\t-5.955\u2030 \t\r\n\t-3.173\u2030 \t\r\n\t-4.305\u2030 \t\r\n\n\tDOM 18071, 11\t\r\n\t-7.173\u2030 \t\r\n\t-4.208\u2030 \t\r\n\t-4.985\u2030 \t\r\n\n\tMIL 090134, 6\t\r\n\t-7.406\u2030 \t\r\n\t-5.663\u2030 \t\r\n\t-4.461\u2030 \t\r\n\n\tMIL 090134,6\t\r\n\t-9.385\u2030 \t\r\n\t-7.700\u2030 \t\r\n\t-5.381\u2030 \t\r\n\n\tMIL 090233 ,6\t\r\n\t-6.468\u2030 \t\r\n\t-4.426\u2030 \t\r\n\t-4.167\u2030 \t\r\n\n\tMIL 090233,6\t\r\n\t-7.193\u2030 \t\r\n\t-4.977\u2030 \t\r\n\t-4.605\u2030 \t\r\n\n\tMIL 13137 ,4\t\r\n\t-2.458\u2030\t\r\n\t0.610\u2030\t\r\n\t-2.775\u2030\t\r\n\n\tMIL 13137, 4\t\r\n\t-2.084\u2030 \t\r\n\t1.038\u2030 \t\r\n\t-2.624\u2030 \t\r\n\n\tMIL 13322, 4\t\r\n\t3.558\u2030 \t\r\n\t9.608\u2030 \t\r\n\t-1.438\u2030 \t\r\n\n\tMIL 13322,4\t\r\n\t3.553\u2030\t\r\n\t9.577\u2030\t\r\n\t-1.427\u2030\t\r\n\n\tSZA 12431, 12\t\r\n\t-2.875\u2030 \t\r\n\t3.535\u2030 \t\r\n\t-4.714\u2030 \t\r\n\n\tSZA 12431,12\t\r\n\t-0.657\u2030\t\r\n\t5.973\u2030\t\r\n\t-3.763\u2030\t\r\n\n\tSZA 12432, 7\t\r\n\t-4.829\u2030 \t\r\n\t-0.661\u2030 \t\r\n\t-4.485\u2030 \t\r\n\n\tSZA 12432, 7\t\r\n\t-6.087\u2030\t\r\n\t-2.842\u2030\t\r\n\t-4.609\u2030\t\r\n\nValues from literature from [A] are in this table for comparison purposes, but not plotted for clarity of presentation. Other values in plots are from references [B-D]. \u039417O = \u03b417O - 0.52 x \u03b418O.\r\n\n[A] Alexander, C., Greenwood, R.C., Bowden, R., Gibson, J.M., Howard, K.T. and Franchi, I. A. (2018) A multi-technique search for the most primitive CO chondrites. Geochimica et Cosmochimica Acta 221, 406-420.\r\n\n[B] Clayton, R.N. and Mayeda, T.K. (1999) Oxygen isotope studies of carbonaceous chondrites. Geochimica et Cosmochimica Acta 63, 2089-2104.\r\n\n[C] Paris:  Hewins, R.H., Bourot-Denise, M., Zanda, B., Leroux, H., Barrat, J.A., Humayun, M., G\u00f6pel, C., Greenwood, R.C., Franchi, I.A., Pont, S. and Lorand, J.P. (2014) The Paris meteorite, the least altered CM chondrite so far. Geochimica et Cosmochimica Acta 124, 190-222.\r\n\n[D] Asukas: Kimura, M., Imae, N., Komatsu, M., Barrat, J.A., Greenwood, R.C., Yamaguchi, A., and Noguchi, T. (2020) The most primitive CM chondrites, Asuka 12085, 12169, and 12236, of subtypes 3.0-2.8: Their characteristic features and classification. Polar Science 26, 100565.\r\n\n  Report from the Smithsonian\n\n  Cari Corrigan, Research Geologist (Dept. of Mineral Sciences)\n\nThis newsletter announces the classification of 126 new meteorites (and two terrestrial rocks). The most exciting news in the Department of Mineral Sciences at the Smithsonian is that we have a new postdoctoral fellow, Dr. Amanda Ostwald (Ph.D. 2023, University of Nevada - Las Vegas), who has been helping with classifications for this newsletter.  We are so happy to have Amanda (and her enthusiasm for breaking ordinary chondrites!) on board.  In programmatic news, we have continued to digitize the rest of the data packs that accompany each and every Antarctic meteorite on its permanent transfer to the Smithsonian. All information about the meteorites, including every subsampling that it has experienced (how much mass, to whom it was delivered, etc.) is contained within these data packs. We thank the Smithsonian Institution Collections Care and Preservation Fund for awarding the funding to the Antarctic Meteorite Collection, and I personally thank (again!) Julie Hoskin and Kelsey Falquero for writing the proposals to obtain the funding and organizing this massive undertaking - which we can happily report, is now 80% complete!\r\n\n  ANSMET Report\n\n  Jim Karner\n\nAfter three cancelled seasons, ANSMET finally got back into the field in 2023-24! The team was headed by Jim Karner and Brian Rougeux, joined by ANSMET vet Minako Righter, with first-timers Jon Friedrich, Lauren Edgar, Daniela Hernandez, Erin Gibbons, and Robert Citron. The team managed to finally (finally!) finish up search and recovery efforts at the Davis Nunataks and Mount Ward (DW).  \r\n\nOur thoughts before the start of the season were that we would be able to complete search and recovery efforts at DW in about 12-14 working days, and then we would move 25 km to the north to the Main Dominion Range icefields. The move was going to be an overland traverse by snowmobile with the assistance from the Twin Otter aircraft in carting over bulky and large cargo. But, alas, we ran out of time for the traverse. A bummer in a way for the field team members (a traverse sounds so exciting!) but that did not stop us from having a successful field season!\n\nThe season started by getting our mountaineer Brian Rougeux into the field (along with Amelia Musgjerd from USAP support) in order to groom a skiway for the large Basler aircraft, which in turn would fly the rest of the team and gear into the field. Brian and Amelia were delayed in being put-in until Dec. 28 (about two weeks late) due to bad weather and the shortage of aircraft to go around. Holidays and more delays followed but Minako and Daniela arrived in the field on Jan. 5, followed by Robert, Erin and Lauren on the 10th, and finally Jim and Jon on the 11th (so now we were three weeks late getting into the field).\r\n\nThe team quickly got situated and began collecting meteorites (already found and marked by the team that was in the field) and searching for more with systematic snowmobile sweeps on the open ice and careful inspection of the prevalent moraines and wind-rows at DW (see pics). The team worked very hard in the limited days we had and recovered 204 meteorites (and there were several large ones too, like baseball to softball size). For some perspective, that was over 200 meteorites in only 8 total workable days - an outstanding effort (see pic)! And, did I mention that we finished search efforts at DW- after 8 seasons of work and over 3000 meteorite recoveries? The 2023-24 season may have been short on days in the field, but we think it was a big success to get ANSMET back to work in Antarctica, recover a good amount of interesting meteorites, and bring them back home to the planetary science community. \r\n\n  Figure 1. The 2023-24 ANSMET team searching through the numerous moraines at DW.\r\n\n  Figure 2. A chunky meteorite on the blue-ice at DW.\r\n\n  Figure 3. Lauren, Erin and Daniela taking inventory of the recovered meteorites.\r\n\n\t\tFooter\n\n\t\tSkip to Website Contact Info\n\n\t\t\tFreedom of Information Act\n\n\t\t\tNASA Privacy Policy, Accessibility  and Important Notices\n\n\t\t\tInformation-Dissemination Priorities and Inventories\n\n\t\t\tEqual Employment Opportunity Data Posted Pursuant to the No Fear Act\n\n\t\t\tBudgets, Strategic Plans and Accountability Reports\n\n\t\t\tUSA.gov\n\n\t\t\tDownload Adobe Reader\n\n\t\tNational Aeronautics and Space Administration Information \r\n\n\t\t\tResponsible NASA Official: Laura M. Lucier\n\n\t\t\tWebsite Curator: ARES Developers\n\n\t\t\tLast Updated: Mar 20, 2024\n\n\t\t\tSite Map\n\n\t\t\tA compliant PDF will be provided upon request.\nContact site curator.\n\n            Bottom Navigation\n\n                Home\r\n                |\r\n\n                Lunar\r\n                |\r\n\n             Meteorites\r\n             |\r\n\n                Stardust\r\n                |\r\n\n                Genesis\r\n                |\r\n\n                Cosmic Dust\r\n                |\r\n\n                Microparticle Impacts\r\n                |\r\n\n                Hayabusa\r\n                |\r\n\n                Hayabusa2\r\n                |\r\n\n                OSIRIS-REx\r\n                |\r\n\n                About Us",
+   "tables": [
+    [
+     [
+      "Sample",
+      "Original classification",
+      "AMN",
+      "New classification",
+      "references"
+     ],
+     [
+      "Achondrites",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MIL 07665",
+      "Howardite",
+      "32,1",
+      "Diogenite",
+      "[1]"
+     ],
+     [
+      "MIL 090153",
+      "Howardite",
+      "34,2",
+      "Eucrite (Brecciated)",
+      "[1]"
+     ],
+     [
+      "MIL 07009",
+      "Howardite",
+      "31,2",
+      "Eucrite (Brecciated)",
+      "[1]"
+     ],
+     [
+      "MIL 11294",
+      "Howardite",
+      "36,1",
+      "Eucrite (Brecciated)",
+      "[1]"
+     ],
+     [
+      "MIL 07664",
+      "Howardite",
+      "32,1",
+      "Eucrite (Brecciated)",
+      "[1]"
+     ],
+     [
+      "MIL 05062",
+      "Howardite",
+      "30,1",
+      "Eucrite (Brecciated)",
+      "[1]"
+     ],
+     [
+      "MIL 05085",
+      "Howardite",
+      "29,2",
+      "Eucrite (Brecciated)",
+      "[1]"
+     ],
+     [
+      "MIL 05165",
+      "Howardite",
+      "30,1",
+      "Eucrite (Brecciated)",
+      "[1] and petrogr."
+     ],
+     [
+      "MIL 090640",
+      "Howardite",
+      "35,2",
+      "Eucrite (Brecciated)",
+      "[1] and petrogr."
+     ],
+     [
+      "MIL 07006",
+      "Lunar Anorth. Breccia",
+      "31,2; 33,1",
+      "Lunar Polymict Anorthositic Regolith Breccia",
+      "Added polymict to reflect the presence of minor basaltic and major anorthositic clasts as well as glassy spherules in the matrix [7]."
+     ],
+     [
+      "MIL 13317",
+      "Lunar Anorth. Breccia",
+      "38,2",
+      "Lunar Polymict Regolith Breccia",
+      "Dropped the anorthositic intensifier and added polymict to reflect the presence of subequal basaltic and anorthositic clasts. Added regolith to name consistent with glassy matrix [8]."
+     ],
+     [
+      "MIL 090036",
+      "Lunar Anorth. Breccia",
+      "33,2",
+      "Lunar Anorthositic Regolith Breccia",
+      "Revised the name based on glassy spherules reported in matrix (i.e., regolithic) [9]. Unpaired due to composition and CRE ages [10,11]."
+     ],
+     [
+      "MIL 090034, MIL 090070, MIL 090075",
+      "Lunar Anorth. Breccia",
+      "33,2",
+      "Lunar Anorthositic Regolith Breccia",
+      "Paired these three based on CRE ages and composition, and revised the name based on glassy spherules reported in matrix (i.e., regolithic) [9,10,11]"
+     ],
+     [
+      "Chondrites",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "LAR 12156",
+      "EH3",
+      "40,1",
+      "EL3",
+      "[2] and new analyses."
+     ],
+     [
+      "DOM 18071",
+      "CM2",
+      "42,2",
+      "CO3.05",
+      "New oxygen and EMPA analyses (see notes below)"
+     ],
+     [
+      "SZA 12431",
+      "CO3",
+      "36,2",
+      "CM2",
+      "New oxygen and petrographic analyses (see notes below)"
+     ],
+     [
+      "MIL 090001",
+      "CR2",
+      "33,2; 35,1",
+      "C2 ungrouped",
+      "Combination of geochemical and petrographic information ([3]-[6] and see notes below)"
+     ],
+     [
+      "DOM 10900",
+      "CO3",
+      "",
+      "CO3.05",
+      "Based on [12]; Type II olivine Cr contents, CRE ages, and H, C, N bulk and isotopic compositions."
+     ],
+     [
+      "DOM 14359",
+      "CO3",
+      "",
+      "CO3.05",
+      "\u201c"
+     ],
+     [
+      "DOM 18070",
+      "CO3",
+      "",
+      "CO3.05",
+      "\u201c"
+     ],
+     [
+      "DOM 08004 and pairs",
+      "CO3",
+      "",
+      "CO3.05",
+      "\u201c"
+     ],
+     [
+      "DOM 18286",
+      "CO3",
+      "",
+      "CO3.2",
+      "\u201c"
+     ],
+     [
+      "DOM 19034",
+      "CO3",
+      "",
+      "CO3.2",
+      "\u201c"
+     ],
+     [
+      "MIL 07099 and pairs",
+      "CO3",
+      "",
+      "CO3.05",
+      "\u201c"
+     ],
+     [
+      "MIL 11069 and pairs",
+      "CO3",
+      "",
+      "CO3.15",
+      "\u201c"
+     ]
+    ],
+    [
+     [
+      "Sample",
+      "\u03b417O",
+      "\u03b418O",
+      "\u039417O"
+     ],
+     [
+      "DOM 08004, 20",
+      "-7.001\u2030",
+      "-3.879\u2030",
+      "-4.984\u2030"
+     ],
+     [
+      "DOM 08004,20",
+      "-6.865\u2030",
+      "-3.735\u2030",
+      "-4.923\u2030"
+     ],
+     [
+      "Literature [1]",
+      "-6.89",
+      "-4.14",
+      "-4.74"
+     ],
+     [
+      "MIL 05013, 37",
+      "-8.524\u2030",
+      "-5.673\u2030",
+      "-5.574\u2030"
+     ],
+     [
+      "MIL 05013,37",
+      "-6.918\u2030",
+      "-4.299\u2030",
+      "-4.682\u2030"
+     ],
+     [
+      "Literature [1]",
+      "-7.65",
+      "-5.35",
+      "-4.87"
+     ],
+     [
+      "MIL 090010, 48",
+      "-7.490\u2030",
+      "-4.943\u2030",
+      "-4.919\u2030"
+     ],
+     [
+      "MIL 090010, 48",
+      "-7.000\u2030",
+      "-4.405\u2030",
+      "-4.710\u2030"
+     ],
+     [
+      "Literature [1]",
+      "-7.26",
+      "-4.73",
+      "-4.8"
+     ],
+     [
+      "DOM 10900, 19",
+      "-7.553\u2030",
+      "-5.487\u2030",
+      "-4.700\u2030"
+     ],
+     [
+      "DOM 10900,19",
+      "-6.599\u2030",
+      "-3.987\u2030",
+      "-4.526\u2030"
+     ],
+     [
+      "DOM 10900 ,21",
+      "-6.302\u2030",
+      "-3.952\u2030",
+      "-4.247\u2030"
+     ],
+     [
+      "DOM 18071, 11",
+      "-5.955\u2030",
+      "-3.173\u2030",
+      "-4.305\u2030"
+     ],
+     [
+      "DOM 18071, 11",
+      "-7.173\u2030",
+      "-4.208\u2030",
+      "-4.985\u2030"
+     ],
+     [
+      "MIL 090134, 6",
+      "-7.406\u2030",
+      "-5.663\u2030",
+      "-4.461\u2030"
+     ],
+     [
+      "MIL 090134,6",
+      "-9.385\u2030",
+      "-7.700\u2030",
+      "-5.381\u2030"
+     ],
+     [
+      "MIL 090233 ,6",
+      "-6.468\u2030",
+      "-4.426\u2030",
+      "-4.167\u2030"
+     ],
+     [
+      "MIL 090233,6",
+      "-7.193\u2030",
+      "-4.977\u2030",
+      "-4.605\u2030"
+     ],
+     [
+      "MIL 13137 ,4",
+      "-2.458\u2030",
+      "0.610\u2030",
+      "-2.775\u2030"
+     ],
+     [
+      "MIL 13137, 4",
+      "-2.084\u2030",
+      "1.038\u2030",
+      "-2.624\u2030"
+     ],
+     [
+      "MIL 13322, 4",
+      "3.558\u2030",
+      "9.608\u2030",
+      "-1.438\u2030"
+     ],
+     [
+      "MIL 13322,4",
+      "3.553\u2030",
+      "9.577\u2030",
+      "-1.427\u2030"
+     ],
+     [
+      "SZA 12431, 12",
+      "-2.875\u2030",
+      "3.535\u2030",
+      "-4.714\u2030"
+     ],
+     [
+      "SZA 12431,12",
+      "-0.657\u2030",
+      "5.973\u2030",
+      "-3.763\u2030"
+     ],
+     [
+      "SZA 12432, 7",
+      "-4.829\u2030",
+      "-0.661\u2030",
+      "-4.485\u2030"
+     ],
+     [
+      "SZA 12432, 7",
+      "-6.087\u2030",
+      "-2.842\u2030",
+      "-4.609\u2030"
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Table 1:  Alpha List of New Meteorites",
+   "url": "https://curator.jsc.nasa.gov/antmet/amn/amnmar24/table1.cfm",
+   "text": "Volume 47 No. 1 \u2013 March 2024\r\n\n          Table 1. Newly Classified Antarctic Meteorites\n\n                         Sample Number \t\r\n\n                         Weight (g) \t\r\n                         Classification \t\r\n                        Weathering\t\r\n                        Fracturing\t\r\n                        %Fa\t\r\n                        %Fs\t\r\n                        Magnetic Susceptibility\t\r\n\nALH 22001\tEMPA\t726.9\tL6 Chondrite \tA/Be\tA/B\t25\t21\t4.731\n\n\tDOM 18013\tEMPA\t360.6\tH4 Chondrite \tA/B\tA\t18\t16\t5.280\n\n\tDOM 18020\tSEM\t124.2\tL6 Chondrite \tA/B\tA/B\t23\t\t4.650\n\n\tDOM 18021\tSEM\t190.7\tL6 Chondrite \tB/C\tB/C\t24\t20\t4.630\n\n\tDOM 18022\tSEM\t185.3\tL6 Chondrite \tB\tA\t24\t22\t4.540\n\n\tDOM 18023\tEMPA\t177.5\tL6 Chondrite \tB/C\tB/C\t24\t21\t4.500\n\n\tDOM 18024\tEMPA\t164.3\tH4 Chondrite \tB/C\tC\t18\t11-17\t4.980\n\n\tDOM 18027\tEMPA\t124.0\tH4 Chondrite \tB\tB\t18\t15\t5.090\n\n\tDOM 18034\tSEM\t161.2\tL6 Chondrite \tA/B\tA/B\t\t20\t4.730\n\n\tDOM 18035\tEMPA\t138.9\tL5 Chondrite \tA/Be\tA\t24\t21\t4.220\n\n\tDOM 18036\tSEM\t100.9\tL5 Chondrite \tA/B\tA\t23\t20\t4.660\n\n\tDOM 18037\tEMPA\t87.2\tH5 Chondrite \tB\tA\t19\t17\t5.090\n\n\tDOM 18038\tSEM\t66.0\tL5 Chondrite \tA/B\tA\t23\t21\t4.630\n\n\tDOM 18039\tSEM\t105.2\tL5 Chondrite \tBe\tA/B\t24\t21\t4.600\n\n\tDOM 18050\tSEM\t84.4\tL5 Chondrite \tBe\tA/B\t23\t20\t4.690\n\n\tDOM 18051\tSEM\t47.2\tL6 Chondrite \tBe\tA/B\t\t20\t4.610\n\n\tDOM 18054\tEMPA\t79.6\tL3.5 Chondrite \tA/B\tA\t1\t1-18\t3.810\n\n\tDOM 18055\tSEM\t83.9\tL6 Chondrite \tB/C\tA/B\t\t20\t4.750\n\n\tDOM 18056\tSEM\t65.6\tH6 Chondrite\tB/C\tA\t17\t15\t5.170\n\n\tDOM 18057\tSEM\t31.4\tL6 Chondrite \tB\tA\t23\t20\t4.520\n\n\tDOM 18058\tSEM\t71.6\tH6 Chondrite\tB/C\tA/B\t19\t\t5.200\n\n\tDOM 18360\tSEM\t4.8\tH6 Chondrite\tB\tA\t18\t\t4.910\n\n\tDOM 18362\tSEM\t13.2\tH5 Chondrite \tB\tA/B\t19\t\t5.060\n\n\tDOM 18363\tSEM\t9.9\tL6 Chondrite \tB\tA\t23\t\t4.530\n\n\tDOM 18364\tSEM\t17.2\tH6 Chondrite\tB/C\tA/B\t18\t\t4.800\n\n\tDOM 18365\tSEM\t4.7\tH6 Chondrite\tB/C\tA/B\t18\t\t5.100\n\n\tDOM 18366\tSEM\t12.1\tH6 Chondrite\tB\tA\t18\t\t4.860\n\n\tDOM 18367\tSEM\t13.9\tH6 Chondrite\tB\tA\t18\t\t4.900\n\n\tDOM 18368\tSEM\t8.1\tH5 Chondrite \tB\tA\t18\t17\t4.940\n\n\tDOM 18369\tSEM\t5.3\tH5 Chondrite \tB\tA/B\t17\t\t5.310\n\n\tDOM 18385\tEMPA\t14.5\tL6 Chondrite \tB/C\tB\t23\t\t4.710\n\n\tDOM 18388\tSEM\t23.4\tL5 Chondrite \tB\tA\t25\t20\t4.650\n\n\tDOM 18420\tEMPA\t8.7\tL3.6 Chondrite \tB\tA/B\t2\t22\t4.640\n\n\tDOM 18421\tSEM\t12.7\tL6 Chondrite \tB\tA\t23\t21\t4.600\n\n\tDOM 18422\tSEM\t7.5\tL6 Chondrite \tB\tA\t23\t20\t4.690\n\n\tDOM 18423\tSEM\t4.8\tL6 Chondrite \tA/B\tA\t23\t\t4.670\n\n\tDOM 18424\tSEM\t4.6\tH6 Chondrite\tB/C\tA\t19\t17\t4.950\n\n\tDOM 18425\tSEM\t2.3\tL5 Chondrite \tB\tA\t24\t20\t4.570\n\n\tDOM 18426\tSEM\t1.4\tH6 Chondrite\tA/B\tA\t19\t17\t5.020\n\n\tDOM 18427\tSEM\t1.3\tH6 Chondrite\tA/B\tA\t19\t17\t4.940\n\n\tDOM 18428\tSEM\t1.7\tH6 Chondrite\tA/B\tA\t18\t16\t4.950\n\n\tDOM 18429\tSEM\t2.8\tL6 Chondrite \tB\tA\t23\t20\t4.610\n\n\tDOM 18440\tSEM\t1.5\tH6 Chondrite\tA/B\tA\t19\t18\t4.900\n\n\tDOM 18441\tSEM\t1.1\tL3.6 Chondrite \tB/C\tA\t14\t20\t5.070\n\n\tDOM 18442\tEMPA\t1.4\tL6 Chondrite \tB\tA\t24\t21\t4.490\n\n\tDOM 18443\tSEM\t1.8\tL6 Chondrite \tB\tA\t24\t21\t4.590\n\n\tDOM 18445\tSEM\t1.6\tL6 Chondrite \tB\tA\t23\t21\t4.620\n\n\tDOM 18446\tSEM\t2.3\tL6 Chondrite \tB\tA\t24\t21\t4.730\n\n\tDOM 18447\tSEM\t1.0\tL3.5 Chondrite \tB\tA\t22\t12-28\t4.190\n\n\tDOM 18448\tEMPA\t2.6\tL6 Chondrite \tB\tA\t24\t21\t4.600\n\n\tDOM 18449\tSEM\t4.4\tL6 Chondrite \tB\tA\t24\t20\t4.570\n\n\tDOM 18506\tSEM\t9.7\tH5 Chondrite \tB\tA\t18\t16\t4.810\n\n\tDOM 18510\tEMPA\t20.1\tL6 Chondrite \tB\tA\t24\t\t4.590\n\n\tDOM 18511\tSEM\t23.7\tL6 Chondrite \tB/C\tA\t24\t19\t4.550\n\n\tDOM 18512\tSEM\t30.1\tH5 Chondrite \tB\tA\t17\t16\t4.930\n\n\tDOM 18513\tSEM\t16.8\tL6 Chondrite \tB/C\tA\t23\t20\t4.540\n\n\tDOM 18514\tSEM\t31.2\tH6 Chondrite\tB/C\tA\t18\t16\t5.100\n\n\tDOM 18515\tSEM\t19.4\tL6 Chondrite \tA/Be\tA\t23\t20\t4.540\n\n\tDOM 18516\tSEM\t16.4\tL6 Chondrite \tB/C\tA\t23\t20\t4.610\n\n\tDOM 18517\tSEM\t28.4\tL6 Chondrite \tB/C\tA/B\t23\t21\t4.270\n\n\tDOM 18518\tSEM\t23.4\tL5 Chondrite \tB/C\tA\t23\t20\t4.460\n\n\tDOM 18519\tSEM\t14.1\tL6 Chondrite \tB/C\tA\t23\t21\t4.390\n\n\tDOM 18520\tSEM\t5.2\tL6 Chondrite \tB\tA\t24\t21\t4.650\n\n\tDOM 18529\tEMPA\t1.9\tL6 Chondrite \tA\tA\t25\t21\t4.360\n\n\tDOM 18580\tEMPA\t17.2\tH6 Chondrite\tA/B\tA\t19\t\t5.050\n\n\tDOM 18581\tSEM\t14.9\tL6 Chondrite \tB\tA\t\t20\t4.920\n\n\tDOM 18582\tSEM\t19.5\tL6 Chondrite \tB\tA/B\t24\t20\t4.550\n\n\tDOM 18583\tSEM\t10.1\tL6 Chondrite \tB\tA\t24\t20\t4.520\n\n\tDOM 18584\tSEM\t7.4\tH6 Chondrite\tA/B\tA\t20\t18\t4.980\n\n\tDOM 18586\tSEM\t5.1\tH6 Chondrite\tA/B\tA\t17\t15\t5.090\n\n\tDOM 18587\tSEM\t3.3\tH4 Chondrite \tA\tA\t18\t7-17\t5.310\n\n\tDOM 18588\tEMPA\t4.3\tL6 Chondrite \tA\tA\t23\t\t4.660\n\n\tDOM 18589\tSEM\t1.9\tL6 Chondrite \tB\tA\t23\t20\t4.500\n\n\tDOM 18610\tSEM\t17.2\tL6 Chondrite \tB\tA\t23\t20\t4.600\n\n\tDOM 18611\tSEM\t9.4\tL6 Chondrite \tB/C\tA\t23\t20\t4.560\n\n\tDOM 18612\tSEM\t16.8\tL6 Chondrite \tB\tA\t23\t21\t4.620\n\n\tDOM 18613\tSEM\t14.0\tL6 Chondrite \tB\tA\t23\t21\t4.590\n\n\tDOM 18614\tSEM\t27.3\tL6 Chondrite \tB/C\tA\t23\t\t4.620\n\n\tDOM 18615\tSEM\t26.7\tL5 Chondrite \tB\tA\t23\t20\t4.700\n\n\tDOM 18616\tSEM\t10.7\tL5 Chondrite \tB\tA\t23\t21\t4.760\n\n\tDOM 18617\tSEM\t30.8\tL6 Chondrite \tB/C\tA\t23\t20\t4.540\n\n\tDOM 18618\tSEM\t21.0\tL6 Chondrite \tB/C\tA\t23\t\t4.470\n\n\tDOM 18619\tSEM\t16.7\tL6 Chondrite \tB\tA\t23\t20\t4.590\n\n\tDOM 18751\tSEM\t1.1\tH6 Chondrite\tA/B\tA\t20\t\t4.790\n\n\tDOM 18752\tSEM\t0.8\tL5 Chondrite \tA/B\tA\t24\t20\t4.610\n\n\tDOM 18753\tEMPA\t4.1\tH5 Chondrite \tBe\tA/B\t19\t16\t5.120\n\n\tDOM 18754\tEMPA\t9.3\tH6 Chondrite\tB/C\tA\t19\t17\t4.960\n\n\tDOM 18755\tSEM\t7.2\tH6 Chondrite\tA/B\tA\t20\t\t4.640\n\n\tDOM 18756\tSEM\t8.5\tH6 Chondrite\tA/B\tA\t19\t\t5.000\n\n\tDOM 18757\tSEM\t11.2\tL6 Chondrite \tA/A\tA\t24\t21\t4.530\n\n\tDOM 18758\tEMPA\t5.8\tL6 Chondrite \tB\tA\t24\t\t4.720\n\n\tDOM 18759\tSEM\t9.2\tL6 Chondrite \tB\tA\t24\t21\t4.690\n\n\tDOM 18770\tSEM\t5.1\tH5 Chondrite \tA/B\tA\t20\t18\t4.940\n\n\tDOM 18771\tSEM\t5.7\tH6 Chondrite\tA/B\tA\t19\t\t4.780\n\n\tDOM 18772\tSEM\t8.9\tL6 Chondrite \tA/B\tA\t25\t21\t4.580\n\n\tDOM 18773\tEMPA\t6.3\tL6 Chondrite \tA/B\tA\t24\t21\t4.530\n\n\tDOM 18774\tSEM\t5.1\tH6 Chondrite\tA/B\tA\t19\t\t5.110\n\n\tDOM 18775\tSEM\t9.2\tH5 Chondrite \tA/B\tA\t20\t\t5.000\n\n\tDOM 18776\tSEM\t6.8\tL6 Chondrite \tBc\tA\t24\t\t4.730\n\n\tDOM 18777\tSEM\t3.7\tL6 Chondrite \tB/C\tA\t24\t21\t4.690\n\n\tDOM 18778\tEMPA\t4.7\tH6 Chondrite\tB\tA\t20\t\t4.990\n\n\tDOM 18779\tSEM\t14.1\tH6 Chondrite\tA/B\tA\t20\t\t5.020\n\n\tDOM 18782\tEMPA\t8.1\tCR2 Chondrite \tB\tA/B\t1\t2-5\t4.730\n\n\tDOM 18788\tEMPA\t2.7\tLL5 Chondrite \tA/B\tA\t30\t25\t3.740\n\n\tDOM 18789\tEMPA\t5.2\tEucrite (Brecciated) \tB/C\tA\t\t58-64\t2.740\n\n\tDOM 18790\tSEM\t2.0\tL6 Chondrite \tA/B\tA\t24\t\t4.700\n\n\tDOM 18791\tSEM\t4.9\tH6 Chondrite\tA/B\tA\t19\t17\t4.930\n\n\tDOM 18792\tSEM\t3.1\tH6 Chondrite\tA/B\tA\t19\t\t5.030\n\n\tDOM 18793\tEMPA\t0.7\tL6 Chondrite \tA/B\tA\t25\t21\t4.460\n\n\tDOM 18794\tSEM\t1.6\tLL6 Chondrite \tA/B\tA\t28\t25\t4.020\n\n\tDOM 18795\tEMPA\t0.4\tL5 Chondrite \t\tA\t24\t20\t4.510\n\n\tDOM 18796\tEMPA\t0.8\tL6 Chondrite \tA\tA\t25\t21\t4.460\n\n\tDOM 18797\tSEM\t3.4\tL6 Chondrite \tA/B\tA\t24\t21\t4.380\n\n\tDOM 18798\tSEM\t2.0\tL6 Chondrite \tA/B\tA\t24\t\t4.580\n\n\tDOM 18799\tSEM\t7.0\tH6 Chondrite\tB\tA\t18\t\t5.060\n\n\tDOM 18803\tEMPA\t3.7\tL3.5 Chondrite \tB\tA\t0\t10-16\t4.050\n\n\tDOM 18808\tEMPA\t1.5\tH4 Chondrite \tB/C\tA/B\t18\t16\t5.110\n\n\tDOM 18850\tSEM\t9.8\tH6 Chondrite\tB/C\tA\t19\t\t5.040\n\n\tDOM 18851\tEMPA\t9.9\tH5 Chondrite \tB/C\tA/B\t18\t16\t4.180\n\n\tDOM 18852\tSEM\t7.4\tH6 Chondrite\tB/C\tA\t19\t\t5.010\n\n\tDOM 18853\tSEM\t8.0\tH6 Chondrite\tB/C\tA/B\t18\t\t5.020\n\n\tDOM 18854\tSEM\t8.4\tH6 Chondrite\tB/C\tA\t20\t18\t4.990\n\n\tDOM 18856\tSEM\t8.3\tH6 Chondrite\tB/C\tA\t19\t17\t5.080\n\n\tDOM 18857\tSEM\t5.5\tH6 Chondrite\tB/C\tA/B\t19\t17\t4.410\n\n\tDOM 18858\tSEM\t4.6\tH5 Chondrite \tB/C\tA\t19\t17\t4.320\n\n\tDOM 18859\tSEM\t2.5\tL6 Chondrite \tB/C\tA\t23\t20\t4.120\n\n                        Classification of achondrites, carbonaceous chondrites and other unusual chondrites was done using electron microprobe analysis. Classification of the ordinary chondrites in Table 1 & 2 was done by Energy Dispersive Spectroscopic (EDS) methods using a Scanning Electron Microscope (SEM). This can include the analysis of several olivine and pyroxene grains to determine the approximate Fayalite and Ferrosilite values of the silicates, grouping them into H, L or LL chondrites. Petrologic types are determined by optical microscopy and are assigned based on the distinctiveness of chondrule boundaries on broken surfaces of a 1-3 g chip. While this technique is suitable for general characterization and delineation of equilibrated ordinary chondrites, those undertaking detailed study of any meteorite classified by optical methods alone should use caution. It is recommended that a polished thin section be requested to accompany any chip and appropriate steps for a more detailed characterization should be undertaken by the user. (Cari Corrigan, Smithsonian Institution)\n\n\t\tFooter\n\n\t\tSkip to Website Contact Info\n\n\t\t\tFreedom of Information Act\n\n\t\t\tNASA Privacy Policy, Accessibility  and Important Notices\n\n\t\t\tInformation-Dissemination Priorities and Inventories\n\n\t\t\tEqual Employment Opportunity Data Posted Pursuant to the No Fear Act\n\n\t\t\tBudgets, Strategic Plans and Accountability Reports\n\n\t\t\tUSA.gov\n\n\t\t\tDownload Adobe Reader\n\n\t\tNational Aeronautics and Space Administration Information \r\n\n\t\t\tResponsible NASA Official: Laura M. Lucier\n\n\t\t\tWebsite Curator: ARES Developers\n\n\t\t\tLast Updated: Mar 15, 2024\n\n\t\t\tSite Map\n\n\t\t\tA compliant PDF will be provided upon request.\nContact site curator.\n\n            Bottom Navigation\n\n                Home\r\n                |\r\n\n                Lunar\r\n                |\r\n\n             Meteorites\r\n             |\r\n\n                Stardust\r\n                |\r\n\n                Genesis\r\n                |\r\n\n                Cosmic Dust\r\n                |\r\n\n                Microparticle Impacts\r\n                |\r\n\n                Hayabusa\r\n                |\r\n\n                Hayabusa2\r\n                |\r\n\n                OSIRIS-REx\r\n                |\r\n\n                About Us",
+   "tables": [
+    [
+     [
+      "Sample Number",
+      "",
+      "Weight (g)",
+      "Classification",
+      "Weathering",
+      "Fracturing",
+      "%Fa",
+      "%Fs",
+      "Magnetic Susceptibility"
+     ],
+     [
+      "ALH 22001",
+      "EMPA",
+      "726.9",
+      "L6 Chondrite",
+      "A/Be",
+      "A/B",
+      "25",
+      "21",
+      "4.731"
+     ],
+     [
+      "DOM 18013",
+      "EMPA",
+      "360.6",
+      "H4 Chondrite",
+      "A/B",
+      "A",
+      "18",
+      "16",
+      "5.280"
+     ],
+     [
+      "DOM 18020",
+      "SEM",
+      "124.2",
+      "L6 Chondrite",
+      "A/B",
+      "A/B",
+      "23",
+      "",
+      "4.650"
+     ],
+     [
+      "DOM 18021",
+      "SEM",
+      "190.7",
+      "L6 Chondrite",
+      "B/C",
+      "B/C",
+      "24",
+      "20",
+      "4.630"
+     ],
+     [
+      "DOM 18022",
+      "SEM",
+      "185.3",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "24",
+      "22",
+      "4.540"
+     ],
+     [
+      "DOM 18023",
+      "EMPA",
+      "177.5",
+      "L6 Chondrite",
+      "B/C",
+      "B/C",
+      "24",
+      "21",
+      "4.500"
+     ],
+     [
+      "DOM 18024",
+      "EMPA",
+      "164.3",
+      "H4 Chondrite",
+      "B/C",
+      "C",
+      "18",
+      "11-17",
+      "4.980"
+     ],
+     [
+      "DOM 18027",
+      "EMPA",
+      "124.0",
+      "H4 Chondrite",
+      "B",
+      "B",
+      "18",
+      "15",
+      "5.090"
+     ],
+     [
+      "DOM 18034",
+      "SEM",
+      "161.2",
+      "L6 Chondrite",
+      "A/B",
+      "A/B",
+      "",
+      "20",
+      "4.730"
+     ],
+     [
+      "DOM 18035",
+      "EMPA",
+      "138.9",
+      "L5 Chondrite",
+      "A/Be",
+      "A",
+      "24",
+      "21",
+      "4.220"
+     ],
+     [
+      "DOM 18036",
+      "SEM",
+      "100.9",
+      "L5 Chondrite",
+      "A/B",
+      "A",
+      "23",
+      "20",
+      "4.660"
+     ],
+     [
+      "DOM 18037",
+      "EMPA",
+      "87.2",
+      "H5 Chondrite",
+      "B",
+      "A",
+      "19",
+      "17",
+      "5.090"
+     ],
+     [
+      "DOM 18038",
+      "SEM",
+      "66.0",
+      "L5 Chondrite",
+      "A/B",
+      "A",
+      "23",
+      "21",
+      "4.630"
+     ],
+     [
+      "DOM 18039",
+      "SEM",
+      "105.2",
+      "L5 Chondrite",
+      "Be",
+      "A/B",
+      "24",
+      "21",
+      "4.600"
+     ],
+     [
+      "DOM 18050",
+      "SEM",
+      "84.4",
+      "L5 Chondrite",
+      "Be",
+      "A/B",
+      "23",
+      "20",
+      "4.690"
+     ],
+     [
+      "DOM 18051",
+      "SEM",
+      "47.2",
+      "L6 Chondrite",
+      "Be",
+      "A/B",
+      "",
+      "20",
+      "4.610"
+     ],
+     [
+      "DOM 18054",
+      "EMPA",
+      "79.6",
+      "L3.5 Chondrite",
+      "A/B",
+      "A",
+      "1",
+      "1-18",
+      "3.810"
+     ],
+     [
+      "DOM 18055",
+      "SEM",
+      "83.9",
+      "L6 Chondrite",
+      "B/C",
+      "A/B",
+      "",
+      "20",
+      "4.750"
+     ],
+     [
+      "DOM 18056",
+      "SEM",
+      "65.6",
+      "H6 Chondrite",
+      "B/C",
+      "A",
+      "17",
+      "15",
+      "5.170"
+     ],
+     [
+      "DOM 18057",
+      "SEM",
+      "31.4",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "20",
+      "4.520"
+     ],
+     [
+      "DOM 18058",
+      "SEM",
+      "71.6",
+      "H6 Chondrite",
+      "B/C",
+      "A/B",
+      "19",
+      "",
+      "5.200"
+     ],
+     [
+      "DOM 18360",
+      "SEM",
+      "4.8",
+      "H6 Chondrite",
+      "B",
+      "A",
+      "18",
+      "",
+      "4.910"
+     ],
+     [
+      "DOM 18362",
+      "SEM",
+      "13.2",
+      "H5 Chondrite",
+      "B",
+      "A/B",
+      "19",
+      "",
+      "5.060"
+     ],
+     [
+      "DOM 18363",
+      "SEM",
+      "9.9",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "",
+      "4.530"
+     ],
+     [
+      "DOM 18364",
+      "SEM",
+      "17.2",
+      "H6 Chondrite",
+      "B/C",
+      "A/B",
+      "18",
+      "",
+      "4.800"
+     ],
+     [
+      "DOM 18365",
+      "SEM",
+      "4.7",
+      "H6 Chondrite",
+      "B/C",
+      "A/B",
+      "18",
+      "",
+      "5.100"
+     ],
+     [
+      "DOM 18366",
+      "SEM",
+      "12.1",
+      "H6 Chondrite",
+      "B",
+      "A",
+      "18",
+      "",
+      "4.860"
+     ],
+     [
+      "DOM 18367",
+      "SEM",
+      "13.9",
+      "H6 Chondrite",
+      "B",
+      "A",
+      "18",
+      "",
+      "4.900"
+     ],
+     [
+      "DOM 18368",
+      "SEM",
+      "8.1",
+      "H5 Chondrite",
+      "B",
+      "A",
+      "18",
+      "17",
+      "4.940"
+     ],
+     [
+      "DOM 18369",
+      "SEM",
+      "5.3",
+      "H5 Chondrite",
+      "B",
+      "A/B",
+      "17",
+      "",
+      "5.310"
+     ],
+     [
+      "DOM 18385",
+      "EMPA",
+      "14.5",
+      "L6 Chondrite",
+      "B/C",
+      "B",
+      "23",
+      "",
+      "4.710"
+     ],
+     [
+      "DOM 18388",
+      "SEM",
+      "23.4",
+      "L5 Chondrite",
+      "B",
+      "A",
+      "25",
+      "20",
+      "4.650"
+     ],
+     [
+      "DOM 18420",
+      "EMPA",
+      "8.7",
+      "L3.6 Chondrite",
+      "B",
+      "A/B",
+      "2",
+      "22",
+      "4.640"
+     ],
+     [
+      "DOM 18421",
+      "SEM",
+      "12.7",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "21",
+      "4.600"
+     ],
+     [
+      "DOM 18422",
+      "SEM",
+      "7.5",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "20",
+      "4.690"
+     ],
+     [
+      "DOM 18423",
+      "SEM",
+      "4.8",
+      "L6 Chondrite",
+      "A/B",
+      "A",
+      "23",
+      "",
+      "4.670"
+     ],
+     [
+      "DOM 18424",
+      "SEM",
+      "4.6",
+      "H6 Chondrite",
+      "B/C",
+      "A",
+      "19",
+      "17",
+      "4.950"
+     ],
+     [
+      "DOM 18425",
+      "SEM",
+      "2.3",
+      "L5 Chondrite",
+      "B",
+      "A",
+      "24",
+      "20",
+      "4.570"
+     ],
+     [
+      "DOM 18426",
+      "SEM",
+      "1.4",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "19",
+      "17",
+      "5.020"
+     ],
+     [
+      "DOM 18427",
+      "SEM",
+      "1.3",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "19",
+      "17",
+      "4.940"
+     ],
+     [
+      "DOM 18428",
+      "SEM",
+      "1.7",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "18",
+      "16",
+      "4.950"
+     ],
+     [
+      "DOM 18429",
+      "SEM",
+      "2.8",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "20",
+      "4.610"
+     ],
+     [
+      "DOM 18440",
+      "SEM",
+      "1.5",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "19",
+      "18",
+      "4.900"
+     ],
+     [
+      "DOM 18441",
+      "SEM",
+      "1.1",
+      "L3.6 Chondrite",
+      "B/C",
+      "A",
+      "14",
+      "20",
+      "5.070"
+     ],
+     [
+      "DOM 18442",
+      "EMPA",
+      "1.4",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "24",
+      "21",
+      "4.490"
+     ],
+     [
+      "DOM 18443",
+      "SEM",
+      "1.8",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "24",
+      "21",
+      "4.590"
+     ],
+     [
+      "DOM 18445",
+      "SEM",
+      "1.6",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "21",
+      "4.620"
+     ],
+     [
+      "DOM 18446",
+      "SEM",
+      "2.3",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "24",
+      "21",
+      "4.730"
+     ],
+     [
+      "DOM 18447",
+      "SEM",
+      "1.0",
+      "L3.5 Chondrite",
+      "B",
+      "A",
+      "22",
+      "12-28",
+      "4.190"
+     ],
+     [
+      "DOM 18448",
+      "EMPA",
+      "2.6",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "24",
+      "21",
+      "4.600"
+     ],
+     [
+      "DOM 18449",
+      "SEM",
+      "4.4",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "24",
+      "20",
+      "4.570"
+     ],
+     [
+      "DOM 18506",
+      "SEM",
+      "9.7",
+      "H5 Chondrite",
+      "B",
+      "A",
+      "18",
+      "16",
+      "4.810"
+     ],
+     [
+      "DOM 18510",
+      "EMPA",
+      "20.1",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "24",
+      "",
+      "4.590"
+     ],
+     [
+      "DOM 18511",
+      "SEM",
+      "23.7",
+      "L6 Chondrite",
+      "B/C",
+      "A",
+      "24",
+      "19",
+      "4.550"
+     ],
+     [
+      "DOM 18512",
+      "SEM",
+      "30.1",
+      "H5 Chondrite",
+      "B",
+      "A",
+      "17",
+      "16",
+      "4.930"
+     ],
+     [
+      "DOM 18513",
+      "SEM",
+      "16.8",
+      "L6 Chondrite",
+      "B/C",
+      "A",
+      "23",
+      "20",
+      "4.540"
+     ],
+     [
+      "DOM 18514",
+      "SEM",
+      "31.2",
+      "H6 Chondrite",
+      "B/C",
+      "A",
+      "18",
+      "16",
+      "5.100"
+     ],
+     [
+      "DOM 18515",
+      "SEM",
+      "19.4",
+      "L6 Chondrite",
+      "A/Be",
+      "A",
+      "23",
+      "20",
+      "4.540"
+     ],
+     [
+      "DOM 18516",
+      "SEM",
+      "16.4",
+      "L6 Chondrite",
+      "B/C",
+      "A",
+      "23",
+      "20",
+      "4.610"
+     ],
+     [
+      "DOM 18517",
+      "SEM",
+      "28.4",
+      "L6 Chondrite",
+      "B/C",
+      "A/B",
+      "23",
+      "21",
+      "4.270"
+     ],
+     [
+      "DOM 18518",
+      "SEM",
+      "23.4",
+      "L5 Chondrite",
+      "B/C",
+      "A",
+      "23",
+      "20",
+      "4.460"
+     ],
+     [
+      "DOM 18519",
+      "SEM",
+      "14.1",
+      "L6 Chondrite",
+      "B/C",
+      "A",
+      "23",
+      "21",
+      "4.390"
+     ],
+     [
+      "DOM 18520",
+      "SEM",
+      "5.2",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "24",
+      "21",
+      "4.650"
+     ],
+     [
+      "DOM 18529",
+      "EMPA",
+      "1.9",
+      "L6 Chondrite",
+      "A",
+      "A",
+      "25",
+      "21",
+      "4.360"
+     ],
+     [
+      "DOM 18580",
+      "EMPA",
+      "17.2",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "19",
+      "",
+      "5.050"
+     ],
+     [
+      "DOM 18581",
+      "SEM",
+      "14.9",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "",
+      "20",
+      "4.920"
+     ],
+     [
+      "DOM 18582",
+      "SEM",
+      "19.5",
+      "L6 Chondrite",
+      "B",
+      "A/B",
+      "24",
+      "20",
+      "4.550"
+     ],
+     [
+      "DOM 18583",
+      "SEM",
+      "10.1",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "24",
+      "20",
+      "4.520"
+     ],
+     [
+      "DOM 18584",
+      "SEM",
+      "7.4",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "20",
+      "18",
+      "4.980"
+     ],
+     [
+      "DOM 18586",
+      "SEM",
+      "5.1",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "17",
+      "15",
+      "5.090"
+     ],
+     [
+      "DOM 18587",
+      "SEM",
+      "3.3",
+      "H4 Chondrite",
+      "A",
+      "A",
+      "18",
+      "7-17",
+      "5.310"
+     ],
+     [
+      "DOM 18588",
+      "EMPA",
+      "4.3",
+      "L6 Chondrite",
+      "A",
+      "A",
+      "23",
+      "",
+      "4.660"
+     ],
+     [
+      "DOM 18589",
+      "SEM",
+      "1.9",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "20",
+      "4.500"
+     ],
+     [
+      "DOM 18610",
+      "SEM",
+      "17.2",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "20",
+      "4.600"
+     ],
+     [
+      "DOM 18611",
+      "SEM",
+      "9.4",
+      "L6 Chondrite",
+      "B/C",
+      "A",
+      "23",
+      "20",
+      "4.560"
+     ],
+     [
+      "DOM 18612",
+      "SEM",
+      "16.8",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "21",
+      "4.620"
+     ],
+     [
+      "DOM 18613",
+      "SEM",
+      "14.0",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "21",
+      "4.590"
+     ],
+     [
+      "DOM 18614",
+      "SEM",
+      "27.3",
+      "L6 Chondrite",
+      "B/C",
+      "A",
+      "23",
+      "",
+      "4.620"
+     ],
+     [
+      "DOM 18615",
+      "SEM",
+      "26.7",
+      "L5 Chondrite",
+      "B",
+      "A",
+      "23",
+      "20",
+      "4.700"
+     ],
+     [
+      "DOM 18616",
+      "SEM",
+      "10.7",
+      "L5 Chondrite",
+      "B",
+      "A",
+      "23",
+      "21",
+      "4.760"
+     ],
+     [
+      "DOM 18617",
+      "SEM",
+      "30.8",
+      "L6 Chondrite",
+      "B/C",
+      "A",
+      "23",
+      "20",
+      "4.540"
+     ],
+     [
+      "DOM 18618",
+      "SEM",
+      "21.0",
+      "L6 Chondrite",
+      "B/C",
+      "A",
+      "23",
+      "",
+      "4.470"
+     ],
+     [
+      "DOM 18619",
+      "SEM",
+      "16.7",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "20",
+      "4.590"
+     ],
+     [
+      "DOM 18751",
+      "SEM",
+      "1.1",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "20",
+      "",
+      "4.790"
+     ],
+     [
+      "DOM 18752",
+      "SEM",
+      "0.8",
+      "L5 Chondrite",
+      "A/B",
+      "A",
+      "24",
+      "20",
+      "4.610"
+     ],
+     [
+      "DOM 18753",
+      "EMPA",
+      "4.1",
+      "H5 Chondrite",
+      "Be",
+      "A/B",
+      "19",
+      "16",
+      "5.120"
+     ],
+     [
+      "DOM 18754",
+      "EMPA",
+      "9.3",
+      "H6 Chondrite",
+      "B/C",
+      "A",
+      "19",
+      "17",
+      "4.960"
+     ],
+     [
+      "DOM 18755",
+      "SEM",
+      "7.2",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "20",
+      "",
+      "4.640"
+     ],
+     [
+      "DOM 18756",
+      "SEM",
+      "8.5",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "19",
+      "",
+      "5.000"
+     ],
+     [
+      "DOM 18757",
+      "SEM",
+      "11.2",
+      "L6 Chondrite",
+      "A/A",
+      "A",
+      "24",
+      "21",
+      "4.530"
+     ],
+     [
+      "DOM 18758",
+      "EMPA",
+      "5.8",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "24",
+      "",
+      "4.720"
+     ],
+     [
+      "DOM 18759",
+      "SEM",
+      "9.2",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "24",
+      "21",
+      "4.690"
+     ],
+     [
+      "DOM 18770",
+      "SEM",
+      "5.1",
+      "H5 Chondrite",
+      "A/B",
+      "A",
+      "20",
+      "18",
+      "4.940"
+     ],
+     [
+      "DOM 18771",
+      "SEM",
+      "5.7",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "19",
+      "",
+      "4.780"
+     ],
+     [
+      "DOM 18772",
+      "SEM",
+      "8.9",
+      "L6 Chondrite",
+      "A/B",
+      "A",
+      "25",
+      "21",
+      "4.580"
+     ],
+     [
+      "DOM 18773",
+      "EMPA",
+      "6.3",
+      "L6 Chondrite",
+      "A/B",
+      "A",
+      "24",
+      "21",
+      "4.530"
+     ],
+     [
+      "DOM 18774",
+      "SEM",
+      "5.1",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "19",
+      "",
+      "5.110"
+     ],
+     [
+      "DOM 18775",
+      "SEM",
+      "9.2",
+      "H5 Chondrite",
+      "A/B",
+      "A",
+      "20",
+      "",
+      "5.000"
+     ],
+     [
+      "DOM 18776",
+      "SEM",
+      "6.8",
+      "L6 Chondrite",
+      "Bc",
+      "A",
+      "24",
+      "",
+      "4.730"
+     ],
+     [
+      "DOM 18777",
+      "SEM",
+      "3.7",
+      "L6 Chondrite",
+      "B/C",
+      "A",
+      "24",
+      "21",
+      "4.690"
+     ],
+     [
+      "DOM 18778",
+      "EMPA",
+      "4.7",
+      "H6 Chondrite",
+      "B",
+      "A",
+      "20",
+      "",
+      "4.990"
+     ],
+     [
+      "DOM 18779",
+      "SEM",
+      "14.1",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "20",
+      "",
+      "5.020"
+     ],
+     [
+      "DOM 18782",
+      "EMPA",
+      "8.1",
+      "CR2 Chondrite",
+      "B",
+      "A/B",
+      "1",
+      "2-5",
+      "4.730"
+     ],
+     [
+      "DOM 18788",
+      "EMPA",
+      "2.7",
+      "LL5 Chondrite",
+      "A/B",
+      "A",
+      "30",
+      "25",
+      "3.740"
+     ],
+     [
+      "DOM 18789",
+      "EMPA",
+      "5.2",
+      "Eucrite (Brecciated)",
+      "B/C",
+      "A",
+      "",
+      "58-64",
+      "2.740"
+     ],
+     [
+      "DOM 18790",
+      "SEM",
+      "2.0",
+      "L6 Chondrite",
+      "A/B",
+      "A",
+      "24",
+      "",
+      "4.700"
+     ],
+     [
+      "DOM 18791",
+      "SEM",
+      "4.9",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "19",
+      "17",
+      "4.930"
+     ],
+     [
+      "DOM 18792",
+      "SEM",
+      "3.1",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "19",
+      "",
+      "5.030"
+     ],
+     [
+      "DOM 18793",
+      "EMPA",
+      "0.7",
+      "L6 Chondrite",
+      "A/B",
+      "A",
+      "25",
+      "21",
+      "4.460"
+     ],
+     [
+      "DOM 18794",
+      "SEM",
+      "1.6",
+      "LL6 Chondrite",
+      "A/B",
+      "A",
+      "28",
+      "25",
+      "4.020"
+     ],
+     [
+      "DOM 18795",
+      "EMPA",
+      "0.4",
+      "L5 Chondrite",
+      "",
+      "A",
+      "24",
+      "20",
+      "4.510"
+     ],
+     [
+      "DOM 18796",
+      "EMPA",
+      "0.8",
+      "L6 Chondrite",
+      "A",
+      "A",
+      "25",
+      "21",
+      "4.460"
+     ],
+     [
+      "DOM 18797",
+      "SEM",
+      "3.4",
+      "L6 Chondrite",
+      "A/B",
+      "A",
+      "24",
+      "21",
+      "4.380"
+     ],
+     [
+      "DOM 18798",
+      "SEM",
+      "2.0",
+      "L6 Chondrite",
+      "A/B",
+      "A",
+      "24",
+      "",
+      "4.580"
+     ],
+     [
+      "DOM 18799",
+      "SEM",
+      "7.0",
+      "H6 Chondrite",
+      "B",
+      "A",
+      "18",
+      "",
+      "5.060"
+     ],
+     [
+      "DOM 18803",
+      "EMPA",
+      "3.7",
+      "L3.5 Chondrite",
+      "B",
+      "A",
+      "0",
+      "10-16",
+      "4.050"
+     ],
+     [
+      "DOM 18808",
+      "EMPA",
+      "1.5",
+      "H4 Chondrite",
+      "B/C",
+      "A/B",
+      "18",
+      "16",
+      "5.110"
+     ],
+     [
+      "DOM 18850",
+      "SEM",
+      "9.8",
+      "H6 Chondrite",
+      "B/C",
+      "A",
+      "19",
+      "",
+      "5.040"
+     ],
+     [
+      "DOM 18851",
+      "EMPA",
+      "9.9",
+      "H5 Chondrite",
+      "B/C",
+      "A/B",
+      "18",
+      "16",
+      "4.180"
+     ],
+     [
+      "DOM 18852",
+      "SEM",
+      "7.4",
+      "H6 Chondrite",
+      "B/C",
+      "A",
+      "19",
+      "",
+      "5.010"
+     ],
+     [
+      "DOM 18853",
+      "SEM",
+      "8.0",
+      "H6 Chondrite",
+      "B/C",
+      "A/B",
+      "18",
+      "",
+      "5.020"
+     ],
+     [
+      "DOM 18854",
+      "SEM",
+      "8.4",
+      "H6 Chondrite",
+      "B/C",
+      "A",
+      "20",
+      "18",
+      "4.990"
+     ],
+     [
+      "DOM 18856",
+      "SEM",
+      "8.3",
+      "H6 Chondrite",
+      "B/C",
+      "A",
+      "19",
+      "17",
+      "5.080"
+     ],
+     [
+      "DOM 18857",
+      "SEM",
+      "5.5",
+      "H6 Chondrite",
+      "B/C",
+      "A/B",
+      "19",
+      "17",
+      "4.410"
+     ],
+     [
+      "DOM 18858",
+      "SEM",
+      "4.6",
+      "H5 Chondrite",
+      "B/C",
+      "A",
+      "19",
+      "17",
+      "4.320"
+     ],
+     [
+      "DOM 18859",
+      "SEM",
+      "2.5",
+      "L6 Chondrite",
+      "B/C",
+      "A",
+      "23",
+      "20",
+      "4.120"
+     ],
+     [
+      "Classification of achondrites, carbonaceous chondrites and other unusual chondrites was done using electron microprobe analysis. Classification of the ordinary chondrites in Table 1 & 2 was done by Energy Dispersive Spectroscopic (EDS) methods using a Scanning Electron Microscope (SEM). This can include the analysis of several olivine and pyroxene grains to determine the approximate Fayalite and Ferrosilite values of the silicates, grouping them into H, L or LL chondrites. Petrologic types are determined by optical microscopy and are assigned based on the distinctiveness of chondrule boundaries on broken surfaces of a 1-3 g chip. While this technique is suitable for general characterization and delineation of equilibrated ordinary chondrites, those undertaking detailed study of any meteorite classified by optical methods alone should use caution. It is recommended that a polished thin section be requested to accompany any chip and appropriate steps for a more detailed characterization should be undertaken by the user. (Cari Corrigan, Smithsonian Institution)"
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Table 2:  New Specimens of Special Petrological Type",
+   "url": "https://curator.jsc.nasa.gov/antmet/amn/amnmar24/table2.cfm",
+   "text": "Volume 47 No. 1 \u2013 March 2024 \r\n\n          Table 2. Newly Classified Meteorites Listed by Type\n\n           Achondrites\n\n                Sample Number\t\r\n\n                Weight (g)\t\r\n                Classification\t\r\n                Weathering\t\r\n                Fracturing\t\r\n                %Fa\t\r\n                %Fs\t\r\n                Magnetic Susceptibility\t\r\n\n\t\t\tDOM 18789\tEMPA\t5.2\tEucrite (Brecciated) \tB/C\tA\t\t58-64\t2.740\n\n         Carbonaceous Chondrites\n\n                Sample Number\t\r\n\n                Weight (g)\t\r\n                Classification\t\r\n                Weathering\t\r\n                Fracturing\t\r\n                %Fa\t\r\n                %Fs\t\r\n                Magnetic Susceptibility\t\r\n\n\t\t\tDOM 18782\tEMPA\t8.1\tCR2 Chondrite \tB\tA/B\t1\t2-5\t4.730\n\n           H type\n\n                Sample Number\t\r\n\n                Weight (g)\t\r\n                Classification\t\r\n                Weathering\t\r\n                Fracturing\t\r\n                %Fa\t\r\n                %Fs\t\r\n                Magnetic Susceptibility\t\r\n\n\tDOM 18027\t\t124.0\tH4 Chondrite \tB\tB\t18\t15\t5.090\n\n\tDOM 18360\t\t4.8\tH6 Chondrite\tB\tA\t18\t\t4.910\n\n\tDOM 18362\t\t13.2\tH5 Chondrite \tB\tA/B\t19\t\t5.060\n\n\tDOM 18364\t\t17.2\tH6 Chondrite\tB/C\tA/B\t18\t\t4.800\n\n\tDOM 18365\t\t4.7\tH6 Chondrite\tB/C\tA/B\t18\t\t5.100\n\n\tDOM 18366\t\t12.1\tH6 Chondrite\tB\tA\t18\t\t4.860\n\n\tDOM 18367\t\t13.9\tH6 Chondrite\tB\tA\t18\t\t4.900\n\n\tDOM 18368\t\t8.1\tH5 Chondrite \tB\tA\t18\t17\t4.940\n\n\tDOM 18369\t\t5.3\tH5 Chondrite \tB\tA/B\t17\t\t5.310\n\n\tDOM 18424\t\t4.6\tH6 Chondrite\tB/C\tA\t19\t17\t4.950\n\n\tDOM 18426\t\t1.4\tH6 Chondrite\tA/B\tA\t19\t17\t5.020\n\n\tDOM 18427\t\t1.3\tH6 Chondrite\tA/B\tA\t19\t17\t4.940\n\n\tDOM 18428\t\t1.7\tH6 Chondrite\tA/B\tA\t18\t16\t4.950\n\n\tDOM 18440\t\t1.5\tH6 Chondrite\tA/B\tA\t19\t18\t4.900\n\n\tDOM 18506\t\t9.7\tH5 Chondrite \tB\tA\t18\t16\t4.810\n\n\tDOM 18580\t\t17.2\tH6 Chondrite\tA/B\tA\t19\t\t5.050\n\n\tDOM 18584\t\t7.4\tH6 Chondrite\tA/B\tA\t20\t18\t4.980\n\n\tDOM 18586\t\t5.1\tH6 Chondrite\tA/B\tA\t17\t15\t5.090\n\n\tDOM 18587\t\t3.3\tH4 Chondrite \tA\tA\t18\t7-17\t5.310\n\n\tDOM 18753\t\t4.1\tH5 Chondrite \tBe\tA/B\t19\t16\t5.120\n\n\tDOM 18791\t\t4.9\tH6 Chondrite\tA/B\tA\t19\t17\t4.930\n\n\tDOM 18808\t\t1.5\tH4 Chondrite \tB/C\tA/B\t18\t16\t5.110\n\n           L type\n\n                Sample Number\t\r\n\n                Weight (g)\t\r\n                Classification\t\r\n                Weathering\t\r\n                Fracturing\t\r\n                %Fa\t\r\n                %Fs\t\r\n\n                Magnetic Susceptibility\t\r\n\n\tDOM 18023\tEMPA\t177.5\tL6 Chondrite \tB/C\tB/C\t24\t21\t4.500\n\n\tDOM 18054\tEMPA\t79.6\tL3.5 Chondrite \tA/B\tA\t1\t1-18\t3.810\n\n\tDOM 18055\tSEM\t83.9\tL6 Chondrite \tB/C\tA/B\t\t20\t4.750\n\n\tDOM 18363\tSEM\t9.9\tL6 Chondrite \tB\tA\t23\t\t4.530\n\n\tDOM 18420\tEMPA\t8.7\tL3.6 Chondrite \tB\tA/B\t2\t22\t4.640\n\n\tDOM 18421\tSEM\t12.7\tL6 Chondrite \tB\tA\t23\t21\t4.600\n\n\tDOM 18422\tSEM\t7.5\tL6 Chondrite \tB\tA\t23\t20\t4.690\n\n\tDOM 18423\tSEM\t4.8\tL6 Chondrite \tA/B\tA\t23\t\t4.670\n\n\tDOM 18425\tSEM\t2.3\tL5 Chondrite \tB\tA\t24\t20\t4.570\n\n\tDOM 18429\tSEM\t2.8\tL6 Chondrite \tB\tA\t23\t20\t4.610\n\n\tDOM 18441\tSEM\t1.1\tL3.6 Chondrite \tB/C\tA\t14\t20\t5.070\n\n\tDOM 18442\tEMPA\t1.4\tL6 Chondrite \tB\tA\t24\t21\t4.490\n\n\tDOM 18443\tSEM\t1.8\tL6 Chondrite \tB\tA\t24\t21\t4.610\n\n\tDOM 18445\tSEM\t1.6\tL6 Chondrite \tB\tA\t23\t21\t4.620\n\n\tDOM 18446\tSEM\t2.3\tL6 Chondrite \tB\tA\t24\t21\t4.730\n\n\tDOM 18447\tSEM\t1.0\tL3.5 Chondrite \tB\tA\t22\t12-28\t4.190\n\n\tDOM 18448\tEMPA\t2.6\tL6 Chondrite \tB\tA\t24\t21\t4.600\n\n\tDOM 18449\tSEM\t4.4\tL6 Chondrite \tB\tA\t24\t20\t4.570\n\n\tDOM 18520\tSEM\t5.2\tL6 Chondrite \tB\tA\t24\t21\t4.650\n\n\tDOM 18529\tEMPA\t1.9\tL6 Chondrite \tA\tA\t25\t21\t4.360\n\n\tDOM 18581\tSEM\t14.9\tL6 Chondrite \tB\tA\t\t20\t4.920\n\n\tDOM 18582\tSEM\t19.5\tL6 Chondrite \tB\tA/B\t24\t20\t4.550\n\n\tDOM 18583\tSEM\t10.1\tL6 Chondrite \tB\tA\t24\t20\t4.520\n\n\tDOM 18588\tEMPA\t4.3\tL6 Chondrite \tA\tA\t23\t\t4.660\n\n\tDOM 18589\tSEM\t1.9\tL6 Chondrite \tB\tA\t23\t20\t4.500\n\n\tDOM 18610\tSEM\t17.2\tL6 Chondrite \tB\tA\t23\t20\t4.600\n\n\tDOM 18611\tSEM\t9.4\tL6 Chondrite \tB/C\tA\t23\t20\t4.560\n\n\tDOM 18612\tSEM\t16.8\tL6 Chondrite \tB\tA\t23\t21\t4.620\n\n\tDOM 18613\tSEM\t14.0\tL6 Chondrite \tB\tA\t23\t21\t4.590\n\n\tDOM 18614\tSEM\t27.3\tL6 Chondrite \tB/C\tA\t23\t\t4.620\n\n\tDOM 18615\tSEM\t26.7\tL5 Chondrite \tB\tA\t23\t20\t4.700\n\n\tDOM 18616\tSEM\t10.7\tL5 Chondrite \tB\tA\t23\t21\t4.760\n\n\tDOM 18617\tSEM\t30.8\tL6 Chondrite \tB/C\tA\t23\t20\t4.540\n\n\tDOM 18618\tSEM\t21.0\tL6 Chondrite \tB/C\tA\t23\t\t4.470\n\n\tDOM 18619\tSEM\t16.7\tL6 Chondrite \tB\tA\t23\t20\t4.590\n\n\tDOM 18795\tEMPA\t0.4\tL5 Chondrite \tB/C\tA\t24\t20\t4.510\n\n\tDOM 18803\tEMPA\t3.7\tL3.5 Chondrite \tB\tA\t0\t10-16\t4.050\n\n           LL type\n\n                Sample Number\t\r\n\n                Weight (g)\t\r\n                Classification\t\r\n                Weathering\t\r\n                Fracturing\t\r\n                %Fa\t\r\n                %Fs\t\r\n\n                Magnetic Susceptibility\t\r\n\n\t\tDOM 18788\tEMPA\t2.7\tLL5 Chondrite \tA/B\tA\t30\t25\t3.740\n\n\t\tFooter\n\n\t\tSkip to Website Contact Info\n\n\t\t\tFreedom of Information Act\n\n\t\t\tNASA Privacy Policy, Accessibility  and Important Notices\n\n\t\t\tInformation-Dissemination Priorities and Inventories\n\n\t\t\tEqual Employment Opportunity Data Posted Pursuant to the No Fear Act\n\n\t\t\tBudgets, Strategic Plans and Accountability Reports\n\n\t\t\tUSA.gov\n\n\t\t\tDownload Adobe Reader\n\n\t\tNational Aeronautics and Space Administration Information \r\n\n\t\t\tResponsible NASA Official: Laura M. Lucier\n\n\t\t\tWebsite Curator: ARES Developers\n\n\t\t\tLast Updated: Apr 28, 2026\n\n\t\t\tSite Map\n\n\t\t\tA compliant PDF will be provided upon request.\nContact site curator.\n\n            Bottom Navigation\n\n                Home\r\n                |\r\n\n                Lunar\r\n                |\r\n\n             Meteorites\r\n             |\r\n\n                Stardust\r\n                |\r\n\n                Genesis\r\n                |\r\n\n                Cosmic Dust\r\n                |\r\n\n                Microparticle Impacts\r\n                |\r\n\n                Hayabusa\r\n                |\r\n\n                Hayabusa2\r\n                |\r\n\n                OSIRIS-REx\r\n                |\r\n\n                About Us",
+   "tables": [
+    [
+     [
+      "Sample Number",
+      "",
+      "Weight (g)",
+      "Classification",
+      "Weathering",
+      "Fracturing",
+      "%Fa",
+      "%Fs",
+      "Magnetic Susceptibility"
+     ],
+     [
+      "DOM 18027",
+      "",
+      "124.0",
+      "H4 Chondrite",
+      "B",
+      "B",
+      "18",
+      "15",
+      "5.090"
+     ],
+     [
+      "DOM 18360",
+      "",
+      "4.8",
+      "H6 Chondrite",
+      "B",
+      "A",
+      "18",
+      "",
+      "4.910"
+     ],
+     [
+      "DOM 18362",
+      "",
+      "13.2",
+      "H5 Chondrite",
+      "B",
+      "A/B",
+      "19",
+      "",
+      "5.060"
+     ],
+     [
+      "DOM 18364",
+      "",
+      "17.2",
+      "H6 Chondrite",
+      "B/C",
+      "A/B",
+      "18",
+      "",
+      "4.800"
+     ],
+     [
+      "DOM 18365",
+      "",
+      "4.7",
+      "H6 Chondrite",
+      "B/C",
+      "A/B",
+      "18",
+      "",
+      "5.100"
+     ],
+     [
+      "DOM 18366",
+      "",
+      "12.1",
+      "H6 Chondrite",
+      "B",
+      "A",
+      "18",
+      "",
+      "4.860"
+     ],
+     [
+      "DOM 18367",
+      "",
+      "13.9",
+      "H6 Chondrite",
+      "B",
+      "A",
+      "18",
+      "",
+      "4.900"
+     ],
+     [
+      "DOM 18368",
+      "",
+      "8.1",
+      "H5 Chondrite",
+      "B",
+      "A",
+      "18",
+      "17",
+      "4.940"
+     ],
+     [
+      "DOM 18369",
+      "",
+      "5.3",
+      "H5 Chondrite",
+      "B",
+      "A/B",
+      "17",
+      "",
+      "5.310"
+     ],
+     [
+      "DOM 18424",
+      "",
+      "4.6",
+      "H6 Chondrite",
+      "B/C",
+      "A",
+      "19",
+      "17",
+      "4.950"
+     ],
+     [
+      "DOM 18426",
+      "",
+      "1.4",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "19",
+      "17",
+      "5.020"
+     ],
+     [
+      "DOM 18427",
+      "",
+      "1.3",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "19",
+      "17",
+      "4.940"
+     ],
+     [
+      "DOM 18428",
+      "",
+      "1.7",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "18",
+      "16",
+      "4.950"
+     ],
+     [
+      "DOM 18440",
+      "",
+      "1.5",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "19",
+      "18",
+      "4.900"
+     ],
+     [
+      "DOM 18506",
+      "",
+      "9.7",
+      "H5 Chondrite",
+      "B",
+      "A",
+      "18",
+      "16",
+      "4.810"
+     ],
+     [
+      "DOM 18580",
+      "",
+      "17.2",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "19",
+      "",
+      "5.050"
+     ],
+     [
+      "DOM 18584",
+      "",
+      "7.4",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "20",
+      "18",
+      "4.980"
+     ],
+     [
+      "DOM 18586",
+      "",
+      "5.1",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "17",
+      "15",
+      "5.090"
+     ],
+     [
+      "DOM 18587",
+      "",
+      "3.3",
+      "H4 Chondrite",
+      "A",
+      "A",
+      "18",
+      "7-17",
+      "5.310"
+     ],
+     [
+      "DOM 18753",
+      "",
+      "4.1",
+      "H5 Chondrite",
+      "Be",
+      "A/B",
+      "19",
+      "16",
+      "5.120"
+     ],
+     [
+      "DOM 18791",
+      "",
+      "4.9",
+      "H6 Chondrite",
+      "A/B",
+      "A",
+      "19",
+      "17",
+      "4.930"
+     ],
+     [
+      "DOM 18808",
+      "",
+      "1.5",
+      "H4 Chondrite",
+      "B/C",
+      "A/B",
+      "18",
+      "16",
+      "5.110"
+     ]
+    ],
+    [
+     [
+      "Sample Number",
+      "",
+      "Weight (g)",
+      "Classification",
+      "Weathering",
+      "Fracturing",
+      "%Fa",
+      "%Fs",
+      "Magnetic Susceptibility"
+     ],
+     [
+      "DOM 18023",
+      "EMPA",
+      "177.5",
+      "L6 Chondrite",
+      "B/C",
+      "B/C",
+      "24",
+      "21",
+      "4.500"
+     ],
+     [
+      "DOM 18054",
+      "EMPA",
+      "79.6",
+      "L3.5 Chondrite",
+      "A/B",
+      "A",
+      "1",
+      "1-18",
+      "3.810"
+     ],
+     [
+      "DOM 18055",
+      "SEM",
+      "83.9",
+      "L6 Chondrite",
+      "B/C",
+      "A/B",
+      "",
+      "20",
+      "4.750"
+     ],
+     [
+      "DOM 18363",
+      "SEM",
+      "9.9",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "",
+      "4.530"
+     ],
+     [
+      "DOM 18420",
+      "EMPA",
+      "8.7",
+      "L3.6 Chondrite",
+      "B",
+      "A/B",
+      "2",
+      "22",
+      "4.640"
+     ],
+     [
+      "DOM 18421",
+      "SEM",
+      "12.7",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "21",
+      "4.600"
+     ],
+     [
+      "DOM 18422",
+      "SEM",
+      "7.5",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "20",
+      "4.690"
+     ],
+     [
+      "DOM 18423",
+      "SEM",
+      "4.8",
+      "L6 Chondrite",
+      "A/B",
+      "A",
+      "23",
+      "",
+      "4.670"
+     ],
+     [
+      "DOM 18425",
+      "SEM",
+      "2.3",
+      "L5 Chondrite",
+      "B",
+      "A",
+      "24",
+      "20",
+      "4.570"
+     ],
+     [
+      "DOM 18429",
+      "SEM",
+      "2.8",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "20",
+      "4.610"
+     ],
+     [
+      "DOM 18441",
+      "SEM",
+      "1.1",
+      "L3.6 Chondrite",
+      "B/C",
+      "A",
+      "14",
+      "20",
+      "5.070"
+     ],
+     [
+      "DOM 18442",
+      "EMPA",
+      "1.4",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "24",
+      "21",
+      "4.490"
+     ],
+     [
+      "DOM 18443",
+      "SEM",
+      "1.8",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "24",
+      "21",
+      "4.610"
+     ],
+     [
+      "DOM 18445",
+      "SEM",
+      "1.6",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "21",
+      "4.620"
+     ],
+     [
+      "DOM 18446",
+      "SEM",
+      "2.3",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "24",
+      "21",
+      "4.730"
+     ],
+     [
+      "DOM 18447",
+      "SEM",
+      "1.0",
+      "L3.5 Chondrite",
+      "B",
+      "A",
+      "22",
+      "12-28",
+      "4.190"
+     ],
+     [
+      "DOM 18448",
+      "EMPA",
+      "2.6",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "24",
+      "21",
+      "4.600"
+     ],
+     [
+      "DOM 18449",
+      "SEM",
+      "4.4",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "24",
+      "20",
+      "4.570"
+     ],
+     [
+      "DOM 18520",
+      "SEM",
+      "5.2",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "24",
+      "21",
+      "4.650"
+     ],
+     [
+      "DOM 18529",
+      "EMPA",
+      "1.9",
+      "L6 Chondrite",
+      "A",
+      "A",
+      "25",
+      "21",
+      "4.360"
+     ],
+     [
+      "DOM 18581",
+      "SEM",
+      "14.9",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "",
+      "20",
+      "4.920"
+     ],
+     [
+      "DOM 18582",
+      "SEM",
+      "19.5",
+      "L6 Chondrite",
+      "B",
+      "A/B",
+      "24",
+      "20",
+      "4.550"
+     ],
+     [
+      "DOM 18583",
+      "SEM",
+      "10.1",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "24",
+      "20",
+      "4.520"
+     ],
+     [
+      "DOM 18588",
+      "EMPA",
+      "4.3",
+      "L6 Chondrite",
+      "A",
+      "A",
+      "23",
+      "",
+      "4.660"
+     ],
+     [
+      "DOM 18589",
+      "SEM",
+      "1.9",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "20",
+      "4.500"
+     ],
+     [
+      "DOM 18610",
+      "SEM",
+      "17.2",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "20",
+      "4.600"
+     ],
+     [
+      "DOM 18611",
+      "SEM",
+      "9.4",
+      "L6 Chondrite",
+      "B/C",
+      "A",
+      "23",
+      "20",
+      "4.560"
+     ],
+     [
+      "DOM 18612",
+      "SEM",
+      "16.8",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "21",
+      "4.620"
+     ],
+     [
+      "DOM 18613",
+      "SEM",
+      "14.0",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "21",
+      "4.590"
+     ],
+     [
+      "DOM 18614",
+      "SEM",
+      "27.3",
+      "L6 Chondrite",
+      "B/C",
+      "A",
+      "23",
+      "",
+      "4.620"
+     ],
+     [
+      "DOM 18615",
+      "SEM",
+      "26.7",
+      "L5 Chondrite",
+      "B",
+      "A",
+      "23",
+      "20",
+      "4.700"
+     ],
+     [
+      "DOM 18616",
+      "SEM",
+      "10.7",
+      "L5 Chondrite",
+      "B",
+      "A",
+      "23",
+      "21",
+      "4.760"
+     ],
+     [
+      "DOM 18617",
+      "SEM",
+      "30.8",
+      "L6 Chondrite",
+      "B/C",
+      "A",
+      "23",
+      "20",
+      "4.540"
+     ],
+     [
+      "DOM 18618",
+      "SEM",
+      "21.0",
+      "L6 Chondrite",
+      "B/C",
+      "A",
+      "23",
+      "",
+      "4.470"
+     ],
+     [
+      "DOM 18619",
+      "SEM",
+      "16.7",
+      "L6 Chondrite",
+      "B",
+      "A",
+      "23",
+      "20",
+      "4.590"
+     ],
+     [
+      "DOM 18795",
+      "EMPA",
+      "0.4",
+      "L5 Chondrite",
+      "B/C",
+      "A",
+      "24",
+      "20",
+      "4.510"
+     ],
+     [
+      "DOM 18803",
+      "EMPA",
+      "3.7",
+      "L3.5 Chondrite",
+      "B",
+      "A",
+      "0",
+      "10-16",
+      "4.050"
+     ]
+    ]
+   ]
+  }
+ ],
+ "petdes": [
+  {
+   "sample": "DOM18023",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18023",
+   "text": "Sample Number\t\r\n                        DOM 18023\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25138\t\r\n\n                        Dimensions (cm)\t\r\n                        5.5 x 4.5 x 4.5\t\r\n\n                        Weight (g)\t\r\n                        177.54\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 24;Ferrosilite (mol%): 21\t\r\n\n                          Weathering\t\r\n\n                          B/C\t\r\n\n                          Fracturing\t\r\n\n                          B/C\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 75% black, shiny fusion crust with pitting and minimal oxidation halos throughout. The top of the sample has exposed matrix that is oxidized to a red/brown color. There is one long fracture on the west side of the exterior. The interior is a dark grey, matrix with oxidation spots throughout the exposed interior surface, that are red/orange in color.  There are  black inclusions approximately 2-3 mm in size visible on the interior.\t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18027",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18027",
+   "text": "Sample Number\t\r\n                        DOM 18027\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25190\t\r\n\n                        Dimensions (cm)\t\r\n                        4.5 x 5.0 x 4.0\t\r\n\n                        Weight (g)\t\r\n                        123.99\t\r\n\n                        Original Classification\t\r\n                        H4 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 18;Ferrosilite (mol%): 15\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          B\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 98% fusion crust, with small fractures across the surface.  There is shallow pitting with iridescent halos. The exposed matrix is oxidized to red/brown.  The oxidization is too dark to determine the matrix from the surface. The interior has a light grey matrix with dark grey inclusions.  There are 3-4 mm dark grey inclusions. There are white inclusions present that are approximately 1 mm in size.\t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18054",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18054",
+   "text": "Sample Number\t\r\n                        DOM 18054\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25144\t\r\n\n                        Dimensions (cm)\t\r\n                        4.7 x 5.0 x 3.0\t\r\n\n                        Weight (g)\t\r\n                        79.56\t\r\n\n                        Original Classification\t\r\n                        L3.5 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 1;Ferrosilite (mol%): 1-18\t\r\n\n                          Weathering\t\r\n\n                          A/B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Kellye Pando\t\r\n\n                          Black rough fusion crust with mosaic fracturing covers 55% of the exterior.  There is pitting and some radial flow lines present.  Areas without fusion crust show dark brown matrix with large round inclusions up to 7 mm that range in color from dark grey/brown to light grey/white.  Interior is the same dark brown matrix with large round inclusions and orange rust throughout. \t\r\n\n                          Thin Section Description\r\n\n                              (,,2)\r\n\n                            - Cari Corrigan, Tim McCoy\t\r\n\n                        The section is composed of chondrules that range up to 2 mm in size with a variety of textures, some of which contain mesostasis glass in a fine-grained dark matrix of silicates, metal and troilite.  Polysynthetically twinned pyroxene is common.  Weathering is moderate with staining and patches of iron oxides. Olivines range from Fa1-42 and pyroxenes from Fs1-18Wo0.2-1. The meteorite is a type L3 chondrite, estimated subtype ~3.5.\t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18055",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18055",
+   "text": "Sample Number\t\r\n                        DOM 18055\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25319\t\r\n\n                        Dimensions (cm)\t\r\n                        4.6 X 3.1 X 2.7\t\r\n\n                        Weight (g)\t\r\n                        83.93\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Ferrosilite (mol%): 20\t\r\n\n                          Weathering\t\r\n\n                          B/C\t\r\n\n                          Fracturing\t\r\n\n                          A/B\t\r\n\n                          Macroscopic Description - Kellye Pando\t\r\n\n                          A very dark brown/black, smooth fusion crust that is pitted and has iridescent weathering haloes and minor fracturing covers about 97% of the exterior of the rock.  Areas without fusion crust show grey matrix that is mostly covered with dark orange/brown rust.  There are dark grey/black inclusions smaller than 0.5 mm visible.  Interior matrix is mostly rusted to a dark orange/brown color with black inclusions less than 0.5 mm and metal throughout.  There are some areas of dark red/brown rust.\t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided.\t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18360",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18360",
+   "text": "Sample Number\t\r\n                        DOM 18360\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25447\t\r\n\n                        Dimensions (cm)\t\r\n                        2.0 x 1.5 x 1.0\t\r\n\n                        Weight (g)\t\r\n                        4.78\t\r\n\n                        Original Classification\t\r\n                        H6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 18\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 80% black fusion crust with an iridescent sheen. The remaining exterior is oxidized to an orange/brown color. There are white evaporates present on the exterior. The interior matrix is dark grey with orange/brown oxidation throughout.  There are very small white specks throughout interior. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18362",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18362",
+   "text": "Sample Number\t\r\n                        DOM 18362\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25424\t\r\n\n                        Dimensions (cm)\t\r\n                        2.50 x 1.75 x 1.25\t\r\n\n                        Weight (g)\t\r\n                        13.18\t\r\n\n                        Original Classification\t\r\n                        H5 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 19\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A/B\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 95% black fusion crust.  There is shallow pitting throughout with oxidation halos that are iridescent. The oxidation is dark red/brown in color.  There are minor fractures present on the exterior. The interior has a thick orange/brown oxidation ring under the fusion crust  The interior matrix is light grey in color with white evaporites present. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18363",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18363",
+   "text": "Sample Number\t\r\n                        DOM 18363\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25433\t\r\n\n                        Dimensions (cm)\t\r\n                        2.50 x 2.0 x 1.25\t\r\n\n                        Weight (g)\t\r\n                        9.87\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 23\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 90% black fusion crust with pitting. The exposed matrix is oxidized to orange/brown There is an iridescent sheen to the black fusion crust. The interior has a light grey matrix with dark grey inclusions.  There is oxidation present in the interior that is orange/brown in color. There are also white inclusions that are approximately 1-2 mm in size. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18364",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18364",
+   "text": "Sample Number\t\r\n                        DOM 18364\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25419\t\r\n\n                        Dimensions (cm)\t\r\n                        3.0 x 1.50 x 1.75\t\r\n\n                        Weight (g)\t\r\n                        17.20\t\r\n\n                        Original Classification\t\r\n                        H6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 18\t\r\n\n                          Weathering\t\r\n\n                          B/C\t\r\n\n                          Fracturing\t\r\n\n                          A/B\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 90% black iridescent fusion crust. The exterior is smooth with little pitting.  The remaining exterior and exposed matrix are oxidized to an orange/brown color. There is one long fracture visible on the exterior. The interior has a dark grey matrix, with approximately 98% oxidation to an orange/brown. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18365",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18365",
+   "text": "Sample Number\t\r\n                        DOM 18365\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25435\t\r\n\n                        Dimensions (cm)\t\r\n                        2.5 x 2.0 x 1.0\t\r\n\n                        Weight (g)\t\r\n                        4.70\t\r\n\n                        Original Classification\t\r\n                        H6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 18\t\r\n\n                          Weathering\t\r\n\n                          B/C\t\r\n\n                          Fracturing\t\r\n\n                          A/B\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 10% black fusion crust.  The remaining exterior is oxidized to an orange/brown color with white evaporites present on the surface. The interior matrix is fine grained, and dark grey in color. There is orange oxidation present throughout in the interior. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18366",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18366",
+   "text": "Sample Number\t\r\n                        DOM 18366\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25413\t\r\n\n                        Dimensions (cm)\t\r\n                        2.5 x 2.0 x 1.5\t\r\n\n                        Weight (g)\t\r\n                        12.09\t\r\n\n                        Original Classification\t\r\n                        H6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 18\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 85% black fusion crust, with minor pitting. The remaining exterior has prismatic oxidation that ranges from red to green. The interior has a fine grained, dark grey matrix.  The interior is oxidized to orange/brown with small white specks visible on the cut surface. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18367",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18367",
+   "text": "Sample Number\t\r\n                        DOM 18367\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25405\t\r\n\n                        Dimensions (cm)\t\r\n                        2.5 x 2.5 x 1.75\t\r\n\n                        Weight (g)\t\r\n                        13.88\t\r\n\n                        Original Classification\t\r\n                        H6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 18\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 85% black fusion crust, with minor pitting. The remaining exterior has prismatic oxidation that ranges from red to green. The interior has a fine grained, dark grey matrix.  The interior is oxidized to orange/brown with small white specks visible on the cut surface. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18368",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18368",
+   "text": "Sample Number\t\r\n                        DOM 18368\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25348\t\r\n\n                        Dimensions (cm)\t\r\n                        2.5 x 1.75 x 1.25\t\r\n\n                        Weight (g)\t\r\n                        8.06\t\r\n\n                        Original Classification\t\r\n                        H5 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 18;Ferrosilite (mol%): 17\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 95% black fusion crust with pitting that has oxidation halos that are dark red/brown in color. The pitting is present across the whole exterior. The sample has a rough exterior with minor fracturing throughout.  The interior matrix is light grey in color with dark grey inclusions.  There is orange oxidation throughout with small, white inclusions approximately 1-2 mm in size. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18369",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18369",
+   "text": "Sample Number\t\r\n                        DOM 18369\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25367\t\r\n\n                        Dimensions (cm)\t\r\n                        2.5 x 2.0 x 1.0\t\r\n\n                        Weight (g)\t\r\n                        5.33\t\r\n\n                        Original Classification\t\r\n                        H5 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 17\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A/B\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 95% black fusion crust with pitting that has oxidation halos that are dark red/brown in color. The pitting is present across the whole exterior. The sample has a rough exterior with minor fracturing throughout.  The interior matrix is light grey in color with dark grey inclusions.  There is orange oxidation throughout with small, white inclusions approximately 1-2 mm in size. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18420",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18420",
+   "text": "Sample Number\t\r\n                        DOM 18420\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25198\t\r\n\n                        Dimensions (cm)\t\r\n                        2.0 x 2.5 x 1.0\t\r\n\n                        Weight (g)\t\r\n                        8.66\t\r\n\n                        Original Classification\t\r\n                        L3.6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 2;Ferrosilite (mol%): 22\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A/B\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 95% black fusion crust with large oxidation halos and shallow pitting. The visible matrix is light grey in color and has oxidation throughout. The interior matrix is fine grained with red/brown inclusions approximately 3-4 mm in size. There are white flecks present on cut surface. \t\r\n\n                          Thin Section Description\r\n\n                              (,2)\r\n\n                            - Cari Corrigan, Tim McCoy\t\r\n\n                        The section exhibits numerous well-defined chondrules, up to 1.5 mm, in a black matrix of fine-grained silicates, metal and troilite.  Weak shock effects are present. Polysynthetically twinned pyroxene is common.  The meteorite is moderately weathered.  Olivines are unequilibrated and range in composition from Fa2-26 and pyroxene from Fs22Wo1.  The meteorite is an L3 chondrite, estimated subtype 3.6.\t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18421",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18421",
+   "text": "Sample Number\t\r\n                        DOM 18421\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25197\t\r\n\n                        Dimensions (cm)\t\r\n                        2.5 x 2.0 x 2.5\t\r\n\n                        Weight (g)\t\r\n                        12.75\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 23;Ferrosilite (mol%): 21\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has a 95% black fusion crust.  There is shallow pitting and oxidation halos across fusion crust. The visible matrix is light grey in color with red/brown oxidation. The interior matrix has red/orange oxidation with small black inclusions. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18422",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18422",
+   "text": "Sample Number\t\r\n                        DOM 18422\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25199\t\r\n\n                        Dimensions (cm)\t\r\n                        3.0 x 1.5 x 1.25\t\r\n\n                        Weight (g)\t\r\n                        7.54\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 23;Ferrosilite (mol%): 20\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          There is 95% black fusion crust with iridescent sheen. The exterior is smooth with no visible fractures. The visible matrix is light grey in color, oxidized to a deep red/brown color. The interior is completely oxidized to a red/orange color. There are visible black inclusions along with metallic flecks. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18423",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18423",
+   "text": "Sample Number\t\r\n                        DOM 18423\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25228\t\r\n\n                        Dimensions (cm)\t\r\n                        2.0 x 1.5 x 1.0\t\r\n\n                        Weight (g)\t\r\n                        4.77\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 23\t\r\n\n                          Weathering\t\r\n\n                          A/B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 98% black fusion crust with the remaining areas oxidized to a deep red. The exterior is smooth with no visible matrix. The interior has a dark grey to black matrix with oxidation throughout. There are small white inclusions present on the cut surface. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18424",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18424",
+   "text": "Sample Number\t\r\n                        DOM 18424\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25221\t\r\n\n                        Dimensions (cm)\t\r\n                        2.0 x 1.5 x 1.0\t\r\n\n                        Weight (g)\t\r\n                        4.60\t\r\n\n                        Original Classification\t\r\n                        H6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 19;Ferrosilite (mol%): 17\t\r\n\n                          Weathering\t\r\n\n                          B/C\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 98% fusion crust, with most of the crust oxidized to a deep red/brown. There is an iridescent sheen to the black fusion crust, with shallow pitting. The exposed matrix is completely oxidized.  The interior matrix is dark grey/black with orange oxidation.  There are black round inclusions approximately 2-3 mm in size. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18425",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18425",
+   "text": "Sample Number\t\r\n                        DOM 18425\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25246\t\r\n\n                        Dimensions (cm)\t\r\n                        1.5 x 1.0 x 0.75\t\r\n\n                        Weight (g)\t\r\n                        2.34\t\r\n\n                        Original Classification\t\r\n                        L5 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 24;Ferrosilite (mol%): 20\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 98% black fusion crust. The exterior is smooth with minimal pitting.  The exposed matrix is oxidized to red/orange color. There are some white marks on the exposed matrix. The interior matrix is dark grey/black in color with oxidation throughout.  There are visible metallic specks present on cut surface. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18426",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18426",
+   "text": "Sample Number\t\r\n                        DOM 18426\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25232\t\r\n\n                        Dimensions (cm)\t\r\n                        1.5 x 1.0 x 1.0\t\r\n\n                        Weight (g)\t\r\n                        1.38\t\r\n\n                        Original Classification\t\r\n                        H6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 19;Ferrosilite (mol%): 17\t\r\n\n                          Weathering\t\r\n\n                          A/B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 95% black fusion crust oxidized to red/orange color. The exterior is smooth with one visible fracture, but no exposed matrix.  \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18427",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18427",
+   "text": "Sample Number\t\r\n                        DOM 18427\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25213\t\r\n\n                        Dimensions (cm)\t\r\n                        1.50 x 0.75 x 0.75\t\r\n\n                        Weight (g)\t\r\n                        1.26\t\r\n\n                        Original Classification\t\r\n                        H6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 19;Ferrosilite (mol%): 17\t\r\n\n                          Weathering\t\r\n\n                          A/B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 95% black fusion crust, oxidized to deep red/brown color. The sample has a pebble like texture with no visible fractures. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18428",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18428",
+   "text": "Sample Number\t\r\n                        DOM 18428\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25217\t\r\n\n                        Dimensions (cm)\t\r\n                        1.50 x 1.50 x 0.50\t\r\n\n                        Weight (g)\t\r\n                        1.66\t\r\n\n                        Original Classification\t\r\n                        H6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 18;Ferrosilite (mol%): 16\t\r\n\n                          Weathering\t\r\n\n                          A/B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 98% black fusion crust oxidized to a deep red. The exterior is smooth with no visible matrix. The interior has a dark grey to black matrix with oxidation throughout. There are small white inclusions present on the cut surface. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18429",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18429",
+   "text": "Sample Number\t\r\n                        DOM 18429\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25210\t\r\n\n                        Dimensions (cm)\t\r\n                        2.0 x 1.0 x 1.0\t\r\n\n                        Weight (g)\t\r\n                        2.85\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 23;Ferrosilite (mol%): 20\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 95% fusion crust, with most of the crust oxidized to a deep red/brown. There is an iridescent sheen to the black fusion crust, with shallow pitting. The exposed matrix is light grey and almost completely oxidized.  The interior matrix is light grey/black with red/orange oxidation.  There are black inclusions and metallic specks across the interior. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18440",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18440",
+   "text": "Sample Number\t\r\n                        DOM 18440\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25244\t\r\n\n                        Dimensions (cm)\t\r\n                        1.5 x 1.0 x 0.75\t\r\n\n                        Weight (g)\t\r\n                        1.45\t\r\n\n                        Original Classification\t\r\n                        H6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 19;Ferrosilite (mol%): 18\t\r\n\n                          Weathering\t\r\n\n                          A/B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The sample has 95% black fusion crust, with dark red/brown oxidation covering the remaining 5% or the exterior.  There is pitting across the surface with an iridescent sheen. There is no visible matrix present on the surface. The interior is dark grey with dark red/brown oxidation. No distinction between exterior and interior.\t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18441",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18441",
+   "text": "Sample Number\t\r\n                        DOM 18441\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25206\t\r\n\n                        Dimensions (cm)\t\r\n                        1.5 x 1.25 x 0.50\t\r\n\n                        Weight (g)\t\r\n                        1.07\t\r\n\n                        Original Classification\t\r\n                        L3.6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 14;Ferrosilite (mol%): 20\t\r\n\n                          Weathering\t\r\n\n                          B/C\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The sample has 95% black fusion crust, with dark red/brown oxidation covering the remaining 5% of the exterior.  There is pitting across the surface with an iridescent sheen. The surface has a rough texture with no visible matrix. \t\r\n\n                          Thin Section Description\r\n\n                              (,2)\r\n\n                            - Cari Corrigan, Tim McCoy\t\r\n\n                        The section exhibits numerous well-defined chondrules, up to 1.5 mm, in a black matrix of fine-grained silicates, metal and troilite.  Weak shock effects are present. Polysynthetically twinned pyroxene is common.  The meteorite is heavily weathered.  Olivines are unequilibrated and range in composition from Fa14-37 and pyroxene from Fs20Wo1.  The meteorite is an L3 chondrite, estimated subtype 3.6.\t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18442",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18442",
+   "text": "Sample Number\t\r\n                        DOM 18442\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25223\t\r\n\n                        Dimensions (cm)\t\r\n                        1.25 x 1.0 x 0.75\t\r\n\n                        Weight (g)\t\r\n                        1.38\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 24;Ferrosilite (mol%): 21\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The sample has 95% black fusion crust, with dark red/brown oxidation covering the remaining 5% or the exterior.  There is shallow pitting across the surface with an iridescent sheen. There are no visible fractures or exposed matrix.  The interior is a light grey matrix with dark grey inclusions approximately 1-2 mm in size.  There is heavy oxidation across the exposed interior. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18443",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18443",
+   "text": "Sample Number\t\r\n                        DOM 18443\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25242\t\r\n\n                        Dimensions (cm)\t\r\n                        1.75 x 1.0 x 0.75\t\r\n\n                        Weight (g)\t\r\n                        1.77\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 24;Ferrosilite (mol%): 21\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          There is 98% black fusion crust with dark red oxidation present.  There is pitting across the surface, with a small area of exposed matrix that is tan/light grey in color. The exterior also has small white evaporites. The matrix is light grey in color with dark grey/black inclusions.  There is heavy oxidation that is red/brown in color. There are  very small white inclusions on exposed matrix. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18445",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18445",
+   "text": "Sample Number\t\r\n                        DOM 18445\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25219\t\r\n\n                        Dimensions (cm)\t\r\n                        1.25 x 1.0 x 0.75\t\r\n\n                        Weight (g)\t\r\n                        1.60\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 23;Ferrosilite (mol%): 21\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          There is 98% black fusion crust. The exterior is very smooth with no pitting or fracturing. There are oxidation halos present across the surface. The interior has a light grey matrix that is oxidized to a red/orange color.  There are dark grey inclusions that are approximately 2-3 mm in size. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18446",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18446",
+   "text": "Sample Number\t\r\n                        DOM 18446\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25200\t\r\n\n                        Dimensions (cm)\t\r\n                        2.0 x 1.5 x 0.75\t\r\n\n                        Weight (g)\t\r\n                        2.26\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 24;Ferrosilite (mol%): 21\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          There is 90% black fusion crust with the remaining exterior a deep red/brown color.  The exterior is smooth with an iridescent sheen, with no pitting or fractures.  The interior matrix appears to be fully oxidized to a dark red/brown color.  There are small, less than 1 mm, white evaporates present on the cut surface.  \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18447",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18447",
+   "text": "Sample Number\t\r\n                        DOM 18447\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25212\t\r\n\n                        Dimensions (cm)\t\r\n                        1.25 x 0.75 x 0.50\t\r\n\n                        Weight (g)\t\r\n                        0.97\t\r\n\n                        Original Classification\t\r\n                        L3.5 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 22;Ferrosilite (mol%): 12-28\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          There is 98% black fusion crust with dark red oxidation present.  There is a small area of exposed matrix that appears to be tan/light grey in color. The exterior also has small white evaporites.\t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        The section is composed of chondrules that range up to 2 mm in size with a variety of textures set in a fine-grained dark matrix of silicates, metal and troilite. Polysynthetically twinned pyroxene is common. Weathering is moderate with staining and patches of iron oxides. Olivines range from Fa22-32 and pyroxenes from Fs12-28Wo0-2. The meteorite is an L3 type chondrite, estimated subtype ~3.5.\t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18448",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18448",
+   "text": "Sample Number\t\r\n                        DOM 18448\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25215\t\r\n\n                        Dimensions (cm)\t\r\n                        1.5 x 1.5 x 1.0\t\r\n\n                        Weight (g)\t\r\n                        2.63\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 24;Ferrosilite (mol%): 21\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 98% black fusion crust. There is oxidation across the surface that is dark red/brown in color with iridescent halos. The exterior is smooth with no pitting or fractures. The interior has a light grey matrix with heavy oxidation that is red/orange in color.  There are dark grey inclusions that are 2-3 mm in size. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18449",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18449",
+   "text": "Sample Number\t\r\n                        DOM 18449\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25236\t\r\n\n                        Dimensions (cm)\t\r\n                        1.50 x 1.50 x 1.00\t\r\n\n                        Weight (g)\t\r\n                        4.39\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 24;Ferrosilite (mol%): 20\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 95% fusion crust with shallow pitting and iridescent sheen.  There is oxidation that is red/brown in color. There is exposed matrix that is oxidized to red/brown. The interior has a light grey matrix that is oxidized to a red/brown color.  There are a black inclusions that are approximately 2-3 mm in size. There are also small white evaporites present on the exposed interior. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18506",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18506",
+   "text": "Sample Number\t\r\n                        DOM 18506\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        24589\t\r\n\n                        Dimensions (cm)\t\r\n                        2.0 x 2.5 x 1.5\t\r\n\n                        Weight (g)\t\r\n                        9.65\t\r\n\n                        Original Classification\t\r\n                        H5 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 18;Ferrosilite (mol%): 16\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 85% fusion crust with an iridescent sheen.  The exposed areas are light grey in color, with minor oxidation. There is minimal pitting across the surface. The interior has a dark grey matrix with small, less than 1 mm white inclusions. There are large, deep red areas visible on cut surface. \t\r\n\n                          Thin Section Description\r\n\n                              (,2)\r\n\n                            - Cari Corrigan, Tim McCoy\t\r\n\n                        This meteorite is an unremarkable H5 chondrite (Fa18Fs16) other than the existence of a melt vein that nearly crosscuts the section, is ~4 mm in length by 0.5 mm in width, contains vesicles up to 100 microns, and has intergrown quenched metal-sulfide melts.  This vein is remarkable in that while its margins and portions of the interior are microcrystalline, much of the center of the vein appears glassy, lacking microcrystallites, a feature rarely observed by us in ordinary chondrites.  One end of the vein is truncated by fusion crust that covers a significant portion of the stone.  The other end may trace to the fusion crust, but largely pinches out between mafic silicates.  No high-pressure polymorphs (e.g. ringwoodite) were observed optically.\t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18520",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18520",
+   "text": "Sample Number\t\r\n                        DOM 18520\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        24505\t\r\n\n                        Dimensions (cm)\t\r\n                        2.5 x 2.5 x 0.50\t\r\n\n                        Weight (g)\t\r\n                        5.16\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 24;Ferrosilite (mol%): 21\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 85% fusion crust with iridescent sheen to it and shallow pitting throughout. Remaining exterior is a dark brown color with no exposed matrix. The interior has a fine-grained, dark grey matrix with small white inclusions.  There is oxidation present that is red/brown in color. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18529",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18529",
+   "text": "Sample Number\t\r\n                        DOM 18529\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        24539\t\r\n\n                        Dimensions (cm)\t\r\n                        1.25 x 1.25 x 1.0\t\r\n\n                        Weight (g)\t\r\n                        1.89\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 25;Ferrosilite (mol%): 21\t\r\n\n                          Weathering\t\r\n\n                          A\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior is 99% fusion crust, with shallow pitting and no fractures.  The interior has a very fine-grained light grey matrix. There are small white inclusions and oxidation throughout the sample. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18580",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18580",
+   "text": "Sample Number\t\r\n                        DOM 18580\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25698\t\r\n\n                        Dimensions (cm)\t\r\n                        3.5 x 3.0 x 1.5\t\r\n\n                        Weight (g)\t\r\n                        17.21\t\r\n\n                        Original Classification\t\r\n                        H6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 19\t\r\n\n                          Weathering\t\r\n\n                          A/B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          There is 98% fusion crust with iridescent sheen.  There is shallow pitting across surface with red/brown oxidation. The other side has 5% fusion crust with heavy oxidation of the matrix. The interior has a fine dark grey matrix almost fully oxidized to a red/brown color. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18581",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18581",
+   "text": "Sample Number\t\r\n                        DOM 18581\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25678\t\r\n\n                        Dimensions (cm)\t\r\n                        2.5 x 2.5 x 1.5\t\r\n\n                        Weight (g)\t\r\n                        14.85\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Ferrosilite (mol%): 20\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          There is 95% black fusion crust with iridescent halos.  The exposed matrix is light grey with red/brown oxidation. Minimal shallow pitting across the surface. The interior has a very fine, light grey matrix. There is little oxidation with a heavy oxidation ring around the perimeter of the cut surface. There are small white evaporites present.  \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18582",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18582",
+   "text": "Sample Number\t\r\n                        DOM 18582\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25315\t\r\n\n                        Dimensions (cm)\t\r\n                        3.25 x 2.0 x 2.0\t\r\n\n                        Weight (g)\t\r\n                        19.46\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 24;Ferrosilite (mol%): 20\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A/B\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          There is 95% smooth, black fusion crust with pitting across surface. There is one long fracture across the surface. The exposed matrix is light grey that has been oxidized to a red/brown.  The interior matrix is oxidized to red/brown. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18583",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18583",
+   "text": "Sample Number\t\r\n                        DOM 18583\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25300\t\r\n\n                        Dimensions (cm)\t\r\n                        2.5 x 2.0 x 1.5\t\r\n\n                        Weight (g)\t\r\n                        10.12\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 24;Ferrosilite (mol%): 20\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 85% black fusion crust with iridescent sheen. The surface is smooth with no fractures and very shallow pitting. The interior has a light grey matrix with red/brown oxidation throughout.  There are black veins running through the interior with small white evaporites on the cut surface. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18584",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18584",
+   "text": "Sample Number\t\r\n                        DOM 18584\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25656\t\r\n\n                        Dimensions (cm)\t\r\n                        2.0 x 1.5 x 1.5\t\r\n\n                        Weight (g)\t\r\n                        7.44\t\r\n\n                        Original Classification\t\r\n                        H6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 20;Ferrosilite (mol%): 18\t\r\n\n                          Weathering\t\r\n\n                          A/B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          There is 98% fusion crust that is black with dark red.  The exterior is smooth with very shallow pitting and no visible fractures. The interior has a dark grey matrix that is oxidized to a red-orange/brown color.  There are black inclusions that are approximately 3-4 mm in size. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18586",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18586",
+   "text": "Sample Number\t\r\n                        DOM 18586\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25667\t\r\n\n                        Dimensions (cm)\t\r\n                        2.5 x 2.0 x 0.75\t\r\n\n                        Weight (g)\t\r\n                        5.15\t\r\n\n                        Original Classification\t\r\n                        H6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 17;Ferrosilite (mol%): 15\t\r\n\n                          Weathering\t\r\n\n                          A/B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The is exterior 95% black fusion crust with dark red oxidation. One side has iridescent sheen to it and the other side is oxidized to red/brown in color with no visible matrix. The interior has a dark grey matrix with small black inclusions that are approximately 1-2 mm in size.  The remaining interior is fully oxidized to a red/brown color. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided.\t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18587",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18587",
+   "text": "Sample Number\t\r\n                        DOM 18587\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25679\t\r\n\n                        Dimensions (cm)\t\r\n                        2.0 x 1.5 x 1.0\t\r\n\n                        Weight (g)\t\r\n                        3.28\t\r\n\n                        Original Classification\t\r\n                        H4 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 18;Ferrosilite (mol%): 7-17\t\r\n\n                          Weathering\t\r\n\n                          A\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has a 95% smooth, black fusion crust with dark red coloring throughout. There is very little pitting and no visible fractures. The exposed matrix is light grey and is oxidized to red/brown. The interior has small dark grey/black inclusions and oxidation that is red/brown throughout the interior. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18588",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18588",
+   "text": "Sample Number\t\r\n                        DOM 18588\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25669\t\r\n\n                        Dimensions (cm)\t\r\n                        2.0 x 1.5 x 130\t\r\n\n                        Weight (g)\t\r\n                        4.34\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 23\t\r\n\n                          Weathering\t\r\n\n                          A\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 98% black fusion crust with shallow pitting.  There are iridescent halos around the pitting.  The remaining areas have been oxidized to a dark red/brown color. The interior has a light grey matrix with an oxidation ring around the perimeter of the cut surface. There are small, dark grey inclusions and oxidation throughout. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18589",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18589",
+   "text": "Sample Number\t\r\n                        DOM 18589\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25676\t\r\n\n                        Dimensions (cm)\t\r\n                        1.25 x 1.0 x 0.50\t\r\n\n                        Weight (g)\t\r\n                        1.94\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 23;Ferrosilite (mol%): 20\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 90% black fusion crust with iridescent sheen.  The remaining surface shows the light grey matrix, but is oxidized to red/brown. There are small white evaporites present on exposed matrix. The interior has a light grey matrix with black inclusions that are approximately 3-4 mm in size. The remaining matrix is oxidized to orange/brown. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18610",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18610",
+   "text": "Sample Number\t\r\n                        DOM 18610\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25311\t\r\n\n                        Dimensions (cm)\t\r\n                        1.50 x 1.00 x 0.75\t\r\n\n                        Weight (g)\t\r\n                        17.21\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 23;Ferrosilite (mol%): 20\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 95% fusion crust with an iridescent sheen.  There is pitting across the surface with no visible fractures.  The exposed matrix is oxidized to a dark red/brown color.  The interior has a light grey matrix with a silver/metallic inclusion.  There are also dark grey inclusions with small white evaporites present on the cut surface. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18611",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18611",
+   "text": "Sample Number\t\r\n                        DOM 18611\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25305\t\r\n\n                        Dimensions (cm)\t\r\n                        2.0 x 1.5 x 1.5\t\r\n\n                        Weight (g)\t\r\n                        9.36\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 23;Ferrosilite (mol%): 20\t\r\n\n                          Weathering\t\r\n\n                          B/C\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          There is 70% black fusion crust with an iridescent sheen. There is shallow pitting through the surface.  The exposed matrix is light grey with dark red/brown oxidation. The interior matrix is a light grey to blue color with dark grey inclusions less than 1 mm in size.  Predominately fusion crust ring around cut surface of the interior. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18612",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18612",
+   "text": "Sample Number\t\r\n                        DOM 18612\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25320\t\r\n\n                        Dimensions (cm)\t\r\n                        2.5 x 2.0 x 2.5\t\r\n\n                        Weight (g)\t\r\n                        16.83\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 23;Ferrosilite (mol%): 21\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has a 98% smooth, black, fusion crust. There is shallow pitting throughout the surface with one deep pit on the side. The exposed matrix is completely oxidized to a deep red/brown color. The interior matrix is oxidized to a red/orange color.  There are two black veins running through the interior and white evaporite specks. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18613",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18613",
+   "text": "Sample Number\t\r\n                        DOM 18613\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25310\t\r\n\n                        Dimensions (cm)\t\r\n                        2.0 x 2.5 x 1.5\t\r\n\n                        Weight (g)\t\r\n                        14.02\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 23;Ferrosilite (mol%): 21\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 95% fusion crust with an iridescent sheen.  There is pitting across the surface with no visible fractures.  The exposed matrix is oxidized to a dark red/brown color.  The interior has a dark grey matrix that is heavily oxidized to a red/brown color.  There is a black vein running through the sample with small white evaporites present. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided.\t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18614",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18614",
+   "text": "Sample Number\t\r\n                        DOM 18614\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25327\t\r\n\n                        Dimensions (cm)\t\r\n                        3.5 x 2.5 x 2.0\t\r\n\n                        Weight (g)\t\r\n                        27.33\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 23\t\r\n\n                          Weathering\t\r\n\n                          B/C\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          There is 95% black fusion crust with an iridescent sheen. There is shallow pitting throughout the exterior with one long visible fracture. The exposed matrix is light grey with red/brown oxidation.  The interior matrix is light grey with red/brown oxidation.  There are dark grey/black inclusions that are approximately 1-2 mm in size.  There are small white evaporites throughout the interior. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18615",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18615",
+   "text": "Sample Number\t\r\n                        DOM 18615\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25301\t\r\n\n                        Dimensions (cm)\t\r\n                        3.0 x 2.5 x 2.0\t\r\n\n                        Weight (g)\t\r\n                        26.66\t\r\n\n                        Original Classification\t\r\n                        L5 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 23;Ferrosilite (mol%): 20\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 95% fusion crust with an iridescent sheen.  There is pitting across the surface with no visible fractures.  The exposed matrix is oxidized to a dark red/brown color.  The interior has a dark grey matrix oxidized to a red/brown color. There are dark red and grey inclusions.  There are small white evaporites present on the cut surface. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18616",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18616",
+   "text": "Sample Number\t\r\n                        DOM 18616\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25307\t\r\n\n                        Dimensions (cm)\t\r\n                        3.0 x 2.0 x 1.5\t\r\n\n                        Weight (g)\t\r\n                        10.69\t\r\n\n                        Original Classification\t\r\n                        L5 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 23;Ferrosilite (mol%): 21\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          There is 98% black fusion crust with an iridescent sheen. There is shallow pitting throughout the exterior.. The exposed matrix is like dark grey with red/brown oxidation.  The interior matrix is dark grey with red/brown oxidation.  There are small white evaporites throughout the interior. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18617",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18617",
+   "text": "Sample Number\t\r\n                        DOM 18617\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25343\t\r\n\n                        Dimensions (cm)\t\r\n                        4.0 x 3.0 x 2.75\t\r\n\n                        Weight (g)\t\r\n                        30.75\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 23;Ferrosilite (mol%): 20\t\r\n\n                          Weathering\t\r\n\n                          B/C\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          There is 90% black fusion crust with an iridescent sheen. There is shallow pitting throughout the exterior. The exposed matrix is light grey that is oxidized to a red/brown color.  The interior matrix is very fine light grey with little oxidation.  \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18618",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18618",
+   "text": "Sample Number\t\r\n                        DOM 18618\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25303\t\r\n\n                        Dimensions (cm)\t\r\n                        4.0 x 3.0 x 2.75\t\r\n\n                        Weight (g)\t\r\n                        21.01\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 23\t\r\n\n                          Weathering\t\r\n\n                          B/C\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has a 98% smooth, black, fusion crust. There is shallow pitting throughout the surface . The exposed matrix is completely oxidized to a deep red/brown color. The interior matrix is oxidized to a red/orange color.  There are two black veins running through the interior and small white evaporite specks. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18619",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18619",
+   "text": "Sample Number\t\r\n                        DOM 18619\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25387\t\r\n\n                        Dimensions (cm)\t\r\n                        2.0 x 2.25 x 2.0\t\r\n\n                        Weight (g)\t\r\n                        16.70\t\r\n\n                        Original Classification\t\r\n                        L6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 23;Ferrosilite (mol%): 20\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has a 98% smooth, black, fusion crust. There is shallow pitting throughout the surface. The exposed matrix is completely oxidized to a deep red/brown color. The interior matrix is light grey in color with oxidation that is red/brown in color. There are dark black inclusions that are approximately 1.5-2 mm in size along with very small white evaporites. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18753",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18753",
+   "text": "Sample Number\t\r\n                        DOM 18753\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        24991\t\r\n\n                        Dimensions (cm)\t\r\n                        2.0 x 1.5 x 1.0\t\r\n\n                        Weight (g)\t\r\n                        4.13\t\r\n\n                        Original Classification\t\r\n                        H5 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 19;Ferrosilite (mol%): 16\t\r\n\n                          Weathering\t\r\n\n                          Be\t\r\n\n                          Fracturing\t\r\n\n                          A/B\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 98% black fusion crust with iridescent sheen and oxidation halos that are dark red in color.  There are a few areas of vesicular texture on the black fusion crust. There are small fractures and white evaporites present on the exterior. The interior has a fine-grained, dark grey matrix that is oxidized to a red/brown color.  There are small white inclusions, less than 0.1 mm in size visible on the exposed interior. \t\r\n\n                          Thin Section Description\r\n\n                              (,2)\r\n\n                            - Cari Corrigan, Tim McCoy\t\r\n\n                        The section measures ~1 cm x 1.5 cm. The margins of the section are shock blackened H5 chondritic material (Fa19Fs16), while the center is a microcrystalline melt vein containing iron nickel/iron sulfur quenched melt blebs and abundant unmelted mineral fragments typical of a chondritic melt vein.  \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18782",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18782",
+   "text": "Sample Number\t\r\n                        DOM 18782\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        24926\t\r\n\n                        Dimensions (cm)\t\r\n                        2.0 x 2.0 x 1.2\t\r\n\n                        Weight (g)\t\r\n                        8.10\t\r\n\n                        Original Classification\t\r\n                        CR2 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 1;Ferrosilite (mol%): 2-5\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A/B\t\r\n\n                          Macroscopic Description - Cecilia Satterwhite\t\r\n\n                          Exterior has 80% patches of black/brown fusion crust, areas without fusion crust are rusty and weathered.  Interior is dark grey to black matrix with abundant light inclusions/chondrules and weathered areas.\t\r\n\n                          Thin Section Description\r\n\n                              (,,2)\r\n\n                            - Cari Corrigan, Tim McCoy\t\r\n\n                        The section consists of chondrules (up to 2 mm) set in abundant, fine grained dark matrix with large metal nodules up to 1 mm.  Many chondrules are rich in metal.  Weathering is moderate with staining and hydrated iron oxides.  Olivine compositions are Fa1-28, pyroxenes are Fs2-5, Wo0-1. The meteorite is likely a CR2 chondrite. \r\n\n                      "
+  },
+  {
+   "sample": "DOM18788",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18788",
+   "text": "Sample Number\t\r\n                        DOM 18788\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        24992\t\r\n\n                        Dimensions (cm)\t\r\n                        1.5 x 1.0 x 0.8\t\r\n\n                        Weight (g)\t\r\n                        2.74\t\r\n\n                        Original Classification\t\r\n                        LL5 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 30;Ferrosilite (mol%): 25\t\r\n\n                          Weathering\t\r\n\n                          A/B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Cecilia Satterwhite\t\r\n\n                          75% black fusion crust covers the exterior surface, exposed areas are weathered dark grey to black matrix.  The light/medium grey matrix has abundant inclusions/chondrules (one large), with some rust and minor metal.\t\r\n\n                          Thin Section Description\r\n\n                              (,,2)\r\n\n                            - Cari Corrigan, Tim McCoy\t\r\n\n                        Olivine compositions are Fa29-31, pyroxenes are Fs25Wo2-3.  The meteorite is an LL5 chondrite.\t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18789",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18789",
+   "text": "Sample Number\t\r\n                        DOM 18789\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        24902\t\r\n\n                        Dimensions (cm)\t\r\n                        2.0 x 1.5 x 1.2\t\r\n\n                        Weight (g)\t\r\n                        5.23\t\r\n\n                        Original Classification\t\r\n                        Eucrite (Brecciated)\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Ferrosilite (mol%): 58-64\t\r\n\n                          Weathering\t\r\n\n                          B/C\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Cecilia Satterwhite\t\r\n\n                          Exterior has 70% black fusion crust, which is shiny/glassy. One fracture penetrates the surface.  Exposed areas are light grey/cr\u00e8me colored matrix. The interior is a light grey matrix, fine grained with some light/dark specks throughout.\t\r\n\n                          Thin Section Description\r\n\n                              (,,2)\r\n\n                            - Cari Corrigan, Tim McCoy\t\r\n\n                        This meteorite consists of medium grained basaltic clasts up to 3 mm consisting of feldspar laths and interstitial pyroxene set in a ground mass of comminuted, exsolved pyroxenes and feldspar mineral grains and clasts. Pyroxene compositions are augite Fs27-42Wo27-44 and orthopyroxenes Fs58-64Wo2-9.  Feldspars are An81-89Or0-1. The Fe/Mn range of the pyroxene is 9-20. The meteorite is a brecciated eucrite.\t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18791",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18791",
+   "text": "Sample Number\t\r\n                        DOM 18791\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        24994\t\r\n\n                        Dimensions (cm)\t\r\n                        2.0 x 1.5 x 0.75\t\r\n\n                        Weight (g)\t\r\n                        4.90\t\r\n\n                        Original Classification\t\r\n                        H6 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 19;Ferrosilite (mol%): 17\t\r\n\n                          Weathering\t\r\n\n                          A/B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 80% black fusion crust with iridescent shine, with oxidation halos. The interior matrix that is visible is oxidized to red/brown.  The interior has a light grey matrix oxidized to red/brown with dark grey inclusions present. \t\r\n\n                          Thin Section Description\r\n\n                            - \t\r\n\n                        No description provided. \t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18795",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18795",
+   "text": "Sample Number\t\r\n                        DOM 18795\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        24941\t\r\n\n                        Dimensions (cm)\t\r\n                        0.75 x 0.50 x 0.25\t\r\n\n                        Weight (g)\t\r\n                        0.35\t\r\n\n                        Original Classification\t\r\n                        L5 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 24;Ferrosilite (mol%): 20\t\r\n\n                          Weathering\t\r\n\n                          B/C\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Leslie Young\t\r\n\n                          The exterior has 98% black fusion crust with oxidation halos. Visible interior matrix is oxidized to red/brown color. \t\r\n\n                          Thin Section Description\r\n\n                              (,,2)\r\n\n                            - Cari Corrigan, Tim McCoy\t\r\n\n                        The section is an L5 chondrite (Fa24Fs20) with a single centimeter-long melt vein that contains abundant vesicles and two 1-2 mm voids of unknown origin.  \r\n\n                      "
+  },
+  {
+   "sample": "DOM18803",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18803",
+   "text": "Sample Number\t\r\n                        DOM 18803\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        25019\t\r\n\n                        Dimensions (cm)\t\r\n                        1.5 x 1.0 x 1.1\t\r\n\n                        Weight (g)\t\r\n                        3.71\t\r\n\n                        Original Classification\t\r\n                        L3.5 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 0;Ferrosilite (mol%): 10-16\t\r\n\n                          Weathering\t\r\n\n                          B\t\r\n\n                          Fracturing\t\r\n\n                          A\t\r\n\n                          Macroscopic Description - Cecilia Satterwhite\t\r\n\n                          60% of the exterior has black/brown fusion crust with rusty oxidation halos.  Interior is a black matrix with abundant light/dark/weathered inclusions/chondrules.\t\r\n\n                          Thin Section Description\r\n\n                              (,,2)\r\n\n                            - Cari Corrigan, Tim McCoy\t\r\n\n                        The section is composed of chondrules that range up to 2 mm in size with a variety of textures set in a fine-grained dark matrix of silicates, metal and troilite. Polysynthetically twinned pyroxene is common. Weathering is moderate with staining and patches of iron oxides. Olivines range from Fa0-33 and pyroxenes from Fs10-16Wo0-1. The meteorite is a type 3 L chondrite, estimated subtype ~3.5.\t\r\n\n                      "
+  },
+  {
+   "sample": "DOM18808",
+   "url": "https://curator.jsc.nasa.gov/antmet/samples/petdes.cfm?sample=DOM18808",
+   "text": "Sample Number\t\r\n                        DOM 18808\t\r\n\n                        Newsletter\t\r\n                        47,1\t\r\n\n                        Location\t\r\n                        Dominion Range\t\r\n\n                        Field Number\t\r\n                        24984\t\r\n\n                        Dimensions (cm)\t\r\n                        1.5 x 1.0 x 0.5\t\r\n\n                        Weight (g)\t\r\n                        1.50\t\r\n\n                        Original Classification\t\r\n                        H4 Chondrite\t\r\n\n                          Mineral Composition (%Fa\u00a0&\u00a0 %Fs)\t\r\n\n                          Fayalite (mol%): 18;Ferrosilite (mol%): 16\t\r\n\n                          Weathering\t\r\n\n                          B/C\t\r\n\n                          Fracturing\t\r\n\n                          A/B\t\r\n\n                          Macroscopic Description - Cecilia Satterwhite\t\r\n\n                          Exterior has 50% black fusion crust with rusty oxidation, areas without fusion crust are brown with a pebbly texture.   Interior is weathered orange brown with metal.\t\r\n\n                          Thin Section Description\r\n\n                              (,,2)\r\n\n                            - Cari Corrigan, Tim McCoy\t\r\n\n                        Olivine compositions are Fa18, pyroxenes are Fs16Wo1.  The meteorite is an H4 chondrite.\t\r\n\n                      "
+  }
+ ]
+}

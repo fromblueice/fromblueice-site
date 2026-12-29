@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>US Antarctic Meteorites — ANSMET collection map and list</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Interactive map and list of 23,894 meteorites from the US Antarctic Search for Meteorites (ANSMET) collection, coloured by origin (Mars, Moon, Vesta, chondrites, irons), with filters, CSV download, links to the original newsletters and an archive of the Antarctic Meteorite Newsletter.">
+<link rel="canonical" href="https://fromblueice.com/">
+<link rel="preload" href="data.json" as="fetch" crossorigin>
+__HEAD_META__
+<link rel="stylesheet" href="css/style.css">
+<script src="js/common.js" defer></script>
+<script src="js/browse.js" defer></script>
+<script src="js/finder.js" defer></script>
+<script src="js/metsearch.js" defer></script>
+<script src="js/mobile.js" defer></script>
+</head>
+<body class="map">
+<a class="skip" href="#sites">Skip to the list of icefields and meteorites</a>
+<header>
+  <h1>US Antarctic Meteorites (ANSMET) — where they were found</h1>
+  <p><span class="hdr-desc">Icefields (meteorite collecting areas) of the US Antarctic Search for Meteorites program · </span><span class="hdr-links"><a href="amn/site/index.html"><span class="hdr-long">Antarctic Meteorite </span>Newsletter archive</a><span class="sep" aria-hidden="true"> · </span><a href="about.html">About &amp; sources</a></span></p>
+</header>
+<div id="topsearch" class="topsearch"></div>
+<section id="origin-bar" class="obar" aria-labelledby="origin-h">
+  <h2 id="origin-h">Meteorite origin <span class="mut small obar-hint">Tap to show or hide; select as many as you like. Colours match the map and the lists.</span></h2>
+  <button type="button" id="obar-toggle" class="obar-toggle" aria-expanded="false" aria-controls="origins" hidden>Choose origins and years</button>
+  <div class="chips" role="group" aria-label="Origin shortcuts">
+    <button type="button" id="o-all">All</button>
+    <button type="button" id="o-none">None</button>
+    <button type="button" id="o-planet">Mars, Moon, Vesta</button>
+    <button type="button" id="o-rare">All rare types</button>
+    <button type="button" id="o-oc">Ordinary chondrites (H, L, LL)</button>
+  </div>
+  <ul id="origins" class="ochips" aria-labelledby="origin-h"></ul>
+  <div class="obar-foot">
+    <label>Years <input id="y0" class="year-input" type="number" aria-label="First year"> &ndash; <input id="y1" class="year-input" type="number" aria-label="Last year"></label>
+    <p id="osum" class="osum" aria-live="polite"></p>
+    <p id="site-top" class="sitechip" hidden></p>
+  </div>
+</section>
+<main id="main">
+  <div id="mapctl" class="mapctl">
+    <p id="mapstatus" role="status">Loading the map…</p>
+    <button type="button" id="show-map" hidden>Show map</button>
+  </div>
+  <div id="mapbox" hidden>
+    <details class="maptools" id="maptools" open>
+      <summary>Map options and help</summary>
+      <div class="maptools-in">
+      <label>Zoom to area <select id="mapzoomsel"><option value="">Whole region</option></select></label>
+      <label class="maptog"><input type="checkbox" id="mapfinds" checked> Find points (approximate)</label>
+      <label class="maptog"><input type="checkbox" id="maplabels" checked> Place names</label>
+      <p class="mut small">Tap a circle to list only that icefield&rsquo;s meteorites below. In crowded areas, zoom in (+, pinch, or the area menu): a tap picks the nearest circle. On a touch screen one finger scrolls the page; move the map with two fingers.</p>
+      </div>
+    </details>
+    <div id="mapwrap" class="mapwrap" tabindex="0" role="group" aria-label="Map of the Transantarctic Mountains with meteorite icefields. Arrow keys pan, plus and minus zoom, zero resets. Every icefield is also a button in tab order, and the list of icefields below has the same information as text.">
+      <svg id="map" role="presentation" focusable="false"></svg>
+      <div id="mapzoomctl" class="zoomctl">
+        <button type="button" data-z="in" aria-label="Zoom in">+</button>
+        <button type="button" data-z="out" aria-label="Zoom out">&minus;</button>
+        <button type="button" data-z="reset" aria-label="Show the whole region">&#10226;</button>
+      </div>
+      <p id="mapsrc" class="mapsrc">Positions approximate. <span class="mapsrc-long">Sources: find points <a href="https://doi.org/10.1126/sciadv.abj8138" target="_blank" rel="noopener">Tollenaar et al. 2022</a> (<a href="https://www.lpi.usra.edu/meteor/" target="_blank" rel="noopener">Meteoritical Bulletin</a> data); icefields <a href="about.html#map-credits">AMLAMP, SCAR gazetteer</a>.</span><a class="mapsrc-short" href="about.html#map-credits">Sources</a></p>
+      <div id="tip" role="status"></div>
+      <div id="mappicker" class="mappicker" role="group" aria-label="Icefields near the tap" hidden></div>
+    </div>
+    <details class="map-note" id="map-note" open>
+      <summary>About this map and its sources</summary>
+      <p>Large circles are icefields, not exact find spots; size shows the number of meteorites, slices show the origin mix. Small dots and numbered clusters are individual find positions (approximate; click one to open that meteorite). Background: <a href="about.html#map-credits">USGS Landsat Image Mosaic of Antarctica (LIMA), public domain</a>. Scale is approximate.</p>
+    </details>
+  </div>
+  <aside aria-label="Filters and summary">
+    <section id="finder" class="card finder" aria-labelledby="finder-h">
+      <h2 id="finder-h">Browse by place</h2>
+      <nav id="fcrumbs" class="fcrumbs" aria-label="Selection path"></nav>
+      <div id="fcols" class="fcols"></div>
+    </section>
+    <div class="card">
+      <h2>Filters</h2>
+      <div id="mapopts" hidden>
+        <label>Circle size: <select id="fsize" aria-describedby="fsize-h"><option value="n">number of meteorites</option><option value="m">total mass</option></select></label>
+        <p class="opthint" id="fsize-h">A bigger circle means more meteorites (or more total weight) at that icefield.</p>
+        <label>Circle colour: <select id="fmode" aria-describedby="fmode-h"><option value="mix">mix of origins (pie chart)</option><option value="rare">rarest origin in the icefield</option></select></label>
+        <p class="opthint" id="fmode-h">Pie slices show how many meteorites came from each origin; the other choice paints each circle in its rarest origin.</p>
+      </div>
+      <div class="row"><a href="antmet_clean.csv" download>Full CSV</a></div>
+    </div>
+    <div class="card" aria-live="polite">
+      <h2>Selection</h2>
+      <div class="row">
+        <div><div class="big" id="sn">0</div>meteorites</div>
+        <div><div class="big" id="sm">0</div>kg total</div>
+        <div><div class="big" id="ss">0</div>icefields</div>
+      </div>
+    </div>
+    <div class="card" id="charts" hidden><h2>By collection year</h2><svg id="hy" width="330" height="140" role="img" aria-label="Bar chart: meteorites by collection year"></svg></div>
+    <div class="card" id="charts2" hidden><h2>By class group</h2><svg id="hc" width="330" height="190" role="img" aria-label="Bar chart: meteorites by class group"></svg></div>
+  </aside>
+</main>
+<section id="sites" class="listsec" aria-labelledby="sites-h">
+  <h2 id="sites-h">Icefields in the current selection</h2>
+  <p class="mut" id="sites-count" aria-live="polite">Loading the catalog…</p>
+  <p id="load-error" class="errbox" role="alert" hidden>The catalog data could not be loaded. You can still <a href="antmet_clean.csv" download>download the full CSV</a> or use the <a href="amn/site/index.html">newsletter archive</a>.</p>
+  <div id="empty" class="emptybox" role="status" hidden></div>
+  <div class="listbar" id="sitebar">
+    <div class="grow metsearch" id="mq-wrap">
+      <label for="mq">Search <span class="mut small">23,894 meteorites and 53 icefields</span></label>
+      <div class="mqrow"><input id="mq" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mq-list" placeholder="ALH 84001 or Allan Hills" autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="go" disabled>
+        <ul id="mq-list" class="mqlist" role="listbox" aria-label="Meteorites and icefields that match" hidden></ul></div>
+      <p id="mq-status" class="small mut" role="status" aria-live="polite"></p>
+    </div>
+    <label class="grow only-wide">Find an icefield by name or code <span class="mut small">(within the current selection)</span><input id="gq" type="search" placeholder="e.g. Allan Hills or ALH" autocomplete="off"></label>
+    <label>Sort icefields by <select id="gsort"><option value="name">icefield name</option><option value="n" selected>number of meteorites</option><option value="m">total mass</option><option value="code">icefield code</option></select></label>
+  </div>
+  <div id="sitelist" class="sitelist"></div>
+</section>
+<section id="list" class="listsec" aria-labelledby="list-h">
+  <h2 id="list-h">Meteorites in the current selection</h2>
+  <p id="list-count" class="mut" aria-live="polite"></p>
+  <div id="site-chip" class="chips" hidden></div>
+  <div class="listbar">
+    <label class="only-wide">Name or classification <input id="lq" type="search" placeholder="e.g. ALH 84001 or eucrite" autocomplete="off"></label>
+    <label>Rows <select id="lsize"><option>25</option><option selected>50</option><option>100</option><option>250</option></select></label>
+    <button type="button" id="dl">Download filtered CSV</button>
+  </div>
+  <div class="tablewrap" tabindex="0" role="region" aria-label="Meteorite table (scrolls sideways on small screens)">
+    <table id="ltable" class="plain">
+      <thead><tr>
+        <th scope="col"><button type="button" data-k="name">Name</button></th>
+        <th scope="col"><button type="button" data-k="sub">Classification</button></th>
+        <th scope="col"><button type="button" data-k="org">Origin</button></th>
+        <th scope="col"><button type="button" data-k="site">Icefield</button></th>
+        <th scope="col" class="num"><button type="button" data-k="year">Year</button></th>
+        <th scope="col" class="num"><button type="button" data-k="mass">Mass</button></th>
+        <th scope="col">Newsletter (original)</th>
+      </tr></thead>
+      <tbody id="lbody"></tbody>
+    </table>
+  </div>
+  <nav class="pager" aria-label="List pages">
+    <button type="button" id="lprev">Previous</button>
+    <span id="lpage" aria-live="polite"></span>
+    <button type="button" id="lnext">Next</button>
+  </nav>
+  <noscript><p>The map and the list need JavaScript. Pages for notable meteorites, the newsletter archive and the full CSV work without it.</p></noscript>
+</section>
+__FOOTER_DATES__
+</body>
+</html>

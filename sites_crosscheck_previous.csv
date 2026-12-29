@@ -1,0 +1,27 @@
+sitecode,sitename,our_lat,our_lon,amlamp_lat,amlamp_lon,difference_km
+ALH,Allan Hills,-76.73,159.67,-76.717,159.667,1.5
+BEC,Beckett Nunatak,-76.03,161.18,-76.033,160.183,26.5
+BOW,Bowden Neve,-83.50,165.00,-83.5,165.0,0.0
+BTN,Bates Nunataks,-80.25,153.50,-80.25,153.5,0.0
+DAV,David Glacier,-75.316667,162.0,-75.317,162.0,0.0
+DOM,Dominion Range,-85.70,166.00,-85.333,166.5,40.1
+DRP,Derrick Peak,-80.07,156.38,-80.067,156.383,0.4
+EET,Elephant Moraine,-76.18,157.17,-76.183,157.167,0.4
+GEO,Geologists Range,-82.50,155.50,-82.5,155.5,0.0
+HOW,Mt. Howe,-87.37,-149.50,-87.367,-149.5,0.4
+LAP,LaPaz Ice Field,-86.37,-70.00,-86.367,-70.0,0.4
+LEW,Lewis Cliff,-84.28,161.08,-84.283,161.083,0.4
+MAC,MacAlpine Hills,-84.22,160.50,-84.217,160.5,0.4
+MBR,Mount Baldr,-77.60,160.60,-77.583,160.567,2.0
+MCY,MacKay Glacier,-76.97,160.80,-76.967,162.0,29.8
+MET,Meteorite Hills,-79.68,155.75,-79.683,155.75,0.4
+MIL,Miller Range,-83.25,157.50,-83.25,157.0,6.4
+GRO,Grosvenor Mountains,-85.67,-175.00,-85.667,175.0,82.1
+OTT,Outpost Nunatak,-75.83,161.00,-75.833,158.2,75.6
+PAT,Patuxent Range,-84.72,-63.50,-84.717,-64.5,10.0
+PCA,Pecora Escarpment,-85.63,-68.70,-85.633,-68.7,0.4
+PGP,Purgatory Peak,-77.33,162.30,-77.333,162.3,0.4
+QUE,Queen Alexandra Range,-84.60,168.00,-84.0,168.0,65.3
+RKP,Reckling Peak,-76.27,159.25,-76.267,159.25,0.4
+STE,Stewart Hills,-84.20,-86.00,-84.2,-86.0,0.0
+TYR,Taylor Glacier,-77.73,162.10,-77.733,162.167,1.6

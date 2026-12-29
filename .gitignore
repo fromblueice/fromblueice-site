@@ -1,0 +1,32 @@
+# Newsletter PDFs and OCR/extract working files (not for GitHub)
+amn/pdf/
+amn/extracted/
+
+# Local backups
+bak/
+
+# Secrets and environment
+.env
+.env.*
+*.pem
+*.key
+*.token
+credentials*
+id_rsa*
+id_ed25519*
+.wrangler/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+
+# Redundant archive of amn/site/
+amn_site.tar.gz
+
+# Internal brief that contains a personal name — do not publish
+SPEC_ru.md

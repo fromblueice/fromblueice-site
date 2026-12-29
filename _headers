@@ -1,0 +1,72 @@
+# Security headers for Netlify or Cloudflare Pages.
+# CSP is strict because CSS/JS are external files and libraries are vendored.
+
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Cross-Origin-Resource-Policy: same-origin
+
+# Everything below is requested with ?v=<site hash> (stamped by make_publish.py, and by
+# js/common.js for fetched data), so a new deploy gets new URLs and the old ones can be
+# cached for a year. HTML is not listed: Pages revalidates it on every visit.
+/css/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/js/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/vendor/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/img/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/photos/*
+  Cache-Control: public, max-age=86400
+
+/mapdata/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/data.json
+  Cache-Control: public, max-age=31536000, immutable
+
+/meteorite-data/*
+  Cache-Control: public, max-age=31536000, immutable
+  X-Robots-Tag: noindex
+
+/amn/site/data/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/amn/site/issues-data/*
+  Cache-Control: public, max-age=31536000, immutable
+  X-Robots-Tag: noindex
+
+/amn/site/issues-meta.json
+  Cache-Control: public, max-age=3600
+
+# Icons and the social preview image keep their fixed URLs (browsers and crawlers ask for
+# /favicon.ico by name), so they are cached for a day rather than a year.
+/favicon.ico
+  Cache-Control: public, max-age=86400
+
+/apple-touch-icon.png
+  Cache-Control: public, max-age=86400
+
+/icon-192.png
+  Cache-Control: public, max-age=86400
+
+/icon-512.png
+  Cache-Control: public, max-age=86400
+
+/og-image.jpg
+  Cache-Control: public, max-age=86400
+
+# Downloads and crawler files are not versioned: keep them fresh.
+/antmet_clean.csv
+  Cache-Control: public, max-age=86400
+
+/sitemap.xml
+  Cache-Control: public, max-age=86400
