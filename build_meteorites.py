@@ -16,6 +16,7 @@ import csv
 import hashlib
 import html
 import json
+import math
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -85,6 +86,21 @@ FIND_LL = load_finds()
 
 def fmt_ll(lat: float, lon: float) -> str:
     return f"{abs(lat):.2f}° {'S' if lat < 0 else 'N'}, {abs(lon):.2f}° {'W' if lon < 0 else 'E'}"
+
+
+def earth_links(ll):
+    if not isinstance(ll, (list, tuple)) or len(ll) < 2:
+        return ""
+    lat, lon = ll[:2]
+    if not all(isinstance(v, (int, float)) and not isinstance(v, bool) and math.isfinite(v) for v in (lat, lon)):
+        return ""
+    if abs(lat) > 90 or abs(lon) > 180:
+        return ""
+    lat, lon = round(lat, 5), round(lon, 5)
+    return (f'<div class="earth-links"><a href="https://earth.google.com/web/@{lat},{lon},0a,12000d,35y,0h,45t,0r" '
+            f'target="_blank" rel="noopener noreferrer">{dt("Open in Google Earth", "earth.open")}</a> '
+            f'<a class="earth-maps" href="https://www.google.com/maps/search/?api=1&amp;query={lat},{lon}" '
+            f'target="_blank" rel="noopener noreferrer">Google Maps</a></div>')
 
 
 def find_note_html(prefix: str = "") -> str:
@@ -321,7 +337,7 @@ def render_body(d: dict, sid: str, name: str, row: list, det: dict, nl_meta: dic
         (dt("Original mass", "met.f_original_mass"), esc(fmt_mass(row[5]))),
     ]
     if det.get("ll"):
-        facts.append((dt("Find position (approximate)", "met.f_find_position"), f'{fmt_ll(*det["ll"])} <span class="small">· {find_note_html()}</span>'))
+        facts.append((dt("Find position (approximate)", "met.f_find_position"), f'{fmt_ll(*det["ll"])} <span class="small">· {find_note_html()}</span>' + earth_links(det["ll"])))
     if det["avail"] != "":
         facts.append((dt("Mass available at data retrieval", "met.f_mass_available"), esc(fmt_mass(det["avail"]))))
     if det["w"]:

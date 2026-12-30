@@ -127,7 +127,7 @@ def assemble() -> None:
 
 
 ASSET_RE = re.compile(
-    r'((?:href|src)=")(/?(?:\.\./)*(?:css/[^"?#]+\.css|js/[^"?#]+\.js|vendor/[^"?#]+\.(?:js|json)|data\.json))(")'
+    r'((?:href|src)=")(/?(?:\.\./)*(?:css/[^"?#]+\.css|js/[^"?#]+\.js|vendor/[^"?#]+\.(?:js|json)|data\.json|mapdata/meteorite-traps\.kml))(")'
 )
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9\-]+(?:\.[A-Za-z0-9\-]+)*\.[A-Za-z]{2,}\b")
 
@@ -135,7 +135,7 @@ EMAIL_RE = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9\-]+(?:\.[A-Za-z0-9\-]+)*\.
 def site_version(base: Path) -> str:
     """Short hash of everything that is fetched with ?v= (code, styles, data, issue fragments, shards)."""
     h = hashlib.sha1()
-    h.update(b"cache-refresh-2026-12-30")  # refresh stale custom-domain cache from the 30 December deploy
+    h.update(b"cache-refresh-2026-12-30-map-header-earth")  # refresh stale custom-domain cache from the 30 December deploy
     paths = [base / "data.json"] + [p for p in (base / "i18n").glob("*.json")]
     for d in ("css", "js", "vendor", "img", "amn/site/data", "amn/site/issues-data", "meteorite-data", "mapdata", "photos"):
         paths += [p for p in (base / d).rglob("*") if p.is_file()]

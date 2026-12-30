@@ -524,3 +524,30 @@ body.map .year-unknown input{width:22px;height:22px}
   body.map .year-slider input[type=range]::-moz-range-thumb{width:32px;height:32px}
   body.map .obar.collapsed .obar-foot .year-slider,body.map .obar.collapsed .obar-foot .year-unknown{display:none}
 }
+
+/* Homepage header: navigation wraps into separate items without overlapping. */
+body.map > header{min-width:0}
+body.map > header h1{overflow-wrap:anywhere}
+body.map > header > p{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;min-width:0;line-height:1.5}
+body.map > header .hdr-desc{flex:0 1 auto;min-width:0;max-width:100%;overflow-wrap:anywhere}
+body.map > header .hdr-links{display:flex;flex:1 1 auto;flex-wrap:wrap;align-items:baseline;gap:4px 12px;min-width:0;max-width:100%}
+body.map > header .hdr-links a{flex:0 1 auto;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:start}
+body.map > header .hdr-links .sep{display:none}
+body.map > header .hdr-links .langsw{flex:0 0 auto;max-width:100%}
+@media (max-width:900px){
+  body.map > header > p{line-height:1.4}
+  body.map > header .hdr-links{align-items:center;gap:0 20px}
+  body.map > header .hdr-links a{display:inline-flex;align-items:center;min-height:44px;padding:6px 0;box-sizing:border-box}
+}
+
+.earth-links{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:8px 0}
+.earth-links a{text-decoration:underline;overflow-wrap:anywhere}
+.earth-links .earth-maps{font-size:.88em}
+
+@media (min-width:901px){
+  body.map > header > p{gap:4px 12px}
+  body.map > header .hdr-links{display:contents}
+}
+@media (max-width:900px){
+  body.met .earth-links a{display:inline-flex;align-items:center;min-height:44px}
+}

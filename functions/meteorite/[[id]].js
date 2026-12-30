@@ -61,6 +61,17 @@ function findNoteHtml(T) {
     '<a href="' + METBULL_URL + '" rel="noopener" target="_blank">Meteoritical Bulletin</a> <span data-i18n="ref.data">' + esc(T.t('ref.data', 'data')) + '</span>';
 }
 
+function earthLinks(T, ll) {
+  if (!Array.isArray(ll) || ll.length < 2) return '';
+  let [lat, lon] = ll;
+  if (typeof lat !== 'number' || typeof lon !== 'number' || !Number.isFinite(lat) || !Number.isFinite(lon) || Math.abs(lat) > 90 || Math.abs(lon) > 180) return '';
+  lat = +lat.toFixed(5); lon = +lon.toFixed(5);
+  return '<div class="earth-links"><a href="https://earth.google.com/web/@' + lat + ',' + lon +
+    ',0a,12000d,35y,0h,45t,0r" target="_blank" rel="noopener noreferrer">' + dt(T, 'earth.open', 'Open in Google Earth') +
+    '</a> <a class="earth-maps" href="https://www.google.com/maps/search/?api=1&amp;query=' + lat + ',' + lon +
+    '" target="_blank" rel="noopener noreferrer">Google Maps</a></div>';
+}
+
 function issueUrl(D, nl, page) {
   const m = D.nl[nl];
   if (!m) return { title: '', href: '' };
@@ -115,7 +126,7 @@ function renderBody(T, D, row, det, P) {
     [dt(T, 'met.f_collected', 'Collected'), row[R.year] ? esc(row[R.year]) : '—'],
     [dt(T, 'met.f_original_mass', 'Original mass'), esc(fmtMass(row[R.mass], T.locale))],
   ];
-  if (det.ll) facts.push([dt(T, 'met.f_find_position', 'Find position (approximate)'), esc(fmtLL(T, det.ll[0], det.ll[1])) + ' <span class="small">· ' + findNoteHtml(T) + '</span>']);
+  if (det.ll) facts.push([dt(T, 'met.f_find_position', 'Find position (approximate)'), esc(fmtLL(T, det.ll[0], det.ll[1])) + ' <span class="small">· ' + findNoteHtml(T) + '</span>' + earthLinks(T, det.ll)]);
   if (det.avail !== '') facts.push([dt(T, 'met.f_mass_available', 'Mass available at data retrieval'), esc(fmtMass(det.avail, T.locale))]);
   if (det.w) facts.push([dt(T, 'met.f_weathering', 'Weathering grade'), esc(det.w)]);
   if (det.f) facts.push([dt(T, 'met.f_fracturing', 'Fracturing grade'), esc(det.f)]);

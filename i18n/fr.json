@@ -422,5 +422,11 @@
   "traps.s_closed": "Temporairement fermée",
   "traps.s_year_est": "Créée en",
   "nav.traps": "Pièges à météorites",
-  "traps.finds_src": "Lieux de découverte : Tollenaar et al. 2022, <a href=\"https://zenodo.org/records/5749753\" target=\"_blank\" rel=\"noopener\">Zenodo, doi:10.5281/zenodo.5749753</a> (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>), d’après la <a href=\"https://www.lpi.usra.edu/meteor/\" target=\"_blank\" rel=\"noopener\">base de données du Meteoritical Bulletin</a> de la Meteoritical Society, dans son état au 5 juillet 2019. Seul un sous-ensemble concernant les monts Transantarctiques est affiché ; les positions sont approximatives."
+  "traps.finds_src": "Lieux de découverte : Tollenaar et al. 2022, <a href=\"https://zenodo.org/records/5749753\" target=\"_blank\" rel=\"noopener\">Zenodo, doi:10.5281/zenodo.5749753</a> (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>), d’après la <a href=\"https://www.lpi.usra.edu/meteor/\" target=\"_blank\" rel=\"noopener\">base de données du Meteoritical Bulletin</a> de la Meteoritical Society, dans son état au 5 juillet 2019. Seul un sous-ensemble concernant les monts Transantarctiques est affiché ; les positions sont approximatives.",
+  "earth.open": "Ouvrir dans Google Earth",
+  "traps.find_title": "Lieu de découverte d’une météorite",
+  "traps.find_approx": "Position approximative. Tollenaar et al. 2022, CC BY 4.0.",
+  "traps.satellite": "Imagerie satellite",
+  "traps.download_kml": "Télécharger pour Google Earth",
+  "traps.imagery": "Imagerie : <a href=\"https://lima.usgs.gov/\" target=\"_blank\" rel=\"noopener\">USGS LIMA</a> (mosaïque d’images Landsat de l’Antarctique ; USGS, British Antarctic Survey, NASA et NSF ; <a href=\"https://doi.org/10.5066/P9TEIU3H\" target=\"_blank\" rel=\"noopener\">doi:10.5066/P9TEIU3H</a>), domaine public. Reprojetée et éclaircie."
 }

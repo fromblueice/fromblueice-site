@@ -73,6 +73,8 @@ body.traps .stmark{fill:#12b886;stroke:#fff;stroke-width:1.2}
 body.traps .st.seasonal .stmark{fill:#0b3b32;stroke:#63e6be;stroke-width:1.4}
 body.traps .st.closed .stmark{stroke-dasharray:2 1.5}
 body.traps .stlbl{fill:#e6fcf5;font-size:10px;paint-order:stroke;stroke:#08131f;stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+body.traps .find{stroke:none}
+body.traps #map .zone,body.traps #map .zdot,body.traps #map .stmark{vector-effect:non-scaling-stroke}
 body.traps .sw-found{background:#e8590c;border:1px solid #7a2e00}
 body.traps .sw-nofind{background:#ffd8a8;border:1px dashed #f08c00}
 body.traps .sw-station{background:#12b886;border:1px solid #fff;transform:rotate(45deg);border-radius:2px;width:12px;height:12px;margin:0 2px}
@@ -82,3 +84,13 @@ body.traps .badge.found{background:#ffe8d6;color:#9c3d00}
 body.traps .badge.nofind{background:#fff4e0;color:#8a5a00;border:1px dashed #f08c00}
 body.traps #zonebody .badge.found{background:#5a2a0c;color:#ffd8a8}
 body.traps #zonebody .badge.nofind{background:#3a2f14;color:#ffe3a3;border-color:#b08900}
+
+body.traps #tip.interactive{pointer-events:auto;max-height:calc(100% - 12px);overflow:auto;box-sizing:border-box;cursor:default;overscroll-behavior:contain}
+body.traps #tip .earth-links a{color:#075b9b}
+body.traps .kml-download{color:var(--acc);text-decoration:underline;display:inline-flex;align-items:center}
+body.traps .imagery-credit{position:absolute;right:8px;bottom:8px;z-index:2;background:rgba(8,19,31,.82);color:#fff;padding:3px 7px;border-radius:4px;font-size:11px;pointer-events:none}
+body.traps .imagery-credit[hidden]{display:none}
+@media (max-width:900px){
+  body.traps .kml-download,body.traps #tip .earth-links a,body.traps #zonebody .earth-links a{min-height:44px}
+  body.traps #tip .earth-links a,body.traps #zonebody .earth-links a{display:inline-flex;align-items:center}
+}

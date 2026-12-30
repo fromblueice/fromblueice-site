@@ -62,6 +62,17 @@
 
   function dt(key, en) { return '<span data-i18n="' + key + '">' + en + '</span>'; }
 
+  function earthLinks(ll) {
+    if (!Array.isArray(ll) || ll.length < 2) return '';
+    var lat = ll[0], lon = ll[1];
+    if (typeof lat !== 'number' || typeof lon !== 'number' || !isFinite(lat) || !isFinite(lon) || Math.abs(lat) > 90 || Math.abs(lon) > 180) return '';
+    lat = +lat.toFixed(5); lon = +lon.toFixed(5);
+    return '<div class="earth-links"><a href="https://earth.google.com/web/@' + lat + ',' + lon +
+      ',0a,12000d,35y,0h,45t,0r" target="_blank" rel="noopener noreferrer">' + dt('earth.open', 'Open in Google Earth') +
+      '</a> <a class="earth-maps" href="https://www.google.com/maps/search/?api=1&amp;query=' + lat + ',' + lon +
+      '" target="_blank" rel="noopener noreferrer">Google Maps</a></div>';
+  }
+
   function render(D, row, det) {
     var o = D.org[row[R.org]], site = D.sites[row[R.site]] || {n: row[R.site]};
     var name = row[R.name];
@@ -75,7 +86,7 @@
       [dt('met.f_collected', 'Collected'), row[R.year] ? row[R.year] : '—'],
       [dt('met.f_original_mass', 'Original mass'), escapeHtml(fmtMass(row[R.mass]))]
     ];
-    if (det.ll) facts.push([dt('met.f_find_position', 'Find position (approximate)'), escapeHtml(fmtLL(det.ll[0], det.ll[1])) + ' <span class="small">· ' + findNoteHtml() + '</span>']);
+    if (det.ll) facts.push([dt('met.f_find_position', 'Find position (approximate)'), escapeHtml(fmtLL(det.ll[0], det.ll[1])) + ' <span class="small">· ' + findNoteHtml() + '</span>' + earthLinks(det.ll)]);
     if (det.avail !== '') facts.push([dt('met.f_mass_available', 'Mass available at data retrieval'), escapeHtml(fmtMass(det.avail))]);
     if (det.w) facts.push([dt('met.f_weathering', 'Weathering grade'), escapeHtml(det.w)]);
     if (det.f) facts.push([dt('met.f_fracturing', 'Fracturing grade'), escapeHtml(det.f)]);

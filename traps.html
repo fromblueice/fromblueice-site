@@ -36,6 +36,8 @@
         <button type="button" data-preset="zones" aria-pressed="false" data-i18n="traps.preset_zones">Zones only</button>
         <button type="button" data-preset="finds" aria-pressed="false" data-i18n="traps.preset_finds">Finds only</button>
       </span>
+      <label class="tg"><input type="checkbox" id="showSatellite" checked> <span data-i18n="traps.satellite">Satellite imagery</span></label>
+      <a class="kml-download" href="mapdata/meteorite-traps.kml" download data-i18n="traps.download_kml">Download for Google Earth</a>
       <label class="tg"><input type="checkbox" id="colorRank"> <span data-i18n="traps.color_rank">Colour zones by where-to-go index</span></label>
       <label class="tg sel"><span data-i18n="traps.go_to">Go to</span>
         <select id="goto">
@@ -54,6 +56,7 @@
       </div>
       <div id="legend" class="legend" aria-hidden="true"></div>
       <p id="mapstatus" class="mapstatus" role="status" data-i18n="traps.loading">Loading the stranding zones…</p>
+      <div id="imagery-credit" class="imagery-credit" hidden>Imagery: USGS LIMA</div>
       <div id="tip" role="status"></div>
     </div>
     <p class="hint" data-i18n="traps.hint">Hover a zone (or tap it on a phone) to see the coordinates of its centre. Click to pin it; the details stay in the panel. Drag to pan, scroll or pinch to zoom.</p>
@@ -88,6 +91,7 @@
       <p class="small" data-i18n-html="traps.finds_src">Find locations: Tollenaar et al. 2022, <a href="https://zenodo.org/records/5749753" target="_blank" rel="noopener">Zenodo, doi:10.5281/zenodo.5749753</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>), derived from the <a href="https://www.lpi.usra.edu/meteor/" target="_blank" rel="noopener">Meteoritical Bulletin Database</a> of the Meteoritical Society, as of 5 July 2019. A subset for the Transantarctic Mountains is shown; positions are approximate.</p>
         <p class="small" data-i18n-html="traps.stations_src">Research facilities: COMNAP Antarctic Facilities list, version 3.5.0 (15 March 2024), Council of Managers of National Antarctic Programs, hosted by the Polar Geospatial Center, <a href="https://github.com/PolarGeospatialCenter/comnap-antarctic-facilities" target="_blank" rel="noopener">github.com/PolarGeospatialCenter/comnap-antarctic-facilities</a>. © COMNAP; data provided by the COMNAP member National Antarctic Programs. Free for educational and non-commercial use. Reference: COMNAP 2024.</p>
       <p class="small" data-i18n-html="traps.basemap">Coastline: Natural Earth, via <a href="https://github.com/topojson/world-atlas" target="_blank" rel="noopener">world-atlas</a> (public domain). Map drawn in a south polar stereographic projection.</p>
+      <p class="small" data-i18n-html="traps.imagery">Imagery: <a href="https://lima.usgs.gov/" target="_blank" rel="noopener">USGS LIMA</a> (Landsat Image Mosaic of Antarctica; USGS, British Antarctic Survey, NASA and NSF; <a href="https://doi.org/10.5066/P9TEIU3H" target="_blank" rel="noopener">doi:10.5066/P9TEIU3H</a>), public domain. Reprojected and lightened.</p>
     </section>
   </aside>
 </main>

@@ -123,7 +123,7 @@
   "home.full_csv": "Full CSV",
   "home.h1": "US Antarctic Meteorites (ANSMET) — where they were found",
   "home.hdr_amn": "Newsletter archive",
-  "home.hdr_amn_long": "Antarctic Meteorite",
+  "home.hdr_amn_long": "Antarctic Meteorite ",
   "home.hdr_desc": "Icefields (meteorite collecting areas) of the US Antarctic Search for Meteorites program",
   "home.icefields": "icefields",
   "home.kg_total": "kg total",
@@ -417,5 +417,11 @@
   "traps.s_closed": "Temporarily closed",
   "traps.s_year_est": "Established",
   "nav.traps": "Meteorite traps",
-  "traps.finds_src": "Find locations: Tollenaar et al. 2022, <a href=\"https://zenodo.org/records/5749753\" target=\"_blank\" rel=\"noopener\">Zenodo, doi:10.5281/zenodo.5749753</a> (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>), derived from the <a href=\"https://www.lpi.usra.edu/meteor/\" target=\"_blank\" rel=\"noopener\">Meteoritical Bulletin Database</a> of the Meteoritical Society, as of 5 July 2019. A subset for the Transantarctic Mountains is shown; positions are approximate."
+  "traps.finds_src": "Find locations: Tollenaar et al. 2022, <a href=\"https://zenodo.org/records/5749753\" target=\"_blank\" rel=\"noopener\">Zenodo, doi:10.5281/zenodo.5749753</a> (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>), derived from the <a href=\"https://www.lpi.usra.edu/meteor/\" target=\"_blank\" rel=\"noopener\">Meteoritical Bulletin Database</a> of the Meteoritical Society, as of 5 July 2019. A subset for the Transantarctic Mountains is shown; positions are approximate.",
+  "earth.open": "Open in Google Earth",
+  "traps.find_title": "Meteorite find location",
+  "traps.find_approx": "Approximate position. Tollenaar et al. 2022, CC BY 4.0.",
+  "traps.satellite": "Satellite imagery",
+  "traps.download_kml": "Download for Google Earth",
+  "traps.imagery": "Imagery: <a href=\"https://lima.usgs.gov/\" target=\"_blank\" rel=\"noopener\">USGS LIMA</a> (Landsat Image Mosaic of Antarctica; USGS, British Antarctic Survey, NASA and NSF; <a href=\"https://doi.org/10.5066/P9TEIU3H\" target=\"_blank\" rel=\"noopener\">doi:10.5066/P9TEIU3H</a>), public domain. Reprojected and lightened."
 }

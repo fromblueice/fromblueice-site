@@ -4,7 +4,12 @@
 (function () {
   'use strict';
   function T(key, en, vars) { return window.t ? t(key, en, vars) : String(en).replace(/\{(\w+)\}/g, function (m, k) { return vars && vars[k] !== undefined ? vars[k] : m; }); }
-  function vurl(u) { return window.assetUrl ? assetUrl(u) : u; }
+  var assetVersion = '';
+  try {
+    var vm = /[?&]v=([\w-]+)/.exec(document.currentScript && document.currentScript.src || '');
+    if (vm) assetVersion = vm[1];
+  } catch (e) { /* local source page */ }
+  function vurl(u) { return window.assetUrl ? assetUrl(u) : assetVersion ? u + '?v=' + assetVersion : u; }
   function getJSON(u) { return fetch(vurl(u)).then(function (r) { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }); }
   function esc(s) { return window.escapeHtml ? escapeHtml(s) : String(s).replace(/[&<>"']/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
   function loc() { return window.FBII18N ? FBII18N.locale : 'en'; }
@@ -18,13 +23,13 @@
   var svg = d3.select(svgEl);
   svg.append('rect').attr('class', 'ocean').attr('width', '100%').attr('height', '100%');
   var gRoot = svg.append('g');
-  var gGrat = gRoot.append('g'), gLand = gRoot.append('g'), gFinds = gRoot.append('g').attr('pointer-events', 'none'), gZones = gRoot.append('g'), gDots = gRoot.append('g'), gStations = svg.append('g').attr('class', 'stations'), gLbl = svg.append('g').attr('pointer-events', 'none');
+  var gGrat = gRoot.append('g'), gLand = gRoot.append('g'), gZones = gRoot.append('g'), gFinds = gRoot.append('g').attr('pointer-events', 'none'), gDots = gRoot.append('g'), gStations = svg.append('g').attr('class', 'stations'), gLbl = svg.append('g').attr('pointer-events', 'none');
 
   var proj = d3.geoStereographic().rotate([0, 90]).precision(0.3);
   var path = d3.geoPath(proj);
   var W = 800, H = 640, k = 1, tx = 0, ty = 0, kFit = 1;
   var zones = [], finds = null, stations = [], pinned = null, hovered = null, byId = {};
-  var pinnedStation = null;
+  var pinnedStation = null, pinnedFind = null, findIndex = null, findObjects = [];
   var RAMP = ['#ffe3a3', '#ffc266', '#ff9f43', '#f0703a', '#c9402f', '#8e1b3a'];   // low index (best) -> high
 
   function size() {
@@ -57,6 +62,35 @@
     ];
     return '<dl>' + rows.map(function (r) { return '<dt>' + r[0] + '</dt><dd>' + r[1] + '</dd>'; }).join('') + '</dl>';
   }
+  function validCoords(lat, lon) {
+    return typeof lat === 'number' && typeof lon === 'number' && isFinite(lat) && isFinite(lon) && Math.abs(lat) <= 90 && Math.abs(lon) <= 180;
+  }
+  function externalLinks(lat, lon, span) {
+    if (!validCoords(lat, lon)) return '';
+    var la = +lat.toFixed(5), lo = +lon.toFixed(5);
+    var range = Math.round(Math.max(3000, (span || 5000) * 2.5));
+    var earth = 'https://earth.google.com/web/@' + la + ',' + lo + ',0a,' + range + 'd,35y,0h,45t,0r';
+    var maps = 'https://www.google.com/maps/search/?api=1&query=' + la + ',' + lo;
+    return '<div class="earth-links"><a href="' + esc(earth) + '" target="_blank" rel="noopener noreferrer">' +
+      esc(T('earth.open', 'Open in Google Earth')) + '</a><a class="earth-maps" href="' + esc(maps) +
+      '" target="_blank" rel="noopener noreferrer">Google Maps</a></div>';
+  }
+  function zoneLinks(p) {
+    var f = byId[p.id], span = Math.sqrt(Math.max(0, p.area_km2 || 0)) * 1000;
+    if (f) {
+      f.geometry.coordinates[0].forEach(function (c) {
+        var distance = d3.geoDistance([p.lon, p.lat], c) * 6371000;
+        if (2 * distance > span) span = 2 * distance;
+      });
+    }
+    return externalLinks(p.lat, p.lon, span);
+  }
+  function findHTML(p) {
+    return '<b>' + esc(T('traps.find_title', 'Meteorite find location')) + '</b>' + coordsHTML(p) +
+      '<div class="tip-mut">' + esc(T('traps.find_approx', 'Approximate position. Tollenaar et al. 2022, CC BY 4.0.')) + '</div>' +
+      externalLinks(p.lat, p.lon, 5000);
+  }
+
   function zoneTitle(p) { return T('traps.zone_n', 'Stranding zone {n}', {n: p.id}); }
   function findBadge(p) {
     return p.finds > 0
@@ -79,15 +113,16 @@
     var official = st.o && st.o !== st.n ? '<div class="tip-mut">' + esc(st.o) + '</div>' : '';
     return '<b>' + esc(st.n) + '</b>' + official + coordsHTML(st) +
       '<dl>' + rows.map(function (r) { return '<dt>' + r[0] + '</dt><dd>' + r[1] + '</dd>'; }).join('') + '</dl>' +
-      '<div class="tip-mut">COMNAP 2024</div>';
+      '<div class="tip-mut">COMNAP 2024</div>' + externalLinks(st.lat, st.lon, 5000);
   }
 
   function tipHTML(p) {
-    return '<b>' + esc(zoneTitle(p)) + '</b>' + findBadge(p) + coordsHTML(p) + attrsHTML(p) +
-      '<div class="tip-mut">' + (pinned === p ? T('traps.pinned', 'Pinned') : T('traps.click_pin', 'Click to pin')) + '</div>';
+    return '<b>' + esc(zoneTitle(p)) + '</b>' + findBadge(p) + coordsHTML(p) + zoneLinks(p) + attrsHTML(p) +
+      '<div class="tip-mut">' + (pinned && pinned.properties === p ? T('traps.pinned', 'Pinned') : T('traps.click_pin', 'Click to pin')) + '</div>';
   }
   function placeTip(x, y) {
     tip.style.display = 'block';
+    tip.classList.toggle('interactive', !!(pinned || pinnedStation || pinnedFind));
     var tw = tip.offsetWidth, th = tip.offsetHeight;
     var lx = x + 16, ly = y + 16;
     if (lx + tw > W - 6) lx = x - tw - 16;
@@ -101,15 +136,16 @@
     var b = document.getElementById('zonebody');
     if (!p) { b.innerHTML = '<p class="mut">' + esc(T('traps.zone_empty', 'No zone selected yet. Hover or tap a zone on the map.')) + '</p>'; return; }
     b.innerHTML = '<b>' + esc(zoneTitle(p)) + '</b>' + findBadge(p) + coordsHTML(p) + attrsHTML(p) +
-      '<div class="zbtns"><button type="button" data-a="zoom">' + esc(T('traps.zoom_zone', 'Zoom to this zone')) + '</button>' +
+      zoneLinks(p) + '<div class="zbtns"><button type="button" data-a="zoom">' + esc(T('traps.zoom_zone', 'Zoom to this zone')) + '</button>' +
       (pinned ? '<button type="button" data-a="unpin">' + esc(T('traps.unpin', 'Unpin')) + '</button>' : '') + '</div>';
   }
 
   function applyTransform() {
     gRoot.attr('transform', 'translate(' + tx + ',' + ty + ') scale(' + k + ')');
+    updateFinds(false);
     updateDots();
     updateStations();
-    if (pinned) placeTipForPinned();
+    if (pinned || pinnedStation || pinnedFind) placeTipForPinned();
   }
   function updateDots() {
     // At continent scale most zones are smaller than a pixel or two: show a dot at the centre, sized in screen pixels.
@@ -162,16 +198,25 @@
     var c = null;
     if (pinned) c = centroidPx(pinned.properties);
     else if (pinnedStation) c = proj([pinnedStation.lon, pinnedStation.lat]);
+    else if (pinnedFind) c = proj([pinnedFind.lon, pinnedFind.lat]);
     if (!c) return;
     placeTip(tx + k * c[0], ty + k * c[1]);
   }
 
+  function showFindPanel(p) {
+    document.getElementById('zonebody').innerHTML = findHTML(p) +
+      (pinnedFind ? '<div class="zbtns"><button type="button" data-a="unpin">' + esc(T('traps.unpin', 'Unpin')) + '</button></div>' : '');
+  }
+  function plainHover(f) { return f && !f.station && !f.find; }
   function setHover(f, x, y) {
-    if (hovered && hovered !== f && !hovered.station) mark(hovered, 'hov', false);
+    if (hovered && hovered !== f && plainHover(hovered)) mark(hovered, 'hov', false);
+    var same = hovered === f;
     hovered = f;
-    if (f && !f.station) mark(f, 'hov', true);
-    if (pinned || pinnedStation) return;
+    if (plainHover(f)) mark(f, 'hov', true);
+    if (pinned || pinnedStation || pinnedFind) return;
+    if (same && f && f.find && tip.style.display !== 'none') return;
     if (f && f.station) { tip.innerHTML = stationHTML(f.station); placeTip(x, y); showStationPanel(f.station); }
+    else if (f && f.find) { tip.innerHTML = findHTML(f.find); placeTip(x, y); showFindPanel(f.find); }
     else if (f) { tip.innerHTML = tipHTML(f.properties); placeTip(x, y); showPanel(f.properties); }
     else { tip.style.display = 'none'; }
   }
@@ -186,6 +231,7 @@
   function pin(f) {
     if (pinned) mark(pinned, 'pin', false);
     pinnedStation = null;
+    pinnedFind = null;
     pinned = f;
     if (f) {
       mark(f, 'pin', true);
@@ -203,12 +249,21 @@
     var id = target.getAttribute('data-id');
     return id ? byId[id] : null;
   }
+  function featureAt(target, p, pointerType) {
+    var f = featureOf(target);
+    if (f && f.station) return f;
+    if (findIndex && document.getElementById('showFinds').checked && k >= kFit * 4) {
+      var hit = findIndex.find((p.x - tx) / k, (p.y - ty) / k, (pointerType === 'mouse' ? 5 : 10) / k);
+      if (hit) return hit;
+    }
+    return f;
+  }
 
   // pointer handling: drag pans, tap/click selects, two fingers pinch
   var pts = {}, down = null, moved = false, pinch = null;
   function pcount() { return Object.keys(pts).length; }
   wrap.addEventListener('pointerdown', function (e) {
-    if (e.target.closest && e.target.closest('.zoomctl')) return;
+    if (e.target.closest && e.target.closest('.zoomctl, #tip')) return;
     wrap.setPointerCapture && wrap.setPointerCapture(e.pointerId);
     var p = local(e); pts[e.pointerId] = p;
     if (pcount() === 1) { down = {x: p.x, y: p.y, tx: tx, ty: ty, target: e.target}; moved = false; }
@@ -227,16 +282,30 @@
     if (down && pcount() === 1) {
       var dx = p.x - down.x, dy = p.y - down.y;
       if (Math.abs(dx) + Math.abs(dy) > 4) { moved = true; wrap.classList.add('drag'); }
-      if (moved) { tx = down.tx + dx; ty = down.ty + dy; applyTransform(); if (!pinned) tip.style.display = 'none'; }
+      if (moved) { tx = down.tx + dx; ty = down.ty + dy; applyTransform(); if (!pinned && !pinnedStation && !pinnedFind) tip.style.display = 'none'; }
       return;
     }
-    if (e.pointerType === 'mouse') { var f = featureOf(e.target); setHover(f, p.x, p.y); }
+    if (e.pointerType === 'mouse') {
+      if (e.target.closest && e.target.closest('#tip')) return;
+      setHover(featureAt(e.target, p, e.pointerType), p.x, p.y);
+    }
   });
   function endPointer(e) {
     var p = local(e);
     if (down && pcount() === 1 && !moved) {
-      var f = featureOf(down.target);
-      if (f && f.station) {
+      var f = featureAt(down.target, p, e.pointerType);
+      if (f && f.find) {
+        var sameFind = pinnedFind === f.find;
+        pin(null);
+        if (!sameFind) {
+          pinnedFind = f.find;
+          tip.innerHTML = findHTML(pinnedFind);
+          placeTipForPinned();
+          showFindPanel(pinnedFind);
+        }
+      }
+      else if (f && f.station) {
+        pinnedFind = null;
         if (pinned) { mark(pinned, 'pin', false); pinned = null; }
         pinnedStation = pinnedStation === f.station ? null : f.station;
         if (pinnedStation) { tip.innerHTML = stationHTML(pinnedStation); placeTipForPinned(); showStationPanel(pinnedStation); }
@@ -252,7 +321,7 @@
   wrap.addEventListener('pointerup', endPointer);
   wrap.addEventListener('pointercancel', function (e) { delete pts[e.pointerId]; down = null; pinch = null; wrap.classList.remove('drag'); });
   wrap.addEventListener('pointerleave', function (e) { if (!down && e.pointerType === 'mouse') { setHover(null); if (!pinned) showPanel(null); } });
-  wrap.addEventListener('wheel', function (e) { e.preventDefault(); var p = local(e); zoomAt(p.x, p.y, e.deltaY < 0 ? 1.25 : 0.8); }, {passive: false});
+  wrap.addEventListener('wheel', function (e) { if (e.target.closest && e.target.closest('#tip')) return; e.preventDefault(); var p = local(e); zoomAt(p.x, p.y, e.deltaY < 0 ? 1.25 : 0.8); }, {passive: false});
   wrap.addEventListener('keydown', function (e) {
     var step = 60;
     if (e.key === '+' || e.key === '=') zoomAt(W / 2, H / 2, 1.5);
@@ -306,13 +375,14 @@
   document.getElementById('zonebody').addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) return;
     var cur = pinned || hovered;
-    if (b.getAttribute('data-a') === 'zoom' && cur) zoomToZone(cur);
+    if (b.getAttribute('data-a') === 'zoom' && cur && cur.geometry) zoomToZone(cur);
     if (b.getAttribute('data-a') === 'unpin') { pinnedStation = null; pin(null); }
   });
   document.addEventListener('fbi:lang', function () { /* re-render texts on language switch */ refreshTexts(); });
   function refreshTexts() {
     if (pinned) { tip.innerHTML = tipHTML(pinned.properties); showPanel(pinned.properties); }
     else if (pinnedStation) { tip.innerHTML = stationHTML(pinnedStation); showStationPanel(pinnedStation); }
+    else if (pinnedFind) { tip.innerHTML = findHTML(pinnedFind); showFindPanel(pinnedFind); }
     recolour();
   }
   // i18n.js swaps texts itself; observe the html lang attribute to refresh dynamic tooltip text.
@@ -334,19 +404,88 @@
     }).each(function (l) {
       var p = proj([l, -61.5]); d3.select(this).attr('x', p[0]).attr('y', p[1] + 3);
     });
+    drawSatellite(land);
     return land;
   }
 
   function drawFinds(fd) {
     finds = fd;
-    var d = '';
+    findPoints = [];
     for (var i = 0; i < fd.la.length; i++) {
       var p = proj([fd.lo[i], fd.la[i]]);
-      if (!p) continue;
-      d += 'M' + p[0].toFixed(1) + ',' + p[1].toFixed(1) + 'm-1.3,0a1.3,1.3 0 1,0 2.6,0a1.3,1.3 0 1,0 -2.6,0';
+      if (p) findPoints.push([p[0].toFixed(1), p[1].toFixed(1)]);
     }
-    gFinds.selectAll('path').data([d]).join('path').attr('class', 'find').attr('d', d);
+    gFinds.selectAll('path').data([null]).join('path').attr('class', 'find');
+    findObjects = [];
+    for (var j = 0; j < fd.la.length; j++) {
+      var q = proj([fd.lo[j], fd.la[j]]);
+      if (q) findObjects.push({x: q[0], y: q[1], find: {lat: fd.la[j], lon: fd.lo[j]}});
+    }
+    findIndex = d3.quadtree().x(function (d) { return d.x; }).y(function (d) { return d.y; }).addAll(findObjects);
+    updateFinds(true);
   }
+
+  // One compound path keeps thousands of finds cheap to draw.
+  // Only rebuild when the zoom changes; panning reuses the same geometry.
+  var findPoints = [], findsK = null;
+  function updateFinds(force) {
+    var el = gFinds.select('path.find').node();
+    if (!el || (!force && findsK === k)) return;
+    var r = +(1.3 / k).toPrecision(6);
+    var left = 'm' + (-r) + ',0a' + r + ',' + r + ' 0 1,0 ' + (2 * r) + ',0a' + r + ',' + r + ' 0 1,0 ' + (-2 * r) + ',0';
+    var parts = new Array(findPoints.length);
+    for (var i = 0; i < findPoints.length; i++) parts[i] = 'M' + findPoints[i][0] + ',' + findPoints[i][1] + left;
+    el.setAttribute('d', parts.join(''));
+    findsK = k;
+  }
+
+  var satelliteToggle = document.getElementById('showSatellite');
+  var satelliteSrc = null, satelliteReady = false;
+  function drawSatellite(land) {
+    if (!satelliteReady || !satelliteSrc) return;
+    var c = proj([0, -90]), north = proj([0, -60]);
+    var radius = 2 * 6378137 * Math.tan(Math.PI / 12);
+    var scale = Math.hypot(north[0] - c[0], north[1] - c[1]) / radius;
+    var extent = 3300000 * scale;
+    var defs = svg.select('defs.satellite-defs');
+    if (defs.empty()) defs = svg.insert('defs', ':first-child').attr('class', 'satellite-defs');
+    defs.selectAll('*').remove();
+    defs.append('clipPath').attr('id', 'traps-land-clip').append('path').attr('d', path(land));
+    gLand.selectAll('image.satellite').data([null]).join('image')
+      .attr('class', 'satellite').attr('href', satelliteSrc)
+      .attr('x', c[0] - extent).attr('y', c[1] - extent)
+      .attr('width', 2 * extent).attr('height', 2 * extent)
+      .attr('preserveAspectRatio', 'none').attr('clip-path', 'url(#traps-land-clip)')
+      .attr('pointer-events', 'none')
+      .attr('display', satelliteToggle.checked ? null : 'none');
+    document.getElementById('imagery-credit').hidden = !satelliteToggle.checked;
+  }
+  function loadSatellite() {
+    if (!base || !satelliteToggle.checked) return;
+    if (satelliteReady) { drawSatellite(topojson.feature(base, base.objects.countries)); return; }
+    if (satelliteSrc) return;
+    var mobile = window.matchMedia('(max-width: 700px)').matches ||
+      (navigator.connection && navigator.connection.saveData);
+    satelliteSrc = vurl(mobile ? 'img/traps-lima-mobile.webp' : 'img/traps-lima.webp');
+    var im = new Image();
+    im.onload = function () {
+      satelliteReady = true;
+      drawSatellite(topojson.feature(base, base.objects.countries));
+    };
+    im.onerror = function () {
+      satelliteSrc = null;
+      satelliteReady = false;
+      document.getElementById('imagery-credit').hidden = true;
+    };
+    im.src = satelliteSrc;
+  }
+  satelliteToggle.addEventListener('change', function () {
+    if (satelliteToggle.checked) loadSatellite();
+    else {
+      gLand.selectAll('image.satellite').attr('display', 'none');
+      document.getElementById('imagery-credit').hidden = true;
+    }
+  });
 
   function drawStations() {
     var sel = gStations.selectAll('g.st').data(stations).join('g').attr('class', function (d) { return 'st' + (d.s === 'Year-Round' ? ' year' : ' seasonal') + (d.st === 'Open' ? '' : ' closed'); })
@@ -391,6 +530,7 @@
       if (res[3]) { stations = res[3].f; drawStations(); }
       applyLayers();
       status.textContent = '';
+      loadSatellite();
       window.TRAPS = {count: zones.length, zones: zones, stations: stations.length, withFinds: zones.filter(function (f) { return f.properties.finds > 0; }).length, pin: function (id) { pin(byId[id]); }, proj: proj};
     })
     .catch(function (err) {
