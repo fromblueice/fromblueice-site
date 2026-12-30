@@ -117,7 +117,7 @@ def fill_placeholders(text, meta=None):
 
 # ---- sitemap -------------------------------------------------------------------
 SITE_URL = "https://fromblueice.com"
-STATIC_URLS = ["/", "/about", "/changelog", "/amn/site/"]  # final addresses (the .html forms answer with a 308)
+STATIC_URLS = ["/", "/traps", "/about", "/changelog", "/amn/site/"]  # final addresses (the .html forms answer with a 308)
 PAGES_LIST = ROOT / "meteorite-pages.txt"  # prebuilt meteorite page slugs, one per line (written by build_meteorites.py)
 
 

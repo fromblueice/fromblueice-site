@@ -5,6 +5,7 @@ The public site root is this folder (`antmet/`). Host only the paths below. Do *
 ## Publish these paths
 
 - `index.html` — collection map
+- `traps.html` — predicted meteorite stranding zones
 - `about.html` — about and sources
 - `changelog.html`
 - `data.json` — map data (loaded by the map page)

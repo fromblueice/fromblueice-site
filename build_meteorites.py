@@ -366,6 +366,7 @@ def render_body(d: dict, sid: str, name: str, row: list, det: dict, nl_meta: dic
 
 NAV = ('<p class="kicker"><a href="../index.html" data-i18n="nav.collection_map">Collection map</a> · '
        '<a href="../amn/site/index.html" data-i18n="nav.amn_archive">AMN archive</a> · <a href="../about.html" data-i18n="nav.about">About</a> · '
+       + '<a href="/traps.html" data-i18n="nav.traps">Meteorite traps</a> · '
        + siteutil.instagram_link() + '</p>')
 
 

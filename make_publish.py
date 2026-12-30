@@ -30,6 +30,7 @@ WARN_FILES = int(MAX_FILES * 0.8)
 
 # Exact paths listed under "Publish these paths" in DEPLOY.md.
 PUBLISH_FILES = [
+    "traps.html",
     "index.html",
     "about.html",
     "changelog.html",
@@ -61,9 +62,7 @@ PUBLISH_DIRS = [
 # Source files that stay in the repo but are not published (the map only needs antarctica-50m.json).
 # The home page no longer uses d3/topojson (the regional map is plain SVG over an image), so the libraries
 # and the old outline map stay in the repo but are not published.
-EXCLUDE_PUBLISHED = ["vendor/countries-50m.json", "vendor/antarctica-50m.json", "vendor/d3.min.js",
-                     "vendor/topojson-client.min.js", "vendor/LICENSE-d3.txt", "vendor/LICENSE-topojson-client.txt",
-                     "vendor/LICENSE-world-atlas.txt"]
+EXCLUDE_PUBLISHED = ["vendor/countries-50m.json"]  # d3, topojson and the Antarctica outline are used by /traps
 
 SKIP_DIR_NAMES = {"__pycache__", ".git", ".DS_Store"}
 SKIP_FILE_SUFFIXES = {".pyc", ".pyo", ".swp", ".orig"}
@@ -136,6 +135,7 @@ EMAIL_RE = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9\-]+(?:\.[A-Za-z0-9\-]+)*\.
 def site_version(base: Path) -> str:
     """Short hash of everything that is fetched with ?v= (code, styles, data, issue fragments, shards)."""
     h = hashlib.sha1()
+    h.update(b"cache-refresh-2026-12-30")  # refresh stale custom-domain cache from the 30 December deploy
     paths = [base / "data.json"] + [p for p in (base / "i18n").glob("*.json")]
     for d in ("css", "js", "vendor", "img", "amn/site/data", "amn/site/issues-data", "meteorite-data", "mapdata", "photos"):
         paths += [p for p in (base / d).rglob("*") if p.is_file()]

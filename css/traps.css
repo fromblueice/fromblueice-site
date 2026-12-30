@@ -1,0 +1,84 @@
+/* Stranding-zones preview page (traps.html). Uses the palette of the map page. */
+body.traps .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+body.traps main.traps-main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:14px;padding:14px 22px}
+body.traps .traps-map{min-width:0}
+body.traps .traps-controls{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;margin:0 0 8px}
+body.traps .tg{display:inline-flex;align-items:center;gap:6px;margin:0;cursor:pointer}
+body.traps .tg input{accent-color:var(--acc);width:18px;height:18px}
+body.traps .mapwrap{height:clamp(420px,78vh,900px);background:#08131f;border-radius:12px;overflow:hidden;cursor:grab}
+body.traps .mapwrap.drag{cursor:grabbing}
+body.traps #map{display:block;width:100%;height:100%}
+body.traps .ocean{fill:#08131f}
+body.traps .land{fill:#dfeaf4;stroke:#9fb6cc;stroke-width:.6;vector-effect:non-scaling-stroke}
+body.traps .grat{fill:none;stroke:#3b5a78;stroke-width:.5;stroke-opacity:.55;vector-effect:non-scaling-stroke}
+body.traps .grat-lbl{fill:#8aa1b8;font-size:10px;text-anchor:middle}
+body.traps .find{fill:#1565a8;fill-opacity:.7}
+body.traps .zone{fill:#ff9f43;fill-opacity:.62;stroke:#b8530a;stroke-width:1;vector-effect:non-scaling-stroke;cursor:pointer}
+body.traps .zone:hover,body.traps .zone.hov{fill-opacity:.95;stroke:#fff;stroke-width:1.6}
+body.traps .zone.pin{stroke:#ffffff;stroke-width:2.4;fill-opacity:.95}
+body.traps .zdot{fill:#ff9f43;stroke:#7a3505;stroke-width:.8;vector-effect:non-scaling-stroke;cursor:pointer}
+body.traps .zdot.pin{fill:#fff;stroke:#ff9f43;stroke-width:2}
+body.traps #tip{z-index:3;max-width:330px;line-height:1.45}
+body.traps #tip .coords{font-variant-numeric:tabular-nums;font-weight:600}
+body.traps #tip .dms{color:#3d5166;font-variant-numeric:tabular-nums}
+body.traps #tip dl{display:grid;grid-template-columns:auto 1fr;gap:1px 10px;margin:6px 0 0}
+body.traps #tip dt{color:#566a7e}
+body.traps #tip dd{margin:0}
+body.traps .mapstatus{position:absolute;left:12px;top:10px;margin:0;padding:4px 10px;border-radius:6px;background:#0d1b2acc;color:var(--ink);font-size:.8125rem}
+body.traps .mapstatus:empty{display:none}
+body.traps .legend{position:absolute;left:10px;bottom:10px;background:#0d1b2acc;border-radius:8px;padding:6px 10px;font-size:.75rem;color:var(--ink);display:none}
+body.traps .legend.on{display:block}
+body.traps .legend .ramp{display:flex;height:8px;width:150px;border-radius:4px;overflow:hidden;margin:4px 0 2px}
+body.traps .legend .ramp i{flex:1}
+body.traps .legend .ends{display:flex;justify-content:space-between;color:var(--mut)}
+body.traps .hint{color:var(--mut);font-size:.8125rem;margin:8px 2px 0}
+body.traps .traps-side{display:flex;flex-direction:column;gap:12px}
+body.traps .intro p{margin:0 0 8px}
+body.traps .small{font-size:.8125rem;color:var(--mut)}
+body.traps .legend-list{list-style:none;margin:0;padding:0}
+body.traps .legend-list li{display:flex;align-items:center;gap:8px;margin:4px 0}
+body.traps .sw{display:inline-block;width:16px;height:16px;border-radius:4px;flex:none}
+body.traps .sw-zone{background:#ff9f43cc;border:1px solid #b8530a}
+body.traps .sw-find{background:#1565a8;border-radius:50%;width:10px;height:10px;margin:0 3px}
+body.traps .sw-pin{background:#ff9f43;border:2px solid #fff}
+body.traps #zonebody dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:8px 0 0}
+body.traps #zonebody dt{color:var(--mut)}
+body.traps #zonebody dd{margin:0}
+body.traps #zonebody .coords{font-size:1.0625rem;font-weight:700;color:var(--acc);font-variant-numeric:tabular-nums}
+body.traps #zonebody .dms{color:var(--mut);font-variant-numeric:tabular-nums}
+body.traps .zbtns{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+body.traps .zbtns button{background:#0d1b2a;color:var(--ink);border:1px solid #2f4d6b;border-radius:6px;padding:5px 10px;cursor:pointer}
+@media (max-width:900px){
+  body.traps main.traps-main{grid-template-columns:minmax(0,1fr);padding:10px 12px}
+  body.traps .mapwrap{height:clamp(360px,66vh,640px)}
+}
+
+body.traps .legend .ramp i.r0{background:#ffe3a3}body.traps .legend .ramp i.r1{background:#ffc266}body.traps .legend .ramp i.r2{background:#ff9f43}body.traps .legend .ramp i.r3{background:#f0703a}body.traps .legend .ramp i.r4{background:#c9402f}body.traps .legend .ramp i.r5{background:#8e1b3a}
+body.traps fieldset.layers{border:0;margin:0;padding:0;display:inline-flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
+body.traps fieldset.layers legend{float:left;padding:0 8px 0 0;color:var(--mut);font-size:.8125rem}
+body.traps .presets{display:inline-flex;border:1px solid #2f4d6b;border-radius:8px;overflow:hidden}
+body.traps .presets button{background:#0d1b2a;color:var(--ink);border:0;border-right:1px solid #2f4d6b;padding:5px 10px;cursor:pointer;font:inherit}
+body.traps .presets button:last-child{border-right:0}
+body.traps .presets button[aria-pressed="true"]{background:var(--acc);color:#1b1206;font-weight:600}
+body.traps .zone.found{fill:#e8590c;fill-opacity:.75;stroke:#7a2e00}
+body.traps .zone.nofind{fill:#ffd8a8;fill-opacity:.55;stroke:#f08c00;stroke-dasharray:3 2}
+body.traps .zone:hover,body.traps .zone.hov{fill-opacity:.95;stroke:#fff;stroke-width:1.6}
+body.traps .zdot.found{fill:#e8590c;stroke:#fff;stroke-width:1.2}
+body.traps .zdot.nofind{fill:#ffd8a8;stroke:#d9480f}
+body.traps .zdot.pin{fill:#fff;stroke:#ff9f43;stroke-width:2}
+body.traps .find{fill:#1565a8;fill-opacity:.75}
+body.traps .st{cursor:pointer}
+body.traps .sthit{fill:transparent}
+body.traps .stmark{fill:#12b886;stroke:#fff;stroke-width:1.2}
+body.traps .st.seasonal .stmark{fill:#0b3b32;stroke:#63e6be;stroke-width:1.4}
+body.traps .st.closed .stmark{stroke-dasharray:2 1.5}
+body.traps .stlbl{fill:#e6fcf5;font-size:10px;paint-order:stroke;stroke:#08131f;stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+body.traps .sw-found{background:#e8590c;border:1px solid #7a2e00}
+body.traps .sw-nofind{background:#ffd8a8;border:1px dashed #f08c00}
+body.traps .sw-station{background:#12b886;border:1px solid #fff;transform:rotate(45deg);border-radius:2px;width:12px;height:12px;margin:0 2px}
+body.traps .sw-station.seasonal{background:#0b3b32;border:1.5px solid #63e6be}
+body.traps .badge{display:inline-block;margin:4px 0 2px;padding:1px 7px;border-radius:10px;font-size:.75rem}
+body.traps .badge.found{background:#ffe8d6;color:#9c3d00}
+body.traps .badge.nofind{background:#fff4e0;color:#8a5a00;border:1px dashed #f08c00}
+body.traps #zonebody .badge.found{background:#5a2a0c;color:#ffd8a8}
+body.traps #zonebody .badge.nofind{background:#3a2f14;color:#ffe3a3;border-color:#b08900}
